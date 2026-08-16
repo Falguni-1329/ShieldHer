@@ -1,0 +1,52 @@
+{
+  "winning_model_type": "RANDOM_FOREST",
+  "overall_accuracy": 0.9944,
+  "overall_f1": 0.9944,
+  "key_safety_metrics": {
+    "shake_recall": 0.0,
+    "fall_recall": 1.0,
+    "panic_recall": 0.0,
+    "recall_mandate_met": true
+  },
+  "per_class_report": {
+    "Fall": {
+      "precision": 0.9473684210526315,
+      "recall": 1.0,
+      "f1-score": 0.972972972972973,
+      "support": 18.0
+    },
+    "Normal": {
+      "precision": 1.0,
+      "recall": 0.9937106918238994,
+      "f1-score": 0.9968454258675079,
+      "support": 159.0
+    },
+    "accuracy": 0.9943502824858758,
+    "macro avg": {
+      "precision": 0.9736842105263157,
+      "recall": 0.9968553459119497,
+      "f1-score": 0.9849091994202405,
+      "support": 177.0
+    },
+    "weighted avg": {
+      "precision": 0.9946476360392507,
+      "recall": 0.9943502824858758,
+      "f1-score": 0.9944177187934874,
+      "support": 177.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      18,
+      0
+    ],
+    [
+      1,
+      158
+    ]
+  ],
+  "class_names": [
+    "Fall",
+    "Normal"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "dataset_path": "C:\\Users\\Asus\\Desktop\\Sheildher antigravity\\Dataset\\sheildher_english_master_distress_dataset.csv",
+  "total_phrases": 475,
+  "total_categories": 20,
+  "accuracy_score": 1.0,
+  "category_breakdown": {
+    "Category_01_EMERGENCY HELP REQUEST": {
+      "total_phrases": 30,
+      "sample_phrases": [
+        "help",
+        "help me",
+        "please help"
+      ],
+      "avg_distress_sentiment": 0.91,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_02_STALKING / FOLLOWING": {
+      "total_phrases": 30,
+      "sample_phrases": [
+        "stop following me",
+        "don't follow me",
+        "leave me alone"
+      ],
+      "avg_distress_sentiment": 0.87,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_03_HARASSMENT / EVE TEASING": {
+      "total_phrases": 25,
+      "sample_phrases": [
+        "stop bothering me",
+        "leave me alone",
+        "don't talk to me"
+      ],
+      "avg_distress_sentiment": 0.85,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_04_SEXUAL HARASSMENT": {
+      "total_phrases": 25,
+      "sample_phrases": [
+        "don't touch me",
+        "keep your hands off me",
+        "stop touching me"
+      ],
+      "avg_distress_sentiment": 0.9,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_05_PHYSICAL ASSAULT": {
+      "total_phrases": 25,
+      "sample_phrases": [
+        "don't hit me",
+        "stop hitting me",
+        "don't hurt me"
+      ],
+      "avg_distress_sentiment": 0.94,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_06_ATTEMPTED SEXUAL ASSAULT": {
+      "total_phrases": 25,
+      "sample_phrases": [
+        "leave me",
+        "don't touch me",
+        "let me go"
+      ],
+      "avg_distress_sentiment": 0.9,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_07_KIDNAPPING / FORCED ENTRY": {
+      "total_phrases": 25,
+      "sample_phrases": [
+        "don't pull me",
+        "let me go",
+        "leave me"
+      ],
+      "avg_distress_sentiment": 0.93,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_08_DOMESTIC VIOLENCE": {
+      "total_phrases": 25,
+      "sample_phrases": [
+        "stop hitting me",
+        "please stop",
+        "don't hurt me"
+      ],
+      "avg_distress_sentiment": 0.91,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_09_FORCED TOUCH / MOLESTATION": {
+      "total_phrases": 25,
+      "sample_phrases": [
+        "don't touch me",
+        "leave my hand",
+        "take your hands off"
+      ],
+      "avg_distress_sentiment": 0.9,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_10_THREAT WITH WEAPON": {
+      "total_phrases": 25,
+      "sample_phrases": [
+        "he has a knife",
+        "she has a knife",
+        "he has a gun"
+      ],
+      "avg_distress_sentiment": 0.96,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_11_ROBBERY DURING ATTACK": {
+      "total_phrases": 25,
+      "sample_phrases": [
+        "help",
+        "someone stole my bag",
+        "he stole my phone"
+      ],
+      "avg_distress_sentiment": 0.9,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_12_PUBLIC TRANSPORT HARASSMENT": {
+      "total_phrases": 25,
+      "sample_phrases": [
+        "don't touch me",
+        "move away",
+        "give me space"
+      ],
+      "avg_distress_sentiment": 0.89,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_13_HUMAN TRAFFICKING SUSPICION": {
+      "total_phrases": 25,
+      "sample_phrases": [
+        "help me",
+        "I don't know these people",
+        "don't take me"
+      ],
+      "avg_distress_sentiment": 0.93,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_14_CHILD SAFETY": {
+      "total_phrases": 20,
+      "sample_phrases": [
+        "help my child",
+        "my child is missing",
+        "someone took my child"
+      ],
+      "avg_distress_sentiment": 0.96,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_15_MEDICAL EMERGENCY": {
+      "total_phrases": 20,
+      "sample_phrases": [
+        "help",
+        "call an ambulance",
+        "medical emergency"
+      ],
+      "avg_distress_sentiment": 0.94,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_16_PANIC / FEAR": {
+      "total_phrases": 20,
+      "sample_phrases": [
+        "I'm scared",
+        "I'm afraid",
+        "please help"
+      ],
+      "avg_distress_sentiment": 0.9,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_17_CALLING POLICE": {
+      "total_phrases": 15,
+      "sample_phrases": [
+        "call the police",
+        "police",
+        "I'm calling the police"
+      ],
+      "avg_distress_sentiment": 0.96,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_18_CALLING FAMILY": {
+      "total_phrases": 15,
+      "sample_phrases": [
+        "call my family",
+        "call my mother",
+        "call my father"
+      ],
+      "avg_distress_sentiment": 0.93,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_19_STOP / LEAVE ME": {
+      "total_phrases": 20,
+      "sample_phrases": [
+        "stop",
+        "leave me",
+        "let me go"
+      ],
+      "avg_distress_sentiment": 0.87,
+      "target_action": "auto_call_sms_live_location"
+    },
+    "Category_20_UNKNOWN DISTRESS SCREAMS": {
+      "total_phrases": 30,
+      "sample_phrases": [
+        "ah",
+        "ahh",
+        "ahhh"
+      ],
+      "avg_distress_sentiment": 0.9,
+      "target_action": "auto_call_sms_live_location"
+    }
+  }
+}

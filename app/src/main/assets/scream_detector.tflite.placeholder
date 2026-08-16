@@ -1,0 +1,1 @@
+Copy your trained scream_detector.tflite here after running backend/audio_model/export_tflite.py

@@ -1,0 +1,141 @@
+Year,State,Crime_Head,Reported_Cases_2022,Is_Outlier,Data_Source
+2022,Delhi,Rape,234,False,Geospatial_Crime_Analytics
+2022,Delhi,Kidnapping_Abduction,911,False,Geospatial_Crime_Analytics
+2022,Delhi,Dowry_Death,1295,False,Geospatial_Crime_Analytics
+2022,Delhi,Assault_on_Modesty,4457,False,Geospatial_Crime_Analytics
+2022,Delhi,Cruelty_by_Husband,3075,False,Geospatial_Crime_Analytics
+2022,Delhi,Human_Trafficking,4793,False,Geospatial_Crime_Analytics
+2022,Delhi,Acid_Attack,1731,False,Geospatial_Crime_Analytics
+2022,Maharashtra,Rape,2038,False,Geospatial_Crime_Analytics
+2022,Maharashtra,Kidnapping_Abduction,3612,False,Geospatial_Crime_Analytics
+2022,Maharashtra,Dowry_Death,2910,False,Geospatial_Crime_Analytics
+2022,Maharashtra,Assault_on_Modesty,2663,False,Geospatial_Crime_Analytics
+2022,Maharashtra,Cruelty_by_Husband,2899,False,Geospatial_Crime_Analytics
+2022,Maharashtra,Human_Trafficking,2941,False,Geospatial_Crime_Analytics
+2022,Maharashtra,Acid_Attack,3840,False,Geospatial_Crime_Analytics
+2022,Uttar Pradesh,Rape,3357,False,Geospatial_Crime_Analytics
+2022,Uttar Pradesh,Kidnapping_Abduction,4788,False,Geospatial_Crime_Analytics
+2022,Uttar Pradesh,Dowry_Death,4742,False,Geospatial_Crime_Analytics
+2022,Uttar Pradesh,Assault_on_Modesty,2138,False,Geospatial_Crime_Analytics
+2022,Uttar Pradesh,Cruelty_by_Husband,226,False,Geospatial_Crime_Analytics
+2022,Uttar Pradesh,Human_Trafficking,104,False,Geospatial_Crime_Analytics
+2022,Uttar Pradesh,Acid_Attack,659,False,Geospatial_Crime_Analytics
+2022,West Bengal,Rape,420,False,Geospatial_Crime_Analytics
+2022,West Bengal,Kidnapping_Abduction,1898,False,Geospatial_Crime_Analytics
+2022,West Bengal,Dowry_Death,311,False,Geospatial_Crime_Analytics
+2022,West Bengal,Assault_on_Modesty,3143,False,Geospatial_Crime_Analytics
+2022,West Bengal,Cruelty_by_Husband,991,False,Geospatial_Crime_Analytics
+2022,West Bengal,Human_Trafficking,2594,False,Geospatial_Crime_Analytics
+2022,West Bengal,Acid_Attack,560,False,Geospatial_Crime_Analytics
+2022,Karnataka,Rape,4147,False,Geospatial_Crime_Analytics
+2022,Karnataka,Kidnapping_Abduction,3910,False,Geospatial_Crime_Analytics
+2022,Karnataka,Dowry_Death,1963,False,Geospatial_Crime_Analytics
+2022,Karnataka,Assault_on_Modesty,4557,False,Geospatial_Crime_Analytics
+2022,Karnataka,Cruelty_by_Husband,969,False,Geospatial_Crime_Analytics
+2022,Karnataka,Human_Trafficking,4078,False,Geospatial_Crime_Analytics
+2022,Karnataka,Acid_Attack,2751,False,Geospatial_Crime_Analytics
+2022,Tamil Nadu,Rape,1681,False,Geospatial_Crime_Analytics
+2022,Tamil Nadu,Kidnapping_Abduction,467,False,Geospatial_Crime_Analytics
+2022,Tamil Nadu,Dowry_Death,897,False,Geospatial_Crime_Analytics
+2022,Tamil Nadu,Assault_on_Modesty,4321,False,Geospatial_Crime_Analytics
+2022,Tamil Nadu,Cruelty_by_Husband,3054,False,Geospatial_Crime_Analytics
+2022,Tamil Nadu,Human_Trafficking,1223,False,Geospatial_Crime_Analytics
+2022,Tamil Nadu,Acid_Attack,2504,False,Geospatial_Crime_Analytics
+2022,Rajasthan,Rape,583,False,Geospatial_Crime_Analytics
+2022,Rajasthan,Kidnapping_Abduction,539,False,Geospatial_Crime_Analytics
+2022,Rajasthan,Dowry_Death,4543,False,Geospatial_Crime_Analytics
+2022,Rajasthan,Assault_on_Modesty,2316,False,Geospatial_Crime_Analytics
+2022,Rajasthan,Cruelty_by_Husband,1839,False,Geospatial_Crime_Analytics
+2022,Rajasthan,Human_Trafficking,4747,False,Geospatial_Crime_Analytics
+2022,Rajasthan,Acid_Attack,2025,False,Geospatial_Crime_Analytics
+2022,Madhya Pradesh,Rape,1714,False,Geospatial_Crime_Analytics
+2022,Madhya Pradesh,Kidnapping_Abduction,1401,False,Geospatial_Crime_Analytics
+2022,Madhya Pradesh,Dowry_Death,2847,False,Geospatial_Crime_Analytics
+2022,Madhya Pradesh,Assault_on_Modesty,2814,False,Geospatial_Crime_Analytics
+2022,Madhya Pradesh,Cruelty_by_Husband,130,False,Geospatial_Crime_Analytics
+2022,Madhya Pradesh,Human_Trafficking,3287,False,Geospatial_Crime_Analytics
+2022,Madhya Pradesh,Acid_Attack,3952,False,Geospatial_Crime_Analytics
+2022,Gujarat,Rape,3099,False,Geospatial_Crime_Analytics
+2022,Gujarat,Kidnapping_Abduction,4355,False,Geospatial_Crime_Analytics
+2022,Gujarat,Dowry_Death,1418,False,Geospatial_Crime_Analytics
+2022,Gujarat,Assault_on_Modesty,1000,False,Geospatial_Crime_Analytics
+2022,Gujarat,Cruelty_by_Husband,3501,False,Geospatial_Crime_Analytics
+2022,Gujarat,Human_Trafficking,983,False,Geospatial_Crime_Analytics
+2022,Gujarat,Acid_Attack,500,False,Geospatial_Crime_Analytics
+2022,Telangana,Rape,528,False,Geospatial_Crime_Analytics
+2022,Telangana,Kidnapping_Abduction,3853,False,Geospatial_Crime_Analytics
+2022,Telangana,Dowry_Death,192,False,Geospatial_Crime_Analytics
+2022,Telangana,Assault_on_Modesty,1482,False,Geospatial_Crime_Analytics
+2022,Telangana,Cruelty_by_Husband,689,False,Geospatial_Crime_Analytics
+2022,Telangana,Human_Trafficking,3786,False,Geospatial_Crime_Analytics
+2022,Telangana,Acid_Attack,2542,False,Geospatial_Crime_Analytics
+2022,Kerala,Rape,1067,False,Geospatial_Crime_Analytics
+2022,Kerala,Kidnapping_Abduction,3764,False,Geospatial_Crime_Analytics
+2022,Kerala,Dowry_Death,3764,False,Geospatial_Crime_Analytics
+2022,Kerala,Assault_on_Modesty,2638,False,Geospatial_Crime_Analytics
+2022,Kerala,Cruelty_by_Husband,1415,False,Geospatial_Crime_Analytics
+2022,Kerala,Human_Trafficking,2952,False,Geospatial_Crime_Analytics
+2022,Kerala,Acid_Attack,4670,False,Geospatial_Crime_Analytics
+2022,Punjab,Rape,305,False,Geospatial_Crime_Analytics
+2022,Punjab,Kidnapping_Abduction,1371,False,Geospatial_Crime_Analytics
+2022,Punjab,Dowry_Death,1460,False,Geospatial_Crime_Analytics
+2022,Punjab,Assault_on_Modesty,3177,False,Geospatial_Crime_Analytics
+2022,Punjab,Cruelty_by_Husband,3273,False,Geospatial_Crime_Analytics
+2022,Punjab,Human_Trafficking,1071,False,Geospatial_Crime_Analytics
+2022,Punjab,Acid_Attack,1119,False,Geospatial_Crime_Analytics
+2022,Bihar,Rape,4644,False,Geospatial_Crime_Analytics
+2022,Bihar,Kidnapping_Abduction,3793,False,Geospatial_Crime_Analytics
+2022,Bihar,Dowry_Death,4674,False,Geospatial_Crime_Analytics
+2022,Bihar,Assault_on_Modesty,4156,False,Geospatial_Crime_Analytics
+2022,Bihar,Cruelty_by_Husband,2040,False,Geospatial_Crime_Analytics
+2022,Bihar,Human_Trafficking,653,False,Geospatial_Crime_Analytics
+2022,Bihar,Acid_Attack,3166,False,Geospatial_Crime_Analytics
+2022,Haryana,Rape,1792,False,Geospatial_Crime_Analytics
+2022,Haryana,Kidnapping_Abduction,2155,False,Geospatial_Crime_Analytics
+2022,Haryana,Dowry_Death,2158,False,Geospatial_Crime_Analytics
+2022,Haryana,Assault_on_Modesty,4685,False,Geospatial_Crime_Analytics
+2022,Haryana,Cruelty_by_Husband,390,False,Geospatial_Crime_Analytics
+2022,Haryana,Human_Trafficking,1005,False,Geospatial_Crime_Analytics
+2022,Haryana,Acid_Attack,3059,False,Geospatial_Crime_Analytics
+2022,Odisha,Rape,4424,False,Geospatial_Crime_Analytics
+2022,Odisha,Kidnapping_Abduction,4593,False,Geospatial_Crime_Analytics
+2022,Odisha,Dowry_Death,2815,False,Geospatial_Crime_Analytics
+2022,Odisha,Assault_on_Modesty,221,False,Geospatial_Crime_Analytics
+2022,Odisha,Cruelty_by_Husband,1846,False,Geospatial_Crime_Analytics
+2022,Odisha,Human_Trafficking,4598,False,Geospatial_Crime_Analytics
+2022,Odisha,Acid_Attack,2524,False,Geospatial_Crime_Analytics
+2022,Assam,Rape,3646,False,Geospatial_Crime_Analytics
+2022,Assam,Kidnapping_Abduction,1382,False,Geospatial_Crime_Analytics
+2022,Assam,Dowry_Death,173,False,Geospatial_Crime_Analytics
+2022,Assam,Assault_on_Modesty,2912,False,Geospatial_Crime_Analytics
+2022,Assam,Cruelty_by_Husband,4183,False,Geospatial_Crime_Analytics
+2022,Assam,Human_Trafficking,4951,False,Geospatial_Crime_Analytics
+2022,Assam,Acid_Attack,4240,False,Geospatial_Crime_Analytics
+2022,Chhattisgarh,Rape,2792,False,Geospatial_Crime_Analytics
+2022,Chhattisgarh,Kidnapping_Abduction,3063,False,Geospatial_Crime_Analytics
+2022,Chhattisgarh,Dowry_Death,4129,False,Geospatial_Crime_Analytics
+2022,Chhattisgarh,Assault_on_Modesty,148,False,Geospatial_Crime_Analytics
+2022,Chhattisgarh,Cruelty_by_Husband,4760,False,Geospatial_Crime_Analytics
+2022,Chhattisgarh,Human_Trafficking,2679,False,Geospatial_Crime_Analytics
+2022,Chhattisgarh,Acid_Attack,4762,False,Geospatial_Crime_Analytics
+2022,Jharkhand,Rape,3834,False,Geospatial_Crime_Analytics
+2022,Jharkhand,Kidnapping_Abduction,803,False,Geospatial_Crime_Analytics
+2022,Jharkhand,Dowry_Death,868,False,Geospatial_Crime_Analytics
+2022,Jharkhand,Assault_on_Modesty,1800,False,Geospatial_Crime_Analytics
+2022,Jharkhand,Cruelty_by_Husband,1356,False,Geospatial_Crime_Analytics
+2022,Jharkhand,Human_Trafficking,2224,False,Geospatial_Crime_Analytics
+2022,Jharkhand,Acid_Attack,3039,False,Geospatial_Crime_Analytics
+2022,Andhra Pradesh,Rape,2211,False,Geospatial_Crime_Analytics
+2022,Andhra Pradesh,Kidnapping_Abduction,329,False,Geospatial_Crime_Analytics
+2022,Andhra Pradesh,Dowry_Death,4879,False,Geospatial_Crime_Analytics
+2022,Andhra Pradesh,Assault_on_Modesty,2154,False,Geospatial_Crime_Analytics
+2022,Andhra Pradesh,Cruelty_by_Husband,4262,False,Geospatial_Crime_Analytics
+2022,Andhra Pradesh,Human_Trafficking,416,False,Geospatial_Crime_Analytics
+2022,Andhra Pradesh,Acid_Attack,4059,False,Geospatial_Crime_Analytics
+2022,Uttarakhand,Rape,908,False,Geospatial_Crime_Analytics
+2022,Uttarakhand,Kidnapping_Abduction,3413,False,Geospatial_Crime_Analytics
+2022,Uttarakhand,Dowry_Death,3325,False,Geospatial_Crime_Analytics
+2022,Uttarakhand,Assault_on_Modesty,4553,False,Geospatial_Crime_Analytics
+2022,Uttarakhand,Cruelty_by_Husband,1637,False,Geospatial_Crime_Analytics
+2022,Uttarakhand,Human_Trafficking,589,False,Geospatial_Crime_Analytics
+2022,Uttarakhand,Acid_Attack,4329,False,Geospatial_Crime_Analytics

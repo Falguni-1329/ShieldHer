@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SheildHer — Offline</title>
+    <meta name="theme-color" content="#7A1F2B">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(160deg, #5C1620 0%, #7A1F2B 40%, #3D0E15 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            overflow: hidden;
+        }
+
+        .offline-container {
+            text-align: center;
+            max-width: 380px;
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Shield icon */
+        .shield-icon {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 28px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            animation: pulse 2.5s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(201, 154, 62, 0.3); }
+            50% { box-shadow: 0 0 0 18px rgba(201, 154, 62, 0); }
+        }
+
+        .shield-icon svg {
+            width: 44px;
+            height: 44px;
+            fill: none;
+            stroke: #C99A3E;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+
+        h1 span {
+            color: #C99A3E;
+        }
+
+        .subtitle {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.65);
+            line-height: 1.5;
+            margin-bottom: 36px;
+        }
+
+        /* Connection status indicator */
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 100px;
+            padding: 10px 20px;
+            font-size: 13px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 32px;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #E57373;
+            animation: blink 1.5s ease-in-out infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+
+        /* Retry button */
+        .retry-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: #C99A3E;
+            color: #3D0E15;
+            border: none;
+            border-radius: 100px;
+            padding: 14px 36px;
+            font-family: 'Inter', sans-serif;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            margin-bottom: 20px;
+        }
+
+        .retry-btn:hover {
+            background: #D4AA52;
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(201, 154, 62, 0.3);
+        }
+
+        .retry-btn:active {
+            transform: scale(0.97);
+        }
+
+        /* Emergency call link */
+        .emergency-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 13px;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .emergency-link:hover {
+            color: #E57373;
+        }
+
+        /* Decorative background circles */
+        .bg-circle {
+            position: fixed;
+            border-radius: 50%;
+            opacity: 0.04;
+            background: #C99A3E;
+            pointer-events: none;
+        }
+
+        .bg-circle-1 { width: 400px; height: 400px; top: -120px; right: -100px; }
+        .bg-circle-2 { width: 300px; height: 300px; bottom: -80px; left: -80px; }
+    </style>
+</head>
+<body>
+
+    <!-- Decorative background -->
+    <div class="bg-circle bg-circle-1"></div>
+    <div class="bg-circle bg-circle-2"></div>
+
+    <div class="offline-container">
+
+        <!-- Shield icon -->
+        <div class="shield-icon">
+            <svg viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M9 12l2 2 4-4" stroke-width="2"/>
+            </svg>
+        </div>
+
+        <!-- Branding -->
+        <h1>Sheild<span>Her</span></h1>
+        <p class="subtitle">You appear to be offline. Don't worry — your safety features will resume as soon as you're connected again.</p>
+
+        <!-- Status indicator -->
+        <div class="status-badge">
+            <span class="status-dot"></span>
+            No internet connection
+        </div>
+
+        <br><br>
+
+        <!-- Retry button -->
+        <button class="retry-btn" onclick="window.location.reload()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="23 4 23 10 17 10"></polyline>
+                <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+            </svg>
+            Try Again
+        </button>
+
+        <br>
+
+        <!-- Emergency call (works offline on mobile) -->
+        <a href="tel:112" class="emergency-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Emergency? Call 112
+        </a>
+    </div>
+
+    <script>
+        // Auto-reload when connection is restored
+        window.addEventListener('online', () => {
+            window.location.reload();
+        });
+    </script>
+
+</body>
+</html>

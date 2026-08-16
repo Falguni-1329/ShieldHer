@@ -1,0 +1,54 @@
+id,language,language_family,script_text,transliteration,english_meaning,category,subcategory,false_positive_risk,common_hinglish_spelling,region_dialect_note,label_for_ml
+1,Hindi,Indo-Aryan,बचाओ,Bachao,Save me / help,distress_call,call_for_help,medium,bachao,Standard Hindustani,1
+2,Hindi,Indo-Aryan,मुझे बचाओ,Mujhe bachao,Save me,distress_call,call_for_help,low,mujhe bachao,Standard Hindustani,1
+3,Hindi,Indo-Aryan,मदद करो,Madad karo,Help me,distress_call,call_for_help,medium,madad karo,Standard Hindustani,1
+4,Hindi,Indo-Aryan,कोई मदद करो,Koi madad karo,Someone help me,distress_call,call_for_help,low,koi madad karo,Standard Hindustani,1
+5,Hindi,Indo-Aryan,छोड़ो मुझे,Chhodo mujhe,Let go of me,resistance_phrase,verbal_resistance,high,chodo mujhe,Hindustani resistance phrase,1
+6,Hindi,Indo-Aryan,छोड़ो,Chhodo,Let go,resistance_phrase,verbal_resistance,high,chodo,High risk in casual speech,1
+7,Hindi,Indo-Aryan,हाथ हटाओ,Haath hatao,Take your hands off,resistance_phrase,verbal_resistance,medium,haath hatao,Standard Hindustani,1
+8,Hindi,Indo-Aryan,रुक जाओ,Ruk jao,Stop right there,resistance_phrase,verbal_resistance,high,ruk jao,High risk in casual speech,1
+9,Hindi,Indo-Aryan,पुलिस बुलाओ,Police bulao,Call the police,emergency_action,reporting_incident,low,police bulao,Emergency action command,1
+10,Hindi,Indo-Aryan,पीछा मत करो,Peecha mat karo,Stop following me,resistance_phrase,verbal_resistance,low,peecha mat karo,Standard Hindustani,1
+11,English,Indo-European,Help,Help,Help me,distress_call,call_for_help,medium,help,All-India English,1
+12,English,Indo-European,Help me,Help me,Help me,distress_call,call_for_help,low,help me,All-India English,1
+13,English,Indo-European,Save me,Save me,Save me,distress_call,call_for_help,low,save me,All-India English,1
+14,English,Indo-European,Let go of me,Let go of me,Let go of me,resistance_phrase,verbal_resistance,medium,let go of me,All-India English,1
+15,English,Indo-European,Call the police,Call the police,Call the police,emergency_action,reporting_incident,low,call the police,All-India English,1
+16,Gujarati,Indo-Aryan,બચાવો,Bachao,Save me,distress_call,call_for_help,medium,bachao,Standard Gujarati,1
+17,Gujarati,Indo-Aryan,મને બચાવો,Mane bachao,Save me,distress_call,call_for_help,low,mane bachao,Standard Gujarati,1
+18,Gujarati,Indo-Aryan,મદદ કરો,Madad karo,Help me,distress_call,call_for_help,medium,madad karo,Standard Gujarati,1
+19,Gujarati,Indo-Aryan,છોડી દો,Chhodi do,Let go,resistance_phrase,verbal_resistance,high,chhodi do,Standard Gujarati,1
+20,Gujarati,Indo-Aryan,પોલીસને બોલાવો,Police ne bolavo,Call the police,emergency_action,reporting_incident,low,police ne bolavo,Standard Gujarati,1
+21,Marathi,Indo-Aryan,वाचवा,Vachwa,Save me,distress_call,call_for_help,low,vachwa,Standard Marathi,1
+22,Marathi,Indo-Aryan,मला वाचवा,Mala vachwa,Save me,distress_call,call_for_help,low,mala vachwa,Standard Marathi,1
+23,Marathi,Indo-Aryan,मदत करा,Madat kara,Help me,distress_call,call_for_help,medium,madat kara,Standard Marathi,1
+24,Marathi,Indo-Aryan,सोडून द्या,Sodun dya,Let go,resistance_phrase,verbal_resistance,high,sodun dya,Standard Marathi,1
+25,Marathi,Indo-Aryan,पोलिसांना बोलवा,Police la bolva,Call the police,emergency_action,reporting_incident,low,police la bolva,Standard Marathi,1
+26,Bhojpuri,Indo-Aryan,बचाव,Bachaw,Save me,distress_call,call_for_help,low,bachaw,Bihari / Bhojpuri,1
+27,Bhojpuri,Indo-Aryan,मदद करीं,Madad karin,Help me,distress_call,call_for_help,medium,madad karin,Bihari / Bhojpuri,1
+28,Bhojpuri,Indo-Aryan,छोड़ दा,Chhod da,Let go,resistance_phrase,verbal_resistance,high,chhod da,Bihari / Bhojpuri,1
+29,Odia,Indo-Aryan,ବଞ୍ଚାଅ,Banchao,Save me,distress_call,call_for_help,low,banchao,Standard Odia,1
+30,Odia,Indo-Aryan,ସାହାଯ୍ୟ କରନ୍ତୁ,Sahajya karanta,Help me,distress_call,call_for_help,medium,sahajya karanta,Standard Odia,1
+31,Odia,Indo-Aryan,ଛାଡି ଦିଅ,Chhadi dia,Let go,resistance_phrase,verbal_resistance,high,chhadi dia,Standard Odia,1
+32,Assamese,Indo-Aryan,বচাও,Bosao,Save me,distress_call,call_for_help,low,bosao,Standard Assamese,1
+33,Assamese,Indo-Aryan,সহায় কৰক,Xohai korok,Help me,distress_call,call_for_help,medium,xohai korok,Standard Assamese,1
+34,Assamese,Indo-Aryan,এৰি দিয়ক,Eri diyok,Let go,resistance_phrase,verbal_resistance,high,eri diyok,Standard Assamese,1
+35,Punjabi,Indo-Aryan,ਬਚਾਓ,Bachao,Save me,distress_call,call_for_help,medium,bachao,Gurmukhi Punjabi,1
+36,Punjabi,Indo-Aryan,ਮਦਦ ਕਰੋ,Madad karo,Help me,distress_call,call_for_help,medium,madad karo,Gurmukhi Punjabi,1
+37,Punjabi,Indo-Aryan,ਛੱਡੋ ਮੈਨੂੰ,Chhaddo mainu,Let go of me,resistance_phrase,verbal_resistance,high,chhaddo mainu,Gurmukhi Punjabi,1
+38,Tamil,Dravidian,காப்பாத்துங்க,Kaapaathunga,Save me,distress_call,call_for_help,low,kaapaathunga,Standard Tamil,1
+39,Tamil,Dravidian,உதவி செய்யுங்க,Udhavi seiyunga,Help me,distress_call,call_for_help,medium,udhavi seiyunga,Standard Tamil,1
+40,Tamil,Dravidian,என்னை விடு,Ennai vidu,Let go of me,resistance_phrase,verbal_resistance,high,ennai vidu,Standard Tamil,1
+41,Malayalam,Dravidian,രക്ഷിക്കണം,Rakshikkanam,Save me,distress_call,call_for_help,low,rakshikkanam,Standard Malayalam,1
+42,Malayalam,Dravidian,സഹായിക്കൂ,Sahayikkoo,Help me,distress_call,call_for_help,medium,sahayikkoo,Standard Malayalam,1
+43,Malayalam,Dravidian,എന്നെ വിടൂ,Enne vidoo,Let go of me,resistance_phrase,verbal_resistance,high,enne vidoo,Standard Malayalam,1
+44,Bengali,Indo-Aryan,বাঁচাও,Bachao,Save me,distress_call,call_for_help,medium,bachao,Standard Bengali,1
+45,Bengali,Indo-Aryan,আমাকে বাঁচাও,Amake bachao,Save me,distress_call,call_for_help,low,amake bachao,Standard Bengali,1
+46,Bengali,Indo-Aryan,সাহায্য করুন,Sahajyo korun,Help me,distress_call,call_for_help,medium,sahajyo korun,Standard Bengali,1
+47,Bengali,Indo-Aryan,আমাকে ছাড়ো,Amake chhadd,Let go of me,resistance_phrase,verbal_resistance,high,amake chhadd,Standard Bengali,1
+48,Kannada,Dravidian,ಕಾಪಾಡಿ,Kapaadi,Save me,distress_call,call_for_help,low,kapaadi,Standard Kannada,1
+49,Kannada,Dravidian,ಸಹಾಯ ಮಾಡಿ,Sahaya maadi,Help me,distress_call,call_for_help,medium,sahaya maadi,Standard Kannada,1
+50,Kannada,Dravidian,ನನ್ನನ್ನು ಬಿಡಿ,Nannannu bidi,Let go of me,resistance_phrase,verbal_resistance,high,nannannu bidi,Standard Kannada,1
+51,Telugu,Dravidian,కాపాడండి,Kaapadandi,Save me,distress_call,call_for_help,low,kaapadandi,Standard Telugu,1
+52,Telugu,Dravidian,సాహాయ్యం చేయండి,Sahayyam cheyandi,Help me,distress_call,call_for_help,medium,sahayyam cheyandi,Standard Telugu,1
+53,Telugu,Dravidian,నన్ను వదిలేయండి,Nannu vadileyandi,Let go of me,resistance_phrase,verbal_resistance,high,nannu vadileyandi,Standard Telugu,1

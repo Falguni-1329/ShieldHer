@@ -1,0 +1,127 @@
+id,state,language,language_family,script_text,transliteration,english_meaning,category,subcategory,formality,urgency_level,speaker_perspective,sentence_type,word_count,char_count,common_hinglish_spelling,region_dialect_note,verified_by_native_speaker,source,audio_available,false_positive_risk,related_action,label_for_ml,notes
+1,Delhi/UP/multi-state,Hindi,Indo-Aryan,बचाओ,Bachao,Save me / help,distress_call,call_for_help,casual,high,victim,single_word,1,6,bachao,standard Hindustani,yes,dictionary,no,medium,call_100_alert_contact,1,common exclamation also used non-emergency
+2,Delhi/UP/multi-state,Hindi,Indo-Aryan,मुझे बचाओ,Mujhe bachao,Save me,distress_call,call_for_help,casual,high,victim,phrase,2,9,mujhe bachao,standard Hindustani,yes,dictionary,no,low,call_100_alert_contact,1,
+3,Delhi/UP/multi-state,Hindi,Indo-Aryan,मदद करो,Madad karo,Help me,distress_call,call_for_help,casual,high,victim,phrase,2,9,madad karo,standard Hindustani,yes,dictionary,no,medium,call_100_alert_contact,1,also used for non-emergency requests
+4,Delhi/UP/multi-state,Hindi,Indo-Aryan,कोई मदद करो,Koi madad karo,Someone help,distress_call,call_for_help,casual,high,bystander,phrase,3,13,koi madad karo,standard Hindustani,yes,dictionary,no,low,call_100_alert_contact,1,
+5,Delhi/UP/multi-state,Hindi,Indo-Aryan,छोड़ो मुझे,Chhodo mujhe,Let go of me,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,10,chodo mujhe,standard Hindustani,yes,dictionary,no,high,record_audio_alert_contact,1,"chodo/chhodo also common in casual non-emergency speech - high false positive risk"
+6,Delhi/UP/multi-state,Hindi,Indo-Aryan,हाथ हटाओ,Haath hatao,Take your hands off,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,10,haath hatao,standard Hindustani,yes,dictionary,no,medium,record_audio_alert_contact,1,
+7,Delhi/UP/multi-state,Hindi,Indo-Aryan,रुक जाओ,Ruk jao,Stop right there,resistance_phrase,verbal_resistance,casual,medium,victim,phrase,2,7,ruk jao,standard Hindustani,yes,dictionary,no,high,record_audio,1,extremely common in unrelated casual speech
+8,Delhi/UP/multi-state,Hindi,Indo-Aryan,दूर हटो,Door hato,Back off,resistance_phrase,verbal_resistance,casual,medium,victim,phrase,2,8,door hato,standard Hindustani,yes,dictionary,no,medium,record_audio,1,
+9,Delhi/UP/multi-state,Hindi,Indo-Aryan,कोई है क्या,Koi hai kya,Is anyone there,distress_call,call_for_help,casual,medium,victim,phrase,3,11,koi hai kya,standard Hindustani,yes,dictionary,no,low,alert_contact,1,
+10,Delhi/UP/multi-state,Hindi,Indo-Aryan,पुलिस बुलाओ,Police bulao,Call the police,emergency_action,reporting_incident,formal,high,bystander,phrase,2,12,police bulao,standard Hindustani,yes,dictionary,no,low,call_100,1,
+11,Delhi/UP/multi-state,Hindi,Indo-Aryan,पीछा मत करो,Peecha mat karo,Stop following me,resistance_phrase,verbal_resistance,casual,medium,victim,phrase,3,15,peecha mat karo,standard Hindustani,yes,dictionary,no,low,alert_contact,1,
+12,Delhi/UP/multi-state,Hindi,Indo-Aryan,खतरा है,Khatra hai,There is danger,alert,reporting_incident,casual,medium,bystander,phrase,2,8,khatra hai,standard Hindustani,yes,dictionary,no,medium,alert_contact,1,
+13,Delhi/UP/multi-state,Urdu,Indo-Aryan,بچاؤ,Bachao,Save me / help,distress_call,call_for_help,casual,high,victim,single_word,1,4,bachao,shares core vocabulary with Hindi (Hindustani),yes,dictionary,no,medium,call_100_alert_contact,1,
+14,Delhi/UP/multi-state,Urdu,Indo-Aryan,مدد کرو,Madad karo,Help me,distress_call,call_for_help,casual,high,victim,phrase,2,7,madad karo,shares core vocabulary with Hindi (Hindustani),yes,dictionary,no,medium,call_100_alert_contact,1,
+15,Delhi/UP/multi-state,Urdu,Indo-Aryan,چھوڑو مجھے,Chhodo mujhe,Let go of me,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,10,chodo mujhe,shares core vocabulary with Hindi (Hindustani),yes,dictionary,no,high,record_audio_alert_contact,1,
+16,Delhi/UP/multi-state,Urdu,Indo-Aryan,پولیس بلاؤ,Police bulao,Call the police,emergency_action,reporting_incident,formal,high,bystander,phrase,2,10,police bulao,shares core vocabulary with Hindi (Hindustani),yes,dictionary,no,low,call_100,1,
+17,Punjab,Punjabi,Indo-Aryan,ਬਚਾਓ,Bachao,Save me,distress_call,call_for_help,casual,high,victim,single_word,1,4,bachao,Gurmukhi script,yes,dictionary,no,medium,call_100_alert_contact,1,
+18,Punjab,Punjabi,Indo-Aryan,ਮਦਦ ਕਰੋ,Madad karo,Help me,distress_call,call_for_help,casual,high,victim,phrase,2,7,madad karo,Gurmukhi script,yes,dictionary,no,medium,call_100_alert_contact,1,
+19,Punjab,Punjabi,Indo-Aryan,ਛੱਡੋ ਮੈਨੂੰ,Chhaddo mainu,Let go of me,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,10,chaddo mainu,Gurmukhi script,yes,dictionary,no,high,record_audio_alert_contact,1,
+20,Punjab,Punjabi,Indo-Aryan,ਹੱਥ ਹਟਾਓ,Hath hataao,Take your hand off,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,10,hath hatao,Gurmukhi script,yes,dictionary,no,medium,record_audio_alert_contact,1,
+21,Punjab,Punjabi,Indo-Aryan,ਪੁਲਿਸ ਬੁਲਾਓ,Pulis bulao,Call the police,emergency_action,reporting_incident,formal,high,bystander,phrase,2,11,pulis bulao,Gurmukhi script,yes,dictionary,no,low,call_100,1,
+22,All-India,English,Indo-European,Help,Help,Help,distress_call,call_for_help,casual,high,victim,single_word,1,4,help,,yes,dictionary,no,medium,call_100_alert_contact,1,
+23,All-India,English,Indo-European,Save me,Save me,Save me,distress_call,call_for_help,casual,high,victim,phrase,2,7,save me,,yes,dictionary,no,low,call_100_alert_contact,1,
+24,All-India,English,Indo-European,Let go of me,Let go of me,Let go of me,resistance_phrase,verbal_resistance,casual,high,victim,phrase,4,12,let go of me,,yes,dictionary,no,medium,record_audio_alert_contact,1,
+25,All-India,English,Indo-European,Get away from me,Get away from me,Get away from me,resistance_phrase,verbal_resistance,casual,high,victim,phrase,4,17,get away from me,,yes,dictionary,no,medium,record_audio_alert_contact,1,
+26,All-India,English,Indo-European,Call the police,Call the police,Call the police,emergency_action,reporting_incident,formal,high,bystander,phrase,3,16,call the police,,yes,dictionary,no,low,call_100,1,
+27,All-India,English,Indo-European,Someone help me,Someone help me,Someone help me,distress_call,call_for_help,casual,high,victim,phrase,3,16,someone help me,,yes,dictionary,no,low,call_100_alert_contact,1,
+28,All-India,English,Indo-European,Stop following me,Stop following me,Stop following me,resistance_phrase,verbal_resistance,casual,medium,victim,phrase,3,18,stop following me,,yes,dictionary,no,low,alert_contact,1,
+29,Gujarat,Gujarati,Indo-Aryan,બચાવો,Bachao,Save me,distress_call,call_for_help,casual,high,victim,single_word,1,5,bachao,standard Gujarati - shared across Kathiyawadi/Surati/Charotari/Kutchi dialects,yes,dictionary,no,medium,call_100_alert_contact,1,
+30,Gujarat,Gujarati,Indo-Aryan,મદદ કરો,Madad karo,Help me,distress_call,call_for_help,casual,high,victim,phrase,2,8,madad karo,standard Gujarati,yes,dictionary,no,medium,call_100_alert_contact,1,
+31,Gujarat,Gujarati,Indo-Aryan,છોડો મને,Chhodo mane,Let go of me,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,9,chodo mane,standard Gujarati,yes,dictionary,no,high,record_audio_alert_contact,1,
+32,Gujarat,Gujarati,Indo-Aryan,હાથ કાઢો,Haath kaadho,Take your hand off,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,9,haath kadho,standard Gujarati,yes,dictionary,no,medium,record_audio_alert_contact,1,
+33,Gujarat,Gujarati,Indo-Aryan,પોલીસ બોલાવો,Police bolaao,Call the police,emergency_action,reporting_incident,formal,high,bystander,phrase,2,12,police bolavo,standard Gujarati,yes,dictionary,no,low,call_100,1,
+34,Gujarat,Kathiyawadi (Gujarati dialect),Indo-Aryan,,,Save me / help / let go (core Gujarati vocabulary; Saurashtra-region accent),distress_call,call_for_help,casual,high,victim,,,,,dialect of Gujarati - vocabulary largely matches standard Gujarati with accent shift,pending,,no,,,1,verify local pronunciation with native Saurashtra speaker
+35,J&K,Kashmiri (Koshur),Dardic,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+36,J&K,Dogri,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+37,J&K,Gojri,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+38,J&K,Pahari (J&K),Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+39,J&K,Balti,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+40,J&K,Shina,Dardic,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+41,J&K,Ladakhi,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+42,J&K,Pashto (border areas),Iranian,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+43,Ladakh,Ladakhi,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,duplicate context - Ladakh UT
+44,Ladakh,Balti,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+45,Ladakh,Purgi,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+46,Ladakh,Brokskat,Dardic,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+47,Ladakh,Zangskari,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+48,Himachal Pradesh,Pahari (HP forms),Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+49,Himachal Pradesh,Kangri,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+50,Himachal Pradesh,Mandeali,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+51,Himachal Pradesh,Kullui,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+52,Himachal Pradesh,Chambeali,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+53,Himachal Pradesh,Kinnauri,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+54,Himachal Pradesh,Lahauli,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+55,Himachal Pradesh,Gaddi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+56,Himachal Pradesh,Pangwali,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+57,Himachal Pradesh,Bhattiyali,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+58,Punjab,Majhi (Punjabi dialect),Indo-Aryan,,,core Punjabi vocabulary applies (see standard Punjabi rows above),distress_call,call_for_help,casual,high,victim,,,,,dialect of Punjabi - vocabulary largely matches standard Punjabi,pending,,no,,,1,verify with native speaker for accent-specific terms
+59,Punjab,Malwai (Punjabi dialect),Indo-Aryan,,,core Punjabi vocabulary applies,distress_call,call_for_help,casual,high,victim,,,,,dialect of Punjabi,pending,,no,,,1,verify with native speaker
+60,Punjab,Doabi (Punjabi dialect),Indo-Aryan,,,core Punjabi vocabulary applies,distress_call,call_for_help,casual,high,victim,,,,,dialect of Punjabi,pending,,no,,,1,verify with native speaker
+61,Punjab,Puadhi (Punjabi dialect),Indo-Aryan,,,core Punjabi vocabulary applies,distress_call,call_for_help,casual,high,victim,,,,,dialect of Punjabi,pending,,no,,,1,verify with native speaker
+62,Haryana,Haryanvi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,close to Hindustani but distinct enough to need verification,pending,,no,,,1,needs_native_speaker_input
+63,Haryana,Bagri,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+64,Haryana,Ahirwati,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+65,Haryana,Mewati,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+66,Delhi,Khadi Boli,Indo-Aryan,,,essentially standard Hindustani (see Hindi/Urdu rows above),distress_call,call_for_help,casual,high,victim,,,,,base dialect of standard Hindi/Urdu,yes,dictionary,no,,,1,use Hindi rows above
+67,Uttarakhand,Garhwali,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+68,Uttarakhand,Kumaoni,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+69,Uttarakhand,Jaunsari,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+70,Uttarakhand,Bhotia,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal high-Himalayan community,pending,,no,,,1,needs_native_speaker_input
+71,Uttar Pradesh,Awadhi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+72,Uttar Pradesh,Bhojpuri,Indo-Aryan,बचाव,Bachaw,Save me,distress_call,call_for_help,casual,high,victim,single_word,1,5,bachaw,close to Hindustani - community sourced not fully verified,pending,community_sourced,no,medium,call_100_alert_contact,1,recommend native speaker verification before production use
+73,Uttar Pradesh,Bhojpuri,Indo-Aryan,मदद करीं,Madad karin,Help me,distress_call,call_for_help,casual,high,victim,phrase,2,10,madad karin,community sourced,pending,community_sourced,no,medium,call_100_alert_contact,1,recommend native speaker verification
+74,Uttar Pradesh,Bhojpuri,Indo-Aryan,छोड़ द,Chhod da,Let go,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,7,chod da,community sourced,pending,community_sourced,no,high,record_audio_alert_contact,1,recommend native speaker verification
+75,Uttar Pradesh,Braj Bhasha,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+76,Uttar Pradesh,Bundeli,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+77,Uttar Pradesh,Kannauji,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+78,Rajasthan,Marwari,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+79,Rajasthan,Mewari,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+80,Rajasthan,Dhundhari,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+81,Rajasthan,Harauti,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+82,Rajasthan,Malvi (Rajasthan),Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+83,Rajasthan,Wagdi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+84,Rajasthan,Shekhawati,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+85,Rajasthan,Bagri (Rajasthan),Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+86,Rajasthan,Bhili/Garasia (tribal),Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+87,Gujarat,Bhili,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community - South/East Gujarat,pending,,no,,,1,needs_native_speaker_input
+88,Gujarat,Bhilali,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+89,Gujarat,Pargi Bhil,Indo-Aryan,,,speaks Bhili/Bhilali - see Bhili row,distress_call,call_for_help,,high,victim,,,,,sub-group of Bhil tribe,pending,,no,,,1,needs_native_speaker_input
+90,Gujarat,Gamit,Indo-Aryan (Bhil family),,,,distress_call,call_for_help,,high,victim,,,,,tribal community - Tapi/Surat/Dang belt,pending,,no,,,1,needs_native_speaker_input
+91,Gujarat,Dhodia,Indo-Aryan (Bhil family),,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+92,Gujarat,Kokni/Kukna (Dhodia-Kukna),Indo-Aryan (Bhil family),,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+93,Gujarat,Vasavi/Vasava,Indo-Aryan (Bhil family),,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+94,Gujarat,Chaudhari,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+95,Gujarat,Rathwi,Indo-Aryan (Bhil family),,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+96,Gujarat,Dungri Bhili,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+97,Gujarat,Dehwali,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+98,Gujarat,Warli,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+99,Gujarat,Naikda,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+100,Gujarat,Kathodi/Katkari,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+101,Gujarat,Wagri,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+102,Gujarat,Padvi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal sub-group,pending,,no,,,1,needs_native_speaker_input
+103,Gujarat,Mavchi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal sub-group,pending,,no,,,1,needs_native_speaker_input
+104,Gujarat,Choudhari,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+105,Gujarat,Dubla/Halpati,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+106,Madhya Pradesh,Malvi (MP),Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+107,Madhya Pradesh,Nimadi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+108,Madhya Pradesh,Bundeli (MP),Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+109,Madhya Pradesh,Bagheli,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+110,Madhya Pradesh,Bhili (MP),Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+111,Madhya Pradesh,Bhilali (MP),Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+112,Madhya Pradesh,Gondi,Dravidian,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+113,Madhya Pradesh,Korku,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+114,Madhya Pradesh,Kol,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+115,Madhya Pradesh,Baigani,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+116,Madhya Pradesh,Bharia,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+117,Madhya Pradesh,Pardhi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+118,Madhya Pradesh,Sahariya,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+119,Chhattisgarh,Chhattisgarhi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,close to Hindustani but needs verification for exact local phrasing,pending,,no,,,1,needs_native_speaker_input
+120,Chhattisgarh,Halbi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+121,Chhattisgarh,Gondi (CG),Dravidian,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+122,Chhattisgarh,Kurukh (Oraon),Dravidian,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+123,Chhattisgarh,Sadri,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+124,Chhattisgarh,Bhatri,Dravidian,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+125,Chhattisgarh,Muria,Dravidian,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+126,Chhattisgarh,Bastari,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input

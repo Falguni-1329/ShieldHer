@@ -1,0 +1,68 @@
+{
+  "winning_model_type": "RANDOM_FOREST",
+  "overall_accuracy": 0.9986,
+  "overall_f1": 0.9986,
+  "roc_auc": 0.9997,
+  "key_safety_metrics": {
+    "scream_recall": 1.0,
+    "ambient_false_positive_rate": 0.0,
+    "decision_threshold_used": 0.35,
+    "recall_mandate_met": true
+  },
+  "tradeoff_documentation": "Decision threshold set to 0.35 to prioritize high Scream Recall (>= 90%) while constraining Ambient Noise False Positive Rate (< 5%).",
+  "per_class_report": {
+    "Ambient_Noise": {
+      "precision": 0.9955898566703418,
+      "recall": 1.0,
+      "f1-score": 0.9977900552486187,
+      "support": 903.0
+    },
+    "Distress_Keyword": {
+      "precision": 1.0,
+      "recall": 0.996852871754524,
+      "f1-score": 0.9984239558707644,
+      "support": 1271.0
+    },
+    "Scream": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 750.0
+    },
+    "accuracy": 0.9986320109439124,
+    "macro avg": {
+      "precision": 0.9985299522234472,
+      "recall": 0.9989509572515081,
+      "f1-score": 0.9987380037064609,
+      "support": 2924.0
+    },
+    "weighted avg": {
+      "precision": 0.9986380439717232,
+      "recall": 0.9986320109439124,
+      "f1-score": 0.9986324445284693,
+      "support": 2924.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      903,
+      0,
+      0
+    ],
+    [
+      4,
+      1267,
+      0
+    ],
+    [
+      0,
+      0,
+      750
+    ]
+  ],
+  "class_names": [
+    "Ambient_Noise",
+    "Distress_Keyword",
+    "Scream"
+  ]
+}

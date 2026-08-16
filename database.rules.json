@@ -1,0 +1,40 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "liveLocations": {
+      "$sessionId": {
+        // Only session owner or listed authorized viewers can read live location ticks
+        ".read": "auth != null && (root.child('shareSessions').child($sessionId).child('ownerId').val() === auth.uid || root.child('shareSessions').child($sessionId).child('viewerIds').hasChild(auth.uid))",
+        
+        // Only the session owner can write live location ticks
+        ".write": "auth != null && (data.exists() ? data.child('ownerId').val() === auth.uid : newData.child('ownerId').val() === auth.uid)",
+        
+        ".validate": "newData.hasChildren(['ownerId', 'location', 'isActive'])",
+        
+        "ownerId": {
+          ".validate": "newData.isString() && newData.val() === auth.uid"
+        },
+        "isActive": {
+          ".validate": "newData.isBoolean()"
+        },
+        "location": {
+          ".validate": "newData.hasChildren(['lat', 'lng', 'timestamp'])",
+          "lat": {
+            ".validate": "newData.isNumber() && newData.val() >= -90.0 && newData.val() <= 90.0"
+          },
+          "lng": {
+            ".validate": "newData.isNumber() && newData.val() >= -180.0 && newData.val() <= 180.0"
+          },
+          "accuracy": {
+            ".validate": "newData.isNumber()"
+          },
+          "timestamp": {
+            ".validate": "newData.isNumber() && newData.val() <= (now + 300000)"
+          }
+        }
+      }
+    }
+  }
+}

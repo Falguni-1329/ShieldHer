@@ -1,0 +1,61 @@
+Year,State,Total_Crimes_Against_Women,Female_Population_Lakh,Crime_Rate_Per_Lakh,Is_Metro_City,Is_Outlier,Data_Source
+2022,Delhi,6606,660.5,10.0,1,False,Geospatial_Crime_Analytics
+2022,Maharashtra,4561,554.5,8.23,0,False,Geospatial_Crime_Analytics
+2022,Uttar Pradesh,6264,553.9,11.31,0,False,Geospatial_Crime_Analytics
+2022,West Bengal,13324,256.0,52.05,0,False,Geospatial_Crime_Analytics
+2022,Karnataka,13992,870.9,16.07,0,False,Geospatial_Crime_Analytics
+2022,Tamil Nadu,14464,1021.8,14.16,0,False,Geospatial_Crime_Analytics
+2022,Rajasthan,10693,889.9,12.02,0,False,Geospatial_Crime_Analytics
+2022,Madhya Pradesh,8548,332.6,25.7,0,False,Geospatial_Crime_Analytics
+2022,Gujarat,12051,707.3,17.04,0,False,Geospatial_Crime_Analytics
+2022,Telangana,8440,600.8,14.05,0,False,Geospatial_Crime_Analytics
+2022,Kerala,14411,844.0,17.07,0,False,Geospatial_Crime_Analytics
+2022,Punjab,16145,302.5,53.37,0,False,Geospatial_Crime_Analytics
+2022,Bihar,7216,639.4,11.29,0,False,Geospatial_Crime_Analytics
+2022,Haryana,11469,1074.4,10.67,0,False,Geospatial_Crime_Analytics
+2022,Odisha,10318,197.4,52.27,0,False,Geospatial_Crime_Analytics
+2022,Assam,4226,1030.1,4.1,0,False,Geospatial_Crime_Analytics
+2022,Chhattisgarh,13994,361.0,38.76,0,False,Geospatial_Crime_Analytics
+2022,Jharkhand,5748,268.9,21.38,0,False,Geospatial_Crime_Analytics
+2022,Andhra Pradesh,11308,592.5,19.09,0,False,Geospatial_Crime_Analytics
+2022,Uttarakhand,9022,1054.5,8.56,0,False,Geospatial_Crime_Analytics
+2023,Delhi,14443,262.3,55.06,1,False,Geospatial_Crime_Analytics
+2023,Maharashtra,15303,691.4,22.13,0,False,Geospatial_Crime_Analytics
+2023,Uttar Pradesh,6808,470.2,14.48,0,False,Geospatial_Crime_Analytics
+2023,West Bengal,16557,580.6,28.52,0,False,Geospatial_Crime_Analytics
+2023,Karnataka,4365,545.5,8.0,0,False,Geospatial_Crime_Analytics
+2023,Tamil Nadu,14975,275.1,54.43,0,False,Geospatial_Crime_Analytics
+2023,Rajasthan,13181,644.7,20.45,0,False,Geospatial_Crime_Analytics
+2023,Madhya Pradesh,6695,504.9,13.26,0,False,Geospatial_Crime_Analytics
+2023,Gujarat,6714,218.3,30.76,0,False,Geospatial_Crime_Analytics
+2023,Telangana,9106,154.0,59.13,0,False,Geospatial_Crime_Analytics
+2023,Kerala,15504,227.0,68.3,0,False,Geospatial_Crime_Analytics
+2023,Punjab,15076,834.9,18.06,0,False,Geospatial_Crime_Analytics
+2023,Bihar,16082,579.2,27.77,0,False,Geospatial_Crime_Analytics
+2023,Haryana,6125,954.2,6.42,0,False,Geospatial_Crime_Analytics
+2023,Odisha,14237,165.8,85.87,0,False,Geospatial_Crime_Analytics
+2023,Assam,13842,440.3,31.44,0,False,Geospatial_Crime_Analytics
+2023,Chhattisgarh,5609,1170.0,4.79,0,False,Geospatial_Crime_Analytics
+2023,Jharkhand,15652,1161.9,13.47,0,False,Geospatial_Crime_Analytics
+2023,Andhra Pradesh,7773,372.6,20.86,0,False,Geospatial_Crime_Analytics
+2023,Uttarakhand,13794,355.5,38.8,0,False,Geospatial_Crime_Analytics
+2024,Delhi,14477,1191.4,12.15,1,False,Geospatial_Crime_Analytics
+2024,Maharashtra,4192,1064.3,3.94,0,False,Geospatial_Crime_Analytics
+2024,Uttar Pradesh,10672,236.1,45.2,0,False,Geospatial_Crime_Analytics
+2024,West Bengal,10463,657.8,15.91,0,False,Geospatial_Crime_Analytics
+2024,Karnataka,11729,1158.6,10.12,0,False,Geospatial_Crime_Analytics
+2024,Tamil Nadu,11353,496.1,22.88,0,False,Geospatial_Crime_Analytics
+2024,Rajasthan,8970,545.3,16.45,0,False,Geospatial_Crime_Analytics
+2024,Madhya Pradesh,15172,809.2,18.75,0,False,Geospatial_Crime_Analytics
+2024,Gujarat,10636,817.7,13.01,0,False,Geospatial_Crime_Analytics
+2024,Telangana,14338,187.2,76.59,0,False,Geospatial_Crime_Analytics
+2024,Kerala,13275,253.9,52.28,0,False,Geospatial_Crime_Analytics
+2024,Punjab,5486,736.9,7.44,0,False,Geospatial_Crime_Analytics
+2024,Bihar,13013,182.1,71.46,0,False,Geospatial_Crime_Analytics
+2024,Haryana,5288,699.5,7.56,0,False,Geospatial_Crime_Analytics
+2024,Odisha,14977,1189.9,12.59,0,False,Geospatial_Crime_Analytics
+2024,Assam,3945,238.6,16.53,0,False,Geospatial_Crime_Analytics
+2024,Chhattisgarh,9742,867.8,11.23,0,False,Geospatial_Crime_Analytics
+2024,Jharkhand,4566,633.2,7.21,0,False,Geospatial_Crime_Analytics
+2024,Andhra Pradesh,8646,1029.4,8.4,0,False,Geospatial_Crime_Analytics
+2024,Uttarakhand,5059,742.4,6.81,0,False,Geospatial_Crime_Analytics

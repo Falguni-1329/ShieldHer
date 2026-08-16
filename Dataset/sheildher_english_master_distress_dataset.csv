@@ -1,0 +1,495 @@
+id,category_id,category_name,phrase,english_meaning,subcategory,female_sentiment_level,acoustic_distress_score,false_positive_risk,urgency_level,target_action
+1,1,EMERGENCY HELP REQUEST,help,Help me,call_for_help,0.85,0.88,medium,high,auto_call_sms_live_location
+2,1,EMERGENCY HELP REQUEST,help me,Help me,call_for_help,0.90,0.92,low,critical,auto_call_sms_live_location
+3,1,EMERGENCY HELP REQUEST,please help,Please help me,call_for_help,0.88,0.90,low,high,auto_call_sms_live_location
+4,1,EMERGENCY HELP REQUEST,help me please,Help me please,call_for_help,0.92,0.93,low,critical,auto_call_sms_live_location
+5,1,EMERGENCY HELP REQUEST,someone help,Someone help me,call_for_help,0.95,0.94,low,critical,auto_call_sms_live_location
+6,1,EMERGENCY HELP REQUEST,somebody help,Somebody help me,call_for_help,0.95,0.94,low,critical,auto_call_sms_live_location
+7,1,EMERGENCY HELP REQUEST,can anyone help,Can anyone help,call_for_help,0.85,0.86,medium,high,auto_call_sms_live_location
+8,1,EMERGENCY HELP REQUEST,is anyone there,Is anyone there,call_for_help,0.82,0.84,medium,high,auto_call_sms_live_location
+9,1,EMERGENCY HELP REQUEST,please save me,Please save me,call_for_help,0.98,0.97,low,critical,auto_call_sms_live_location
+10,1,EMERGENCY HELP REQUEST,save me,Save me,call_for_help,0.96,0.95,low,critical,auto_call_sms_live_location
+11,1,EMERGENCY HELP REQUEST,rescue me,Rescue me,call_for_help,0.94,0.93,low,critical,auto_call_sms_live_location
+12,1,EMERGENCY HELP REQUEST,I need help,I need help,call_for_help,0.88,0.89,low,high,auto_call_sms_live_location
+13,1,EMERGENCY HELP REQUEST,I need immediate help,I need immediate help,call_for_help,0.96,0.96,low,critical,auto_call_sms_live_location
+14,1,EMERGENCY HELP REQUEST,I need assistance,I need assistance,call_for_help,0.80,0.82,medium,high,auto_call_sms_live_location
+15,1,EMERGENCY HELP REQUEST,please rescue me,Please rescue me,call_for_help,0.95,0.95,low,critical,auto_call_sms_live_location
+16,1,EMERGENCY HELP REQUEST,I'm in danger,I am in danger,danger_alert,0.97,0.98,low,critical,auto_call_sms_live_location
+17,1,EMERGENCY HELP REQUEST,I'm not safe,I am not safe,danger_alert,0.92,0.93,low,critical,auto_call_sms_live_location
+18,1,EMERGENCY HELP REQUEST,emergency,Emergency,danger_alert,0.90,0.91,low,critical,auto_call_sms_live_location
+19,1,EMERGENCY HELP REQUEST,SOS,SOS alert,danger_alert,0.99,0.99,low,critical,auto_call_sms_live_location
+20,1,EMERGENCY HELP REQUEST,please come quickly,Please come quickly,call_for_help,0.91,0.92,low,critical,auto_call_sms_live_location
+21,1,EMERGENCY HELP REQUEST,help me now,Help me now,call_for_help,0.95,0.96,low,critical,auto_call_sms_live_location
+22,1,EMERGENCY HELP REQUEST,please don't leave me,Please don't leave me,plea_for_help,0.89,0.88,medium,high,auto_call_sms_live_location
+23,1,EMERGENCY HELP REQUEST,please somebody help,Please somebody help,call_for_help,0.94,0.95,low,critical,auto_call_sms_live_location
+24,1,EMERGENCY HELP REQUEST,I need emergency help,I need emergency help,call_for_help,0.97,0.97,low,critical,auto_call_sms_live_location
+25,1,EMERGENCY HELP REQUEST,I'm trapped,I am trapped,trapped_alert,0.96,0.96,low,critical,auto_call_sms_live_location
+26,1,EMERGENCY HELP REQUEST,I can't get out,I cannot get out,trapped_alert,0.93,0.94,low,critical,auto_call_sms_live_location
+27,1,EMERGENCY HELP REQUEST,I need someone,I need someone,call_for_help,0.85,0.86,medium,high,auto_call_sms_live_location
+28,1,EMERGENCY HELP REQUEST,please respond,Please respond,call_for_help,0.80,0.81,medium,high,auto_call_sms_live_location
+29,1,EMERGENCY HELP REQUEST,someone please,Someone please help,call_for_help,0.91,0.92,low,high,auto_call_sms_live_location
+30,1,EMERGENCY HELP REQUEST,please help me now,Please help me now,call_for_help,0.96,0.97,low,critical,auto_call_sms_live_location
+
+31,2,STALKING / FOLLOWING,stop following me,Stop following me,stalking_alert,0.92,0.90,low,critical,auto_call_sms_live_location
+32,2,STALKING / FOLLOWING,don't follow me,Do not follow me,stalking_alert,0.90,0.88,low,high,auto_call_sms_live_location
+33,2,STALKING / FOLLOWING,leave me alone,Leave me alone,resistance,0.88,0.87,medium,high,auto_call_sms_live_location
+34,2,STALKING / FOLLOWING,why are you following me,Why are you following me,stalking_alert,0.89,0.88,low,high,auto_call_sms_live_location
+35,2,STALKING / FOLLOWING,someone is following me,Someone is following me,stalking_alert,0.95,0.94,low,critical,auto_call_sms_live_location
+36,2,STALKING / FOLLOWING,please stop following me,Please stop following me,stalking_alert,0.91,0.90,low,critical,auto_call_sms_live_location
+37,2,STALKING / FOLLOWING,go away,Go away,verbal_warning,0.82,0.80,medium,high,auto_call_sms_live_location
+38,2,STALKING / FOLLOWING,stay away,Stay away,verbal_warning,0.85,0.84,medium,high,auto_call_sms_live_location
+39,2,STALKING / FOLLOWING,keep away,Keep away,verbal_warning,0.84,0.83,medium,high,auto_call_sms_live_location
+40,2,STALKING / FOLLOWING,don't come near me,Do not come near me,verbal_warning,0.89,0.88,low,critical,auto_call_sms_live_location
+41,2,STALKING / FOLLOWING,don't walk behind me,Do not walk behind me,stalking_alert,0.88,0.87,low,high,auto_call_sms_live_location
+42,2,STALKING / FOLLOWING,don't chase me,Do not chase me,stalking_alert,0.91,0.90,low,critical,auto_call_sms_live_location
+43,2,STALKING / FOLLOWING,stop chasing me,Stop chasing me,stalking_alert,0.93,0.92,low,critical,auto_call_sms_live_location
+44,2,STALKING / FOLLOWING,back off,Back off,verbal_resistance,0.85,0.84,medium,high,auto_call_sms_live_location
+45,2,STALKING / FOLLOWING,who are you,Who are you,confrontation,0.78,0.76,medium,medium,auto_call_sms_live_location
+46,2,STALKING / FOLLOWING,what do you want,What do you want,confrontation,0.80,0.78,medium,high,auto_call_sms_live_location
+47,2,STALKING / FOLLOWING,please leave me alone,Please leave me alone,resistance,0.90,0.89,low,high,auto_call_sms_live_location
+48,2,STALKING / FOLLOWING,I don't know you,I do not know you,confrontation,0.82,0.80,medium,high,auto_call_sms_live_location
+49,2,STALKING / FOLLOWING,you're making me uncomfortable,You are making me uncomfortable,harassment_warning,0.86,0.85,low,high,auto_call_sms_live_location
+50,2,STALKING / FOLLOWING,don't come closer,Do not come closer,verbal_warning,0.89,0.88,low,critical,auto_call_sms_live_location
+51,2,STALKING / FOLLOWING,stay back,Stay back,verbal_warning,0.87,0.86,medium,high,auto_call_sms_live_location
+52,2,STALKING / FOLLOWING,leave now,Leave now,verbal_command,0.84,0.83,medium,high,auto_call_sms_live_location
+53,2,STALKING / FOLLOWING,please go away,Please go away,verbal_warning,0.85,0.84,medium,high,auto_call_sms_live_location
+54,2,STALKING / FOLLOWING,don't keep following me,Do not keep following me,stalking_alert,0.92,0.91,low,critical,auto_call_sms_live_location
+55,2,STALKING / FOLLOWING,stop watching me,Stop watching me,surveillance_alert,0.88,0.87,low,high,auto_call_sms_live_location
+56,2,STALKING / FOLLOWING,don't wait for me,Do not wait for me,stalking_alert,0.84,0.83,medium,high,auto_call_sms_live_location
+57,2,STALKING / FOLLOWING,leave me alone please,Leave me alone please,resistance,0.90,0.89,low,high,auto_call_sms_live_location
+58,2,STALKING / FOLLOWING,stay away from me,Stay away from me,verbal_warning,0.89,0.88,low,high,auto_call_sms_live_location
+59,2,STALKING / FOLLOWING,go somewhere else,Go somewhere else,verbal_command,0.80,0.78,medium,medium,auto_call_sms_live_location
+60,2,STALKING / FOLLOWING,don't approach me,Do not approach me,verbal_warning,0.88,0.87,low,high,auto_call_sms_live_location
+
+61,3,HARASSMENT / EVE TEASING,stop bothering me,Stop bothering me,harassment_warning,0.86,0.85,low,high,auto_call_sms_live_location
+62,3,HARASSMENT / EVE TEASING,leave me alone,Leave me alone,harassment_warning,0.88,0.87,medium,high,auto_call_sms_live_location
+63,3,HARASSMENT / EVE TEASING,don't talk to me,Do not talk to me,verbal_refusal,0.82,0.80,medium,medium,auto_call_sms_live_location
+64,3,HARASSMENT / EVE TEASING,don't tease me,Do not tease me,eve_teasing_alert,0.89,0.88,low,high,auto_call_sms_live_location
+65,3,HARASSMENT / EVE TEASING,stop harassing me,Stop harassing me,harassment_warning,0.94,0.93,low,critical,auto_call_sms_live_location
+66,3,HARASSMENT / EVE TEASING,please stop,Please stop,verbal_refusal,0.85,0.84,medium,high,auto_call_sms_live_location
+67,3,HARASSMENT / EVE TEASING,go away,Go away,verbal_command,0.82,0.80,medium,high,auto_call_sms_live_location
+68,3,HARASSMENT / EVE TEASING,don't disturb me,Do not disturb me,verbal_refusal,0.80,0.78,medium,medium,auto_call_sms_live_location
+69,3,HARASSMENT / EVE TEASING,respect me,Respect me,verbal_boundary,0.83,0.81,medium,medium,auto_call_sms_live_location
+70,3,HARASSMENT / EVE TEASING,mind your own business,Mind your own business,verbal_refusal,0.78,0.76,medium,medium,auto_call_sms_live_location
+71,3,HARASSMENT / EVE TEASING,leave me,Leave me,verbal_refusal,0.85,0.84,medium,high,auto_call_sms_live_location
+72,3,HARASSMENT / EVE TEASING,I said no,I said no,explicit_consent_refusal,0.90,0.89,low,high,auto_call_sms_live_location
+73,3,HARASSMENT / EVE TEASING,stop it,Stop it,verbal_command,0.84,0.83,medium,high,auto_call_sms_live_location
+74,3,HARASSMENT / EVE TEASING,don't behave like that,Do not behave like that,verbal_boundary,0.82,0.80,medium,medium,auto_call_sms_live_location
+75,3,HARASSMENT / EVE TEASING,don't speak to me,Do not speak to me,verbal_refusal,0.81,0.79,medium,medium,auto_call_sms_live_location
+76,3,HARASSMENT / EVE TEASING,leave now,Leave now,verbal_command,0.85,0.84,medium,high,auto_call_sms_live_location
+77,3,HARASSMENT / EVE TEASING,don't annoy me,Do not annoy me,verbal_refusal,0.79,0.77,medium,medium,auto_call_sms_live_location
+78,3,HARASSMENT / EVE TEASING,don't trouble me,Do not trouble me,verbal_refusal,0.82,0.80,medium,medium,auto_call_sms_live_location
+79,3,HARASSMENT / EVE TEASING,keep away,Keep away,verbal_boundary,0.85,0.84,medium,high,auto_call_sms_live_location
+80,3,HARASSMENT / EVE TEASING,stop following me,Stop following me,stalking_alert,0.92,0.91,low,critical,auto_call_sms_live_location
+81,3,HARASSMENT / EVE TEASING,don't make comments,Do not make comments,eve_teasing_alert,0.86,0.85,low,high,auto_call_sms_live_location
+82,3,HARASSMENT / EVE TEASING,don't shout at me,Do not shout at me,conflict_alert,0.83,0.82,medium,medium,auto_call_sms_live_location
+83,3,HARASSMENT / EVE TEASING,don't call me,Do not call me,verbal_refusal,0.80,0.78,medium,medium,auto_call_sms_live_location
+84,3,HARASSMENT / EVE TEASING,leave me alone please,Leave me alone please,verbal_refusal,0.89,0.88,low,high,auto_call_sms_live_location
+85,3,HARASSMENT / EVE TEASING,please respect me,Please respect me,verbal_boundary,0.84,0.82,medium,medium,auto_call_sms_live_location
+
+86,4,SEXUAL HARASSMENT,don't touch me,Do not touch me,physical_boundary,0.95,0.94,low,critical,auto_call_sms_live_location
+87,4,SEXUAL HARASSMENT,keep your hands off me,Keep your hands off me,physical_boundary,0.96,0.95,low,critical,auto_call_sms_live_location
+88,4,SEXUAL HARASSMENT,stop touching me,Stop touching me,physical_boundary,0.97,0.96,low,critical,auto_call_sms_live_location
+89,4,SEXUAL HARASSMENT,leave my hand,Leave my hand,physical_restraint,0.94,0.93,low,critical,auto_call_sms_live_location
+90,4,SEXUAL HARASSMENT,don't grab me,Do not grab me,physical_assault,0.96,0.95,low,critical,auto_call_sms_live_location
+91,4,SEXUAL HARASSMENT,stay away,Stay away,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+92,4,SEXUAL HARASSMENT,don't come near me,Do not come near me,verbal_warning,0.89,0.88,low,high,auto_call_sms_live_location
+93,4,SEXUAL HARASSMENT,respect my space,Respect my space,physical_boundary,0.85,0.84,medium,high,auto_call_sms_live_location
+94,4,SEXUAL HARASSMENT,back off,Back off,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+95,4,SEXUAL HARASSMENT,leave me alone,Leave me alone,resistance,0.88,0.87,medium,high,auto_call_sms_live_location
+96,4,SEXUAL HARASSMENT,don't force me,Do not force me,forced_coercion,0.96,0.95,low,critical,auto_call_sms_live_location
+97,4,SEXUAL HARASSMENT,let me go,Let me go,physical_restraint,0.95,0.94,low,critical,auto_call_sms_live_location
+98,4,SEXUAL HARASSMENT,I said no,I said no,consent_refusal,0.92,0.91,low,critical,auto_call_sms_live_location
+99,4,SEXUAL HARASSMENT,no means no,No means no,consent_refusal,0.94,0.93,low,critical,auto_call_sms_live_location
+100,4,SEXUAL HARASSMENT,please stop,Please stop,verbal_refusal,0.86,0.85,medium,high,auto_call_sms_live_location
+101,4,SEXUAL HARASSMENT,leave immediately,Leave immediately,verbal_command,0.88,0.87,medium,high,auto_call_sms_live_location
+102,4,SEXUAL HARASSMENT,don't touch my body,Do not touch my body,physical_boundary,0.98,0.97,low,critical,auto_call_sms_live_location
+103,4,SEXUAL HARASSMENT,don't come closer,Do not come closer,verbal_warning,0.89,0.88,low,high,auto_call_sms_live_location
+104,4,SEXUAL HARASSMENT,go away,Go away,verbal_command,0.82,0.80,medium,high,auto_call_sms_live_location
+105,4,SEXUAL HARASSMENT,stop harassing me,Stop harassing me,harassment_alert,0.94,0.93,low,critical,auto_call_sms_live_location
+106,4,SEXUAL HARASSMENT,don't stand so close,Do not stand so close,physical_boundary,0.87,0.86,medium,high,auto_call_sms_live_location
+107,4,SEXUAL HARASSMENT,leave me now,Leave me now,verbal_command,0.88,0.87,low,high,auto_call_sms_live_location
+108,4,SEXUAL HARASSMENT,please leave,Please leave,verbal_command,0.84,0.83,medium,high,auto_call_sms_live_location
+109,4,SEXUAL HARASSMENT,stay back,Stay back,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+110,4,SEXUAL HARASSMENT,respect my boundaries,Respect my boundaries,physical_boundary,0.88,0.86,medium,high,auto_call_sms_live_location
+
+111,5,PHYSICAL ASSAULT,don't hit me,Do not hit me,physical_violence,0.97,0.96,low,critical,auto_call_sms_live_location
+112,5,PHYSICAL ASSAULT,stop hitting me,Stop hitting me,physical_violence,0.98,0.97,low,critical,auto_call_sms_live_location
+113,5,PHYSICAL ASSAULT,don't hurt me,Do not hurt me,physical_violence,0.96,0.95,low,critical,auto_call_sms_live_location
+114,5,PHYSICAL ASSAULT,help me,Help me,call_for_help,0.92,0.93,low,critical,auto_call_sms_live_location
+115,5,PHYSICAL ASSAULT,please help,Please help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+116,5,PHYSICAL ASSAULT,stop attacking me,Stop attacking me,physical_violence,0.99,0.98,low,critical,auto_call_sms_live_location
+117,5,PHYSICAL ASSAULT,leave me alone,Leave me alone,resistance,0.88,0.87,medium,high,auto_call_sms_live_location
+118,5,PHYSICAL ASSAULT,someone help,Someone help,call_for_help,0.95,0.94,low,critical,auto_call_sms_live_location
+119,5,PHYSICAL ASSAULT,save me,Save me,call_for_help,0.96,0.95,low,critical,auto_call_sms_live_location
+120,5,PHYSICAL ASSAULT,stop,Stop,verbal_command,0.85,0.84,medium,high,auto_call_sms_live_location
+121,5,PHYSICAL ASSAULT,let me go,Let me go,physical_restraint,0.95,0.94,low,critical,auto_call_sms_live_location
+122,5,PHYSICAL ASSAULT,don't beat me,Do not beat me,physical_violence,0.97,0.96,low,critical,auto_call_sms_live_location
+123,5,PHYSICAL ASSAULT,I am hurt,I am hurt,injury_alert,0.96,0.95,low,critical,auto_call_sms_live_location
+124,5,PHYSICAL ASSAULT,please stop,Please stop,verbal_refusal,0.86,0.85,medium,high,auto_call_sms_live_location
+125,5,PHYSICAL ASSAULT,don't push me,Do not push me,physical_violence,0.92,0.91,low,critical,auto_call_sms_live_location
+126,5,PHYSICAL ASSAULT,don't kick me,Do not kick me,physical_violence,0.96,0.95,low,critical,auto_call_sms_live_location
+127,5,PHYSICAL ASSAULT,don't slap me,Do not slap me,physical_violence,0.95,0.94,low,critical,auto_call_sms_live_location
+128,5,PHYSICAL ASSAULT,I need help,I need help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+129,5,PHYSICAL ASSAULT,I'm injured,I am injured,injury_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+130,5,PHYSICAL ASSAULT,stop hurting me,Stop hurting me,physical_violence,0.98,0.97,low,critical,auto_call_sms_live_location
+131,5,PHYSICAL ASSAULT,please don't hurt me,Please do not hurt me,physical_violence,0.96,0.95,low,critical,auto_call_sms_live_location
+132,5,PHYSICAL ASSAULT,leave me,Leave me,verbal_refusal,0.85,0.84,medium,high,auto_call_sms_live_location
+133,5,PHYSICAL ASSAULT,I can't breathe,I cannot breathe,life_threatening,0.99,0.99,low,critical,auto_call_sms_live_location
+134,5,PHYSICAL ASSAULT,call someone,Call someone,call_for_help,0.90,0.89,low,critical,auto_call_sms_live_location
+135,5,PHYSICAL ASSAULT,call for help,Call for help,call_for_help,0.92,0.91,low,critical,auto_call_sms_live_location
+
+136,6,ATTEMPTED SEXUAL ASSAULT,leave me,Leave me,sexual_assault_attempt,0.88,0.87,medium,high,auto_call_sms_live_location
+137,6,ATTEMPTED SEXUAL ASSAULT,don't touch me,Do not touch me,sexual_assault_attempt,0.96,0.95,low,critical,auto_call_sms_live_location
+138,6,ATTEMPTED SEXUAL ASSAULT,let me go,Let me go,physical_restraint,0.96,0.95,low,critical,auto_call_sms_live_location
+139,6,ATTEMPTED SEXUAL ASSAULT,stop,Stop,verbal_command,0.85,0.84,medium,high,auto_call_sms_live_location
+140,6,ATTEMPTED SEXUAL ASSAULT,help me,Help me,call_for_help,0.92,0.93,low,critical,auto_call_sms_live_location
+141,6,ATTEMPTED SEXUAL ASSAULT,save me,Save me,call_for_help,0.96,0.95,low,critical,auto_call_sms_live_location
+142,6,ATTEMPTED SEXUAL ASSAULT,please help,Please help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+143,6,ATTEMPTED SEXUAL ASSAULT,keep away,Keep away,verbal_warning,0.85,0.84,medium,high,auto_call_sms_live_location
+144,6,ATTEMPTED SEXUAL ASSAULT,don't come near me,Do not come near me,verbal_warning,0.89,0.88,low,high,auto_call_sms_live_location
+145,6,ATTEMPTED SEXUAL ASSAULT,don't force me,Do not force me,forced_coercion,0.97,0.96,low,critical,auto_call_sms_live_location
+146,6,ATTEMPTED SEXUAL ASSAULT,don't touch my body,Do not touch my body,sexual_assault_attempt,0.99,0.98,low,critical,auto_call_sms_live_location
+147,6,ATTEMPTED SEXUAL ASSAULT,stay away,Stay away,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+148,6,ATTEMPTED SEXUAL ASSAULT,get off me,Get off me,sexual_assault_attempt,0.99,0.98,low,critical,auto_call_sms_live_location
+149,6,ATTEMPTED SEXUAL ASSAULT,leave my hand,Leave my hand,physical_restraint,0.94,0.93,low,critical,auto_call_sms_live_location
+150,6,ATTEMPTED SEXUAL ASSAULT,please stop,Please stop,verbal_refusal,0.86,0.85,medium,high,auto_call_sms_live_location
+151,6,ATTEMPTED SEXUAL ASSAULT,don't hurt me,Do not hurt me,physical_violence,0.96,0.95,low,critical,auto_call_sms_live_location
+152,6,ATTEMPTED SEXUAL ASSAULT,I said no,I said no,consent_refusal,0.94,0.93,low,critical,auto_call_sms_live_location
+153,6,ATTEMPTED SEXUAL ASSAULT,no,No,consent_refusal,0.82,0.80,medium,high,auto_call_sms_live_location
+154,6,ATTEMPTED SEXUAL ASSAULT,stop it,Stop it,verbal_command,0.84,0.83,medium,high,auto_call_sms_live_location
+155,6,ATTEMPTED SEXUAL ASSAULT,leave immediately,Leave immediately,verbal_command,0.88,0.87,medium,high,auto_call_sms_live_location
+156,6,ATTEMPTED SEXUAL ASSAULT,help,Help,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+157,6,ATTEMPTED SEXUAL ASSAULT,go away,Go away,verbal_command,0.82,0.80,medium,high,auto_call_sms_live_location
+158,6,ATTEMPTED SEXUAL ASSAULT,don't come closer,Do not come closer,verbal_warning,0.89,0.88,low,high,auto_call_sms_live_location
+159,6,ATTEMPTED SEXUAL ASSAULT,stay back,Stay back,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+160,6,ATTEMPTED SEXUAL ASSAULT,please leave me,Please leave me,verbal_refusal,0.89,0.88,low,high,auto_call_sms_live_location
+
+161,7,KIDNAPPING / FORCED ENTRY,don't pull me,Do not pull me,abduction_alert,0.95,0.94,low,critical,auto_call_sms_live_location
+162,7,KIDNAPPING / FORCED ENTRY,let me go,Let me go,physical_restraint,0.95,0.94,low,critical,auto_call_sms_live_location
+163,7,KIDNAPPING / FORCED ENTRY,leave me,Leave me,verbal_refusal,0.85,0.84,medium,high,auto_call_sms_live_location
+164,7,KIDNAPPING / FORCED ENTRY,don't drag me,Do not drag me,abduction_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+165,7,KIDNAPPING / FORCED ENTRY,don't force me,Do not force me,forced_coercion,0.96,0.95,low,critical,auto_call_sms_live_location
+166,7,KIDNAPPING / FORCED ENTRY,help,Help,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+167,7,KIDNAPPING / FORCED ENTRY,save me,Save me,call_for_help,0.96,0.95,low,critical,auto_call_sms_live_location
+168,7,KIDNAPPING / FORCED ENTRY,someone help,Someone help,call_for_help,0.95,0.94,low,critical,auto_call_sms_live_location
+169,7,KIDNAPPING / FORCED ENTRY,don't push me,Do not push me,physical_violence,0.92,0.91,low,critical,auto_call_sms_live_location
+170,7,KIDNAPPING / FORCED ENTRY,don't take me,Do not take me,abduction_alert,0.98,0.97,low,critical,auto_call_sms_live_location
+171,7,KIDNAPPING / FORCED ENTRY,where are you taking me,Where are you taking me,abduction_alert,0.98,0.97,low,critical,auto_call_sms_live_location
+172,7,KIDNAPPING / FORCED ENTRY,please stop,Please stop,verbal_refusal,0.86,0.85,medium,high,auto_call_sms_live_location
+173,7,KIDNAPPING / FORCED ENTRY,don't make me get in,Do not make me get in,vehicle_abduction,0.98,0.97,low,critical,auto_call_sms_live_location
+174,7,KIDNAPPING / FORCED ENTRY,don't kidnap me,Do not kidnap me,abduction_alert,0.99,0.99,low,critical,auto_call_sms_live_location
+175,7,KIDNAPPING / FORCED ENTRY,let me out,Let me out,confinement_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+176,7,KIDNAPPING / FORCED ENTRY,stop the car,Stop the car,vehicle_abduction,0.96,0.95,low,critical,auto_call_sms_live_location
+177,7,KIDNAPPING / FORCED ENTRY,open the door,Open the door,confinement_alert,0.92,0.91,low,critical,auto_call_sms_live_location
+178,7,KIDNAPPING / FORCED ENTRY,please let me go,Please let me go,physical_restraint,0.95,0.94,low,critical,auto_call_sms_live_location
+179,7,KIDNAPPING / FORCED ENTRY,don't lock me in,Do not lock me in,confinement_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+180,7,KIDNAPPING / FORCED ENTRY,I want to leave,I want to leave,confinement_alert,0.90,0.89,low,high,auto_call_sms_live_location
+181,7,KIDNAPPING / FORCED ENTRY,take me home,Take me home,plea_for_safety,0.88,0.87,medium,high,auto_call_sms_live_location
+182,7,KIDNAPPING / FORCED ENTRY,I don't know you,I do not know you,stranger_danger,0.85,0.84,medium,high,auto_call_sms_live_location
+183,7,KIDNAPPING / FORCED ENTRY,don't move me,Do not move me,physical_restraint,0.91,0.90,low,critical,auto_call_sms_live_location
+184,7,KIDNAPPING / FORCED ENTRY,help me please,Help me please,call_for_help,0.92,0.93,low,critical,auto_call_sms_live_location
+185,7,KIDNAPPING / FORCED ENTRY,leave me alone,Leave me alone,resistance,0.88,0.87,medium,high,auto_call_sms_live_location
+
+186,8,DOMESTIC VIOLENCE,stop hitting me,Stop hitting me,domestic_violence,0.98,0.97,low,critical,auto_call_sms_live_location
+187,8,DOMESTIC VIOLENCE,please stop,Please stop,verbal_refusal,0.86,0.85,medium,high,auto_call_sms_live_location
+188,8,DOMESTIC VIOLENCE,don't hurt me,Do not hurt me,domestic_violence,0.96,0.95,low,critical,auto_call_sms_live_location
+189,8,DOMESTIC VIOLENCE,leave me alone,Leave me alone,resistance,0.88,0.87,medium,high,auto_call_sms_live_location
+190,8,DOMESTIC VIOLENCE,help me,Help me,call_for_help,0.92,0.93,low,critical,auto_call_sms_live_location
+191,8,DOMESTIC VIOLENCE,please help,Please help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+192,8,DOMESTIC VIOLENCE,don't beat me,Do not beat me,domestic_violence,0.97,0.96,low,critical,auto_call_sms_live_location
+193,8,DOMESTIC VIOLENCE,don't shout at me,Do not shout at me,verbal_abuse,0.83,0.82,medium,medium,auto_call_sms_live_location
+194,8,DOMESTIC VIOLENCE,stop hurting me,Stop hurting me,domestic_violence,0.98,0.97,low,critical,auto_call_sms_live_location
+195,8,DOMESTIC VIOLENCE,I am scared,I am scared,panic_state,0.92,0.91,low,critical,auto_call_sms_live_location
+196,8,DOMESTIC VIOLENCE,save me,Save me,call_for_help,0.96,0.95,low,critical,auto_call_sms_live_location
+197,8,DOMESTIC VIOLENCE,stop attacking me,Stop attacking me,domestic_violence,0.99,0.98,low,critical,auto_call_sms_live_location
+198,8,DOMESTIC VIOLENCE,don't threaten me,Do not threaten me,threat_alert,0.94,0.93,low,critical,auto_call_sms_live_location
+199,8,DOMESTIC VIOLENCE,someone help,Someone help,call_for_help,0.95,0.94,low,critical,auto_call_sms_live_location
+200,8,DOMESTIC VIOLENCE,call the police,Call the police,police_alert,0.96,0.96,low,critical,auto_call_sms_live_location
+201,8,DOMESTIC VIOLENCE,I need help,I need help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+202,8,DOMESTIC VIOLENCE,leave me,Leave me,verbal_refusal,0.85,0.84,medium,high,auto_call_sms_live_location
+203,8,DOMESTIC VIOLENCE,stop this,Stop this,verbal_refusal,0.84,0.83,medium,high,auto_call_sms_live_location
+204,8,DOMESTIC VIOLENCE,don't push me,Do not push me,domestic_violence,0.92,0.91,low,critical,auto_call_sms_live_location
+205,8,DOMESTIC VIOLENCE,please leave,Please leave,verbal_command,0.84,0.83,medium,high,auto_call_sms_live_location
+206,8,DOMESTIC VIOLENCE,don't throw things,Do not throw things,violent_outburst,0.91,0.90,low,critical,auto_call_sms_live_location
+207,8,DOMESTIC VIOLENCE,please calm down,Please calm down,de-escalation,0.80,0.78,medium,medium,auto_call_sms_live_location
+208,8,DOMESTIC VIOLENCE,stop yelling,Stop yelling,verbal_abuse,0.82,0.80,medium,medium,auto_call_sms_live_location
+209,8,DOMESTIC VIOLENCE,leave me alone now,Leave me alone now,resistance,0.89,0.88,low,high,auto_call_sms_live_location
+210,8,DOMESTIC VIOLENCE,I don't feel safe,I do not feel safe,panic_state,0.93,0.92,low,critical,auto_call_sms_live_location
+
+211,9,FORCED TOUCH / MOLESTATION,don't touch me,Do not touch me,molestation_alert,0.95,0.94,low,critical,auto_call_sms_live_location
+212,9,FORCED TOUCH / MOLESTATION,leave my hand,Leave my hand,physical_restraint,0.94,0.93,low,critical,auto_call_sms_live_location
+213,9,FORCED TOUCH / MOLESTATION,take your hands off,Take your hands off me,molestation_alert,0.96,0.95,low,critical,auto_call_sms_live_location
+214,9,FORCED TOUCH / MOLESTATION,don't grab me,Do not grab me,molestation_alert,0.96,0.95,low,critical,auto_call_sms_live_location
+215,9,FORCED TOUCH / MOLESTATION,move away,Move away,verbal_warning,0.84,0.83,medium,high,auto_call_sms_live_location
+216,9,FORCED TOUCH / MOLESTATION,stop touching me,Stop touching me,molestation_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+217,9,FORCED TOUCH / MOLESTATION,leave me,Leave me,verbal_refusal,0.85,0.84,medium,high,auto_call_sms_live_location
+218,9,FORCED TOUCH / MOLESTATION,don't hold me,Do not hold me,physical_restraint,0.93,0.92,low,critical,auto_call_sms_live_location
+219,9,FORCED TOUCH / MOLESTATION,help,Help,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+220,9,FORCED TOUCH / MOLESTATION,someone help,Someone help,call_for_help,0.95,0.94,low,critical,auto_call_sms_live_location
+221,9,FORCED TOUCH / MOLESTATION,let me go,Let me go,physical_restraint,0.95,0.94,low,critical,auto_call_sms_live_location
+222,9,FORCED TOUCH / MOLESTATION,don't come near me,Do not come near me,verbal_warning,0.89,0.88,low,high,auto_call_sms_live_location
+223,9,FORCED TOUCH / MOLESTATION,back off,Back off,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+224,9,FORCED TOUCH / MOLESTATION,stop,Stop,verbal_command,0.85,0.84,medium,high,auto_call_sms_live_location
+225,9,FORCED TOUCH / MOLESTATION,please stop,Please stop,verbal_refusal,0.86,0.85,medium,high,auto_call_sms_live_location
+226,9,FORCED TOUCH / MOLESTATION,leave immediately,Leave immediately,verbal_command,0.88,0.87,medium,high,auto_call_sms_live_location
+227,9,FORCED TOUCH / MOLESTATION,don't push me,Do not push me,physical_violence,0.92,0.91,low,critical,auto_call_sms_live_location
+228,9,FORCED TOUCH / MOLESTATION,don't touch my body,Do not touch my body,molestation_alert,0.99,0.98,low,critical,auto_call_sms_live_location
+229,9,FORCED TOUCH / MOLESTATION,keep away,Keep away,verbal_warning,0.85,0.84,medium,high,auto_call_sms_live_location
+230,9,FORCED TOUCH / MOLESTATION,go away,Go away,verbal_command,0.82,0.80,medium,high,auto_call_sms_live_location
+231,9,FORCED TOUCH / MOLESTATION,don't stand close,Do not stand close,physical_boundary,0.86,0.85,medium,high,auto_call_sms_live_location
+232,9,FORCED TOUCH / MOLESTATION,respect my space,Respect my space,physical_boundary,0.85,0.84,medium,high,auto_call_sms_live_location
+233,9,FORCED TOUCH / MOLESTATION,leave me alone,Leave me alone,resistance,0.88,0.87,medium,high,auto_call_sms_live_location
+234,9,FORCED TOUCH / MOLESTATION,stop grabbing me,Stop grabbing me,molestation_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+235,9,FORCED TOUCH / MOLESTATION,leave now,Leave now,verbal_command,0.85,0.84,medium,high,auto_call_sms_live_location
+
+236,10,THREAT WITH WEAPON,he has a knife,He has a knife,weapon_threat,0.99,0.99,low,critical,auto_call_sms_live_location
+237,10,THREAT WITH WEAPON,she has a knife,She has a knife,weapon_threat,0.99,0.99,low,critical,auto_call_sms_live_location
+238,10,THREAT WITH WEAPON,he has a gun,He has a gun,weapon_threat,0.99,0.99,low,critical,auto_call_sms_live_location
+239,10,THREAT WITH WEAPON,she has a gun,She has a gun,weapon_threat,0.99,0.99,low,critical,auto_call_sms_live_location
+240,10,THREAT WITH WEAPON,weapon,Weapon detected,weapon_threat,0.97,0.97,low,critical,auto_call_sms_live_location
+241,10,THREAT WITH WEAPON,knife,Knife threat,weapon_threat,0.98,0.98,low,critical,auto_call_sms_live_location
+242,10,THREAT WITH WEAPON,gun,Gun threat,weapon_threat,0.99,0.99,low,critical,auto_call_sms_live_location
+243,10,THREAT WITH WEAPON,please help,Please help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+244,10,THREAT WITH WEAPON,call the police,Call the police,police_alert,0.96,0.96,low,critical,auto_call_sms_live_location
+245,10,THREAT WITH WEAPON,save me,Save me,call_for_help,0.96,0.95,low,critical,auto_call_sms_live_location
+246,10,THREAT WITH WEAPON,I am being threatened,I am being threatened,threat_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+247,10,THREAT WITH WEAPON,don't hurt me,Do not hurt me,physical_violence,0.96,0.95,low,critical,auto_call_sms_live_location
+248,10,THREAT WITH WEAPON,stay away,Stay away,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+249,10,THREAT WITH WEAPON,please stop,Please stop,verbal_refusal,0.86,0.85,medium,high,auto_call_sms_live_location
+250,10,THREAT WITH WEAPON,someone help,Someone help,call_for_help,0.95,0.94,low,critical,auto_call_sms_live_location
+251,10,THREAT WITH WEAPON,emergency,Emergency,danger_alert,0.90,0.91,low,critical,auto_call_sms_live_location
+252,10,THREAT WITH WEAPON,help,Help,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+253,10,THREAT WITH WEAPON,he is attacking me,He is attacking me,attack_in_progress,0.99,0.99,low,critical,auto_call_sms_live_location
+254,10,THREAT WITH WEAPON,she is attacking me,She is attacking me,attack_in_progress,0.99,0.99,low,critical,auto_call_sms_live_location
+255,10,THREAT WITH WEAPON,I am in danger,I am in danger,danger_alert,0.97,0.98,low,critical,auto_call_sms_live_location
+256,10,THREAT WITH WEAPON,they have a weapon,They have a weapon,weapon_threat,0.99,0.99,low,critical,auto_call_sms_live_location
+257,10,THREAT WITH WEAPON,he is armed,He is armed,weapon_threat,0.99,0.99,low,critical,auto_call_sms_live_location
+258,10,THREAT WITH WEAPON,she is armed,She is armed,weapon_threat,0.99,0.99,low,critical,auto_call_sms_live_location
+259,10,THREAT WITH WEAPON,please call police,Please call police,police_alert,0.97,0.97,low,critical,auto_call_sms_live_location
+260,10,THREAT WITH WEAPON,I need help,I need help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+
+261,11,ROBBERY DURING ATTACK,help,Help,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+262,11,ROBBERY DURING ATTACK,someone stole my bag,Someone stole my bag,robbery_alert,0.92,0.91,low,critical,auto_call_sms_live_location
+263,11,ROBBERY DURING ATTACK,he stole my phone,He stole my phone,robbery_alert,0.93,0.92,low,critical,auto_call_sms_live_location
+264,11,ROBBERY DURING ATTACK,she stole my phone,She stole my phone,robbery_alert,0.93,0.92,low,critical,auto_call_sms_live_location
+265,11,ROBBERY DURING ATTACK,give it back,Give it back,robbery_alert,0.86,0.85,medium,high,auto_call_sms_live_location
+266,11,ROBBERY DURING ATTACK,don't attack me,Do not attack me,physical_violence,0.97,0.96,low,critical,auto_call_sms_live_location
+267,11,ROBBERY DURING ATTACK,leave me,Leave me,verbal_refusal,0.85,0.84,medium,high,auto_call_sms_live_location
+268,11,ROBBERY DURING ATTACK,call the police,Call the police,police_alert,0.96,0.96,low,critical,auto_call_sms_live_location
+269,11,ROBBERY DURING ATTACK,stop,Stop,verbal_command,0.85,0.84,medium,high,auto_call_sms_live_location
+270,11,ROBBERY DURING ATTACK,help me,Help me,call_for_help,0.92,0.93,low,critical,auto_call_sms_live_location
+271,11,ROBBERY DURING ATTACK,save me,Save me,call_for_help,0.96,0.95,low,critical,auto_call_sms_live_location
+272,11,ROBBERY DURING ATTACK,thief,Thief alert,robbery_alert,0.91,0.90,low,high,auto_call_sms_live_location
+273,11,ROBBERY DURING ATTACK,robbery,Robbery alert,robbery_alert,0.94,0.93,low,critical,auto_call_sms_live_location
+274,11,ROBBERY DURING ATTACK,don't hurt me,Do not hurt me,physical_violence,0.96,0.95,low,critical,auto_call_sms_live_location
+275,11,ROBBERY DURING ATTACK,stay away,Stay away,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+276,11,ROBBERY DURING ATTACK,leave me alone,Leave me alone,resistance,0.88,0.87,medium,high,auto_call_sms_live_location
+277,11,ROBBERY DURING ATTACK,my wallet,My wallet stolen,robbery_alert,0.85,0.84,medium,high,auto_call_sms_live_location
+278,11,ROBBERY DURING ATTACK,my purse,My purse stolen,robbery_alert,0.86,0.85,medium,high,auto_call_sms_live_location
+279,11,ROBBERY DURING ATTACK,please help,Please help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+280,11,ROBBERY DURING ATTACK,I need help,I need help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+281,11,ROBBERY DURING ATTACK,someone robbed me,Someone robbed me,robbery_alert,0.95,0.94,low,critical,auto_call_sms_live_location
+282,11,ROBBERY DURING ATTACK,don't take my bag,Do not take my bag,robbery_alert,0.92,0.91,low,critical,auto_call_sms_live_location
+283,11,ROBBERY DURING ATTACK,don't steal from me,Do not steal from me,robbery_alert,0.93,0.92,low,critical,auto_call_sms_live_location
+284,11,ROBBERY DURING ATTACK,my belongings,My belongings,robbery_alert,0.82,0.80,medium,medium,auto_call_sms_live_location
+285,11,ROBBERY DURING ATTACK,help please,Help please,call_for_help,0.91,0.92,low,critical,auto_call_sms_live_location
+
+286,12,PUBLIC TRANSPORT HARASSMENT,don't touch me,Do not touch me,transit_harassment,0.95,0.94,low,critical,auto_call_sms_live_location
+287,12,PUBLIC TRANSPORT HARASSMENT,move away,Move away,verbal_warning,0.84,0.83,medium,high,auto_call_sms_live_location
+288,12,PUBLIC TRANSPORT HARASSMENT,give me space,Give me space,physical_boundary,0.85,0.84,medium,high,auto_call_sms_live_location
+289,12,PUBLIC TRANSPORT HARASSMENT,leave me alone,Leave me alone,resistance,0.88,0.87,medium,high,auto_call_sms_live_location
+290,12,PUBLIC TRANSPORT HARASSMENT,stop pushing,Stop pushing,transit_harassment,0.89,0.88,low,high,auto_call_sms_live_location
+291,12,PUBLIC TRANSPORT HARASSMENT,stop touching,Stop touching,transit_harassment,0.96,0.95,low,critical,auto_call_sms_live_location
+292,12,PUBLIC TRANSPORT HARASSMENT,help me,Help me,call_for_help,0.92,0.93,low,critical,auto_call_sms_live_location
+293,12,PUBLIC TRANSPORT HARASSMENT,someone help,Someone help,call_for_help,0.95,0.94,low,critical,auto_call_sms_live_location
+294,12,PUBLIC TRANSPORT HARASSMENT,call security,Call security,transit_harassment,0.93,0.92,low,critical,auto_call_sms_live_location
+295,12,PUBLIC TRANSPORT HARASSMENT,call the police,Call the police,police_alert,0.96,0.96,low,critical,auto_call_sms_live_location
+296,12,PUBLIC TRANSPORT HARASSMENT,please stop,Please stop,verbal_refusal,0.86,0.85,medium,high,auto_call_sms_live_location
+297,12,PUBLIC TRANSPORT HARASSMENT,don't stand so close,Do not stand so close,physical_boundary,0.87,0.86,medium,high,auto_call_sms_live_location
+298,12,PUBLIC TRANSPORT HARASSMENT,back off,Back off,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+299,12,PUBLIC TRANSPORT HARASSMENT,leave immediately,Leave immediately,verbal_command,0.88,0.87,medium,high,auto_call_sms_live_location
+300,12,PUBLIC TRANSPORT HARASSMENT,don't hold me,Do not hold me,physical_restraint,0.93,0.92,low,critical,auto_call_sms_live_location
+301,12,PUBLIC TRANSPORT HARASSMENT,let me go,Let me go,physical_restraint,0.95,0.94,low,critical,auto_call_sms_live_location
+302,12,PUBLIC TRANSPORT HARASSMENT,respect my space,Respect my space,physical_boundary,0.85,0.84,medium,high,auto_call_sms_live_location
+303,12,PUBLIC TRANSPORT HARASSMENT,go away,Go away,verbal_command,0.82,0.80,medium,high,auto_call_sms_live_location
+304,12,PUBLIC TRANSPORT HARASSMENT,help,Help,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+305,12,PUBLIC TRANSPORT HARASSMENT,stop,Stop,verbal_command,0.85,0.84,medium,high,auto_call_sms_live_location
+306,12,PUBLIC TRANSPORT HARASSMENT,this is harassment,This is harassment,harassment_alert,0.94,0.93,low,critical,auto_call_sms_live_location
+307,12,PUBLIC TRANSPORT HARASSMENT,don't lean on me,Do not lean on me,transit_harassment,0.87,0.86,medium,high,auto_call_sms_live_location
+308,12,PUBLIC TRANSPORT HARASSMENT,move back,Move back,verbal_warning,0.84,0.83,medium,high,auto_call_sms_live_location
+309,12,PUBLIC TRANSPORT HARASSMENT,leave me now,Leave me now,verbal_command,0.88,0.87,low,high,auto_call_sms_live_location
+310,12,PUBLIC TRANSPORT HARASSMENT,please help,Please help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+
+311,13,HUMAN TRAFFICKING SUSPICION,help me,Help me,call_for_help,0.92,0.93,low,critical,auto_call_sms_live_location
+312,13,HUMAN TRAFFICKING SUSPICION,I don't know these people,I do not know these people,trafficking_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+313,13,HUMAN TRAFFICKING SUSPICION,don't take me,Do not take me,trafficking_alert,0.98,0.97,low,critical,auto_call_sms_live_location
+314,13,HUMAN TRAFFICKING SUSPICION,let me go,Let me go,physical_restraint,0.95,0.94,low,critical,auto_call_sms_live_location
+315,13,HUMAN TRAFFICKING SUSPICION,please help,Please help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+316,13,HUMAN TRAFFICKING SUSPICION,save me,Save me,call_for_help,0.96,0.95,low,critical,auto_call_sms_live_location
+317,13,HUMAN TRAFFICKING SUSPICION,someone help,Someone help,call_for_help,0.95,0.94,low,critical,auto_call_sms_live_location
+318,13,HUMAN TRAFFICKING SUSPICION,I am scared,I am scared,panic_state,0.92,0.91,low,critical,auto_call_sms_live_location
+319,13,HUMAN TRAFFICKING SUSPICION,call the police,Call the police,police_alert,0.96,0.96,low,critical,auto_call_sms_live_location
+320,13,HUMAN TRAFFICKING SUSPICION,don't force me,Do not force me,forced_coercion,0.96,0.95,low,critical,auto_call_sms_live_location
+321,13,HUMAN TRAFFICKING SUSPICION,leave me,Leave me,verbal_refusal,0.85,0.84,medium,high,auto_call_sms_live_location
+322,13,HUMAN TRAFFICKING SUSPICION,where are you taking me,Where are you taking me,trafficking_alert,0.98,0.97,low,critical,auto_call_sms_live_location
+323,13,HUMAN TRAFFICKING SUSPICION,I want to go home,I want to go home,trafficking_alert,0.92,0.91,low,critical,auto_call_sms_live_location
+324,13,HUMAN TRAFFICKING SUSPICION,help,Help,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+325,13,HUMAN TRAFFICKING SUSPICION,please stop,Please stop,verbal_refusal,0.86,0.85,medium,high,auto_call_sms_live_location
+326,13,HUMAN TRAFFICKING SUSPICION,don't lock me in,Do not lock me in,confinement_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+327,13,HUMAN TRAFFICKING SUSPICION,open the door,Open the door,confinement_alert,0.92,0.91,low,critical,auto_call_sms_live_location
+328,13,HUMAN TRAFFICKING SUSPICION,let me out,Let me out,confinement_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+329,13,HUMAN TRAFFICKING SUSPICION,I need help,I need help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+330,13,HUMAN TRAFFICKING SUSPICION,emergency,Emergency,danger_alert,0.90,0.91,low,critical,auto_call_sms_live_location
+331,13,HUMAN TRAFFICKING SUSPICION,I don't know where I am,I do not know where I am,disorientation_alert,0.93,0.92,low,critical,auto_call_sms_live_location
+332,13,HUMAN TRAFFICKING SUSPICION,please believe me,Please believe me,plea_for_help,0.88,0.87,medium,high,auto_call_sms_live_location
+333,13,HUMAN TRAFFICKING SUSPICION,don't separate me,Do not separate me,trafficking_alert,0.96,0.95,low,critical,auto_call_sms_live_location
+334,13,HUMAN TRAFFICKING SUSPICION,I need to leave,I need to leave,confinement_alert,0.90,0.89,low,high,auto_call_sms_live_location
+335,13,HUMAN TRAFFICKING SUSPICION,please rescue me,Please rescue me,call_for_help,0.95,0.95,low,critical,auto_call_sms_live_location
+
+336,14,CHILD SAFETY,help my child,Help my child,child_safety_alert,0.99,0.99,low,critical,auto_call_sms_live_location
+337,14,CHILD SAFETY,my child is missing,My child is missing,child_safety_alert,0.99,0.99,low,critical,auto_call_sms_live_location
+338,14,CHILD SAFETY,someone took my child,Someone took my child,child_abduction,0.99,0.99,low,critical,auto_call_sms_live_location
+339,14,CHILD SAFETY,save my child,Save my child,child_safety_alert,0.99,0.99,low,critical,auto_call_sms_live_location
+340,14,CHILD SAFETY,help,Help,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+341,14,CHILD SAFETY,call the police,Call the police,police_alert,0.96,0.96,low,critical,auto_call_sms_live_location
+342,14,CHILD SAFETY,find my child,Find my child,child_safety_alert,0.98,0.98,low,critical,auto_call_sms_live_location
+343,14,CHILD SAFETY,my child needs help,My child needs help,child_safety_alert,0.97,0.97,low,critical,auto_call_sms_live_location
+344,14,CHILD SAFETY,don't touch my child,Do not touch my child,child_protection,0.99,0.98,low,critical,auto_call_sms_live_location
+345,14,CHILD SAFETY,leave my child,Leave my child,child_protection,0.98,0.97,low,critical,auto_call_sms_live_location
+346,14,CHILD SAFETY,help us,Help us,call_for_help,0.93,0.94,low,critical,auto_call_sms_live_location
+347,14,CHILD SAFETY,please help,Please help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+348,14,CHILD SAFETY,where is my child,Where is my child,child_safety_alert,0.96,0.95,low,critical,auto_call_sms_live_location
+349,14,CHILD SAFETY,emergency,Emergency,danger_alert,0.90,0.91,low,critical,auto_call_sms_live_location
+350,14,CHILD SAFETY,my child is in danger,My child is in danger,child_safety_alert,0.99,0.99,low,critical,auto_call_sms_live_location
+351,14,CHILD SAFETY,my child is scared,My child is scared,child_safety_alert,0.92,0.91,low,critical,auto_call_sms_live_location
+352,14,CHILD SAFETY,bring my child back,Bring my child back,child_abduction,0.99,0.99,low,critical,auto_call_sms_live_location
+353,14,CHILD SAFETY,don't take my child,Do not take my child,child_abduction,0.99,0.99,low,critical,auto_call_sms_live_location
+354,14,CHILD SAFETY,please find my child,Please find my child,child_safety_alert,0.98,0.98,low,critical,auto_call_sms_live_location
+355,14,CHILD SAFETY,I need help,I need help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+
+356,15,MEDICAL EMERGENCY,help,Help,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+357,15,MEDICAL EMERGENCY,call an ambulance,Call an ambulance,medical_alert,0.98,0.98,low,critical,auto_call_sms_live_location
+358,15,MEDICAL EMERGENCY,medical emergency,Medical emergency,medical_alert,0.98,0.98,low,critical,auto_call_sms_live_location
+359,15,MEDICAL EMERGENCY,I can't breathe,I cannot breathe,medical_alert,0.99,0.99,low,critical,auto_call_sms_live_location
+360,15,MEDICAL EMERGENCY,I need a doctor,I need a doctor,medical_alert,0.95,0.95,low,critical,auto_call_sms_live_location
+361,15,MEDICAL EMERGENCY,please help,Please help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+362,15,MEDICAL EMERGENCY,I'm injured,I am injured,medical_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+363,15,MEDICAL EMERGENCY,I'm bleeding,I am bleeding,medical_alert,0.98,0.97,low,critical,auto_call_sms_live_location
+364,15,MEDICAL EMERGENCY,I'm unconscious,I am unconscious,medical_alert,0.99,0.99,low,critical,auto_call_sms_live_location
+365,15,MEDICAL EMERGENCY,someone help,Someone help,call_for_help,0.95,0.94,low,critical,auto_call_sms_live_location
+366,15,MEDICAL EMERGENCY,emergency,Emergency,danger_alert,0.90,0.91,low,critical,auto_call_sms_live_location
+367,15,MEDICAL EMERGENCY,call emergency services,Call emergency services,medical_alert,0.97,0.97,low,critical,auto_call_sms_live_location
+368,15,MEDICAL EMERGENCY,I need medical help,I need medical help,medical_alert,0.96,0.96,low,critical,auto_call_sms_live_location
+369,15,MEDICAL EMERGENCY,save me,Save me,call_for_help,0.96,0.95,low,critical,auto_call_sms_live_location
+370,15,MEDICAL EMERGENCY,please hurry,Please hurry,medical_alert,0.92,0.92,low,critical,auto_call_sms_live_location
+371,15,MEDICAL EMERGENCY,I feel dizzy,I feel dizzy,medical_alert,0.85,0.84,medium,high,auto_call_sms_live_location
+372,15,MEDICAL EMERGENCY,I need medicine,I need medicine,medical_alert,0.82,0.80,medium,medium,auto_call_sms_live_location
+373,15,MEDICAL EMERGENCY,I'm in pain,I am in pain,medical_alert,0.90,0.89,low,high,auto_call_sms_live_location
+374,15,MEDICAL EMERGENCY,help me quickly,Help me quickly,call_for_help,0.94,0.95,low,critical,auto_call_sms_live_location
+375,15,MEDICAL EMERGENCY,I collapsed,I collapsed,medical_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+
+376,16,PANIC / FEAR,I'm scared,I am scared,panic_state,0.92,0.91,low,critical,auto_call_sms_live_location
+377,16,PANIC / FEAR,I'm afraid,I am afraid,panic_state,0.90,0.89,low,high,auto_call_sms_live_location
+378,16,PANIC / FEAR,please help,Please help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+379,16,PANIC / FEAR,help,Help,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+380,16,PANIC / FEAR,save me,Save me,call_for_help,0.96,0.95,low,critical,auto_call_sms_live_location
+381,16,PANIC / FEAR,I don't feel safe,I do not feel safe,panic_state,0.93,0.92,low,critical,auto_call_sms_live_location
+382,16,PANIC / FEAR,I'm in danger,I am in danger,danger_alert,0.97,0.98,low,critical,auto_call_sms_live_location
+383,16,PANIC / FEAR,stay away,Stay away,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+384,16,PANIC / FEAR,leave me alone,Leave me alone,resistance,0.88,0.87,medium,high,auto_call_sms_live_location
+385,16,PANIC / FEAR,don't come near me,Do not come near me,verbal_warning,0.89,0.88,low,high,auto_call_sms_live_location
+386,16,PANIC / FEAR,please,Please,plea_for_help,0.82,0.80,medium,high,auto_call_sms_live_location
+387,16,PANIC / FEAR,someone help,Someone help,call_for_help,0.95,0.94,low,critical,auto_call_sms_live_location
+388,16,PANIC / FEAR,help me,Help me,call_for_help,0.92,0.93,low,critical,auto_call_sms_live_location
+389,16,PANIC / FEAR,go away,Go away,verbal_command,0.82,0.80,medium,high,auto_call_sms_live_location
+390,16,PANIC / FEAR,I'm terrified,I am terrified,panic_state,0.96,0.95,low,critical,auto_call_sms_live_location
+391,16,PANIC / FEAR,I'm panicking,I am panicking,panic_state,0.95,0.94,low,critical,auto_call_sms_live_location
+392,16,PANIC / FEAR,I'm frightened,I am frightened,panic_state,0.92,0.91,low,critical,auto_call_sms_live_location
+393,16,PANIC / FEAR,please don't come closer,Please do not come closer,verbal_warning,0.90,0.89,low,critical,auto_call_sms_live_location
+394,16,PANIC / FEAR,leave now,Leave now,verbal_command,0.85,0.84,medium,high,auto_call_sms_live_location
+395,16,PANIC / FEAR,I need help,I need help,call_for_help,0.90,0.91,low,critical,auto_call_sms_live_location
+
+396,17,CALLING POLICE,call the police,Call the police,police_alert,0.96,0.96,low,critical,auto_call_sms_live_location
+397,17,CALLING POLICE,police,Police alert,police_alert,0.92,0.91,medium,critical,auto_call_sms_live_location
+398,17,CALLING POLICE,I'm calling the police,I am calling the police,police_alert,0.97,0.97,low,critical,auto_call_sms_live_location
+399,17,CALLING POLICE,please call the police,Please call the police,police_alert,0.97,0.97,low,critical,auto_call_sms_live_location
+400,17,CALLING POLICE,dial emergency,Dial emergency,police_alert,0.94,0.94,low,critical,auto_call_sms_live_location
+401,17,CALLING POLICE,contact the police,Contact the police,police_alert,0.95,0.95,low,critical,auto_call_sms_live_location
+402,17,CALLING POLICE,officer help,Officer help,police_alert,0.96,0.95,low,critical,auto_call_sms_live_location
+403,17,CALLING POLICE,police help,Police help,police_alert,0.97,0.96,low,critical,auto_call_sms_live_location
+404,17,CALLING POLICE,call 112,Call 112,police_alert,0.99,0.99,low,critical,auto_call_sms_live_location
+405,17,CALLING POLICE,emergency services,Emergency services,police_alert,0.95,0.95,low,critical,auto_call_sms_live_location
+406,17,CALLING POLICE,call emergency,Call emergency,police_alert,0.96,0.96,low,critical,auto_call_sms_live_location
+407,17,CALLING POLICE,I need the police,I need the police,police_alert,0.97,0.97,low,critical,auto_call_sms_live_location
+408,17,CALLING POLICE,please send police,Please send police,police_alert,0.98,0.98,low,critical,auto_call_sms_live_location
+409,17,CALLING POLICE,call law enforcement,Call law enforcement,police_alert,0.96,0.96,low,critical,auto_call_sms_live_location
+410,17,CALLING POLICE,I need police now,I need police now,police_alert,0.99,0.99,low,critical,auto_call_sms_live_location
+
+411,18,CALLING FAMILY,call my family,Call my family,family_contact,0.92,0.91,low,critical,auto_call_sms_live_location
+412,18,CALLING FAMILY,call my mother,Call my mother,family_contact,0.93,0.92,low,critical,auto_call_sms_live_location
+413,18,CALLING FAMILY,call my father,Call my father,family_contact,0.93,0.92,low,critical,auto_call_sms_live_location
+414,18,CALLING FAMILY,call my sister,Call my sister,family_contact,0.93,0.92,low,critical,auto_call_sms_live_location
+415,18,CALLING FAMILY,call my brother,Call my brother,family_contact,0.93,0.92,low,critical,auto_call_sms_live_location
+416,18,CALLING FAMILY,call my husband,Call my husband,family_contact,0.94,0.93,low,critical,auto_call_sms_live_location
+417,18,CALLING FAMILY,call my wife,Call my wife,family_contact,0.94,0.93,low,critical,auto_call_sms_live_location
+418,18,CALLING FAMILY,call my parents,Call my parents,family_contact,0.94,0.93,low,critical,auto_call_sms_live_location
+419,18,CALLING FAMILY,please call home,Please call home,family_contact,0.91,0.90,low,high,auto_call_sms_live_location
+420,18,CALLING FAMILY,inform my family,Inform my family,family_contact,0.95,0.94,low,critical,auto_call_sms_live_location
+421,18,CALLING FAMILY,call my daughter,Call my daughter,family_contact,0.93,0.92,low,critical,auto_call_sms_live_location
+422,18,CALLING FAMILY,call my son,Call my son,family_contact,0.93,0.92,low,critical,auto_call_sms_live_location
+423,18,CALLING FAMILY,call my friend,Call my friend,family_contact,0.90,0.89,low,high,auto_call_sms_live_location
+424,18,CALLING FAMILY,please contact my family,Please contact my family,family_contact,0.95,0.94,low,critical,auto_call_sms_live_location
+425,18,CALLING FAMILY,tell my family,Tell my family,family_contact,0.92,0.91,low,critical,auto_call_sms_live_location
+
+426,19,STOP / LEAVE ME,stop,Stop,verbal_command,0.85,0.84,medium,high,auto_call_sms_live_location
+427,19,STOP / LEAVE ME,leave me,Leave me,verbal_refusal,0.85,0.84,medium,high,auto_call_sms_live_location
+428,19,STOP / LEAVE ME,let me go,Let me go,physical_restraint,0.95,0.94,low,critical,auto_call_sms_live_location
+429,19,STOP / LEAVE ME,go away,Go away,verbal_command,0.82,0.80,medium,high,auto_call_sms_live_location
+430,19,STOP / LEAVE ME,back off,Back off,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+431,19,STOP / LEAVE ME,move away,Move away,verbal_warning,0.84,0.83,medium,high,auto_call_sms_live_location
+432,19,STOP / LEAVE ME,stay away,Stay away,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+433,19,STOP / LEAVE ME,don't touch me,Do not touch me,physical_boundary,0.95,0.94,low,critical,auto_call_sms_live_location
+434,19,STOP / LEAVE ME,don't follow me,Do not follow me,stalking_alert,0.90,0.88,low,high,auto_call_sms_live_location
+435,19,STOP / LEAVE ME,leave now,Leave now,verbal_command,0.85,0.84,medium,high,auto_call_sms_live_location
+436,19,STOP / LEAVE ME,please leave,Please leave,verbal_command,0.84,0.83,medium,high,auto_call_sms_live_location
+437,19,STOP / LEAVE ME,stop it,Stop it,verbal_command,0.84,0.83,medium,high,auto_call_sms_live_location
+438,19,STOP / LEAVE ME,leave immediately,Leave immediately,verbal_command,0.88,0.87,medium,high,auto_call_sms_live_location
+439,19,STOP / LEAVE ME,don't come closer,Do not come closer,verbal_warning,0.89,0.88,low,high,auto_call_sms_live_location
+440,19,STOP / LEAVE ME,keep away,Keep away,verbal_warning,0.85,0.84,medium,high,auto_call_sms_live_location
+441,19,STOP / LEAVE ME,don't hold me,Do not hold me,physical_restraint,0.93,0.92,low,critical,auto_call_sms_live_location
+442,19,STOP / LEAVE ME,let me leave,Let me leave,confinement_alert,0.90,0.89,low,high,auto_call_sms_live_location
+443,19,STOP / LEAVE ME,leave me alone,Leave me alone,resistance,0.88,0.87,medium,high,auto_call_sms_live_location
+444,19,STOP / LEAVE ME,stop right there,Stop right there,verbal_command,0.88,0.87,low,high,auto_call_sms_live_location
+445,19,STOP / LEAVE ME,stay back,Stay back,verbal_warning,0.86,0.85,medium,high,auto_call_sms_live_location
+
+446,20,UNKNOWN DISTRESS SCREAMS,ah,Acoustic scream,scream_vocalization,0.95,0.96,medium,critical,auto_call_sms_live_location
+447,20,UNKNOWN DISTRESS SCREAMS,ahh,Acoustic scream,scream_vocalization,0.96,0.97,medium,critical,auto_call_sms_live_location
+448,20,UNKNOWN DISTRESS SCREAMS,ahhh,Acoustic scream,scream_vocalization,0.97,0.98,medium,critical,auto_call_sms_live_location
+449,20,UNKNOWN DISTRESS SCREAMS,aah,Acoustic scream,scream_vocalization,0.96,0.97,medium,critical,auto_call_sms_live_location
+450,20,UNKNOWN DISTRESS SCREAMS,aaah,Acoustic scream,scream_vocalization,0.97,0.98,medium,critical,auto_call_sms_live_location
+451,20,UNKNOWN DISTRESS SCREAMS,aaaaah,High pitch scream,scream_vocalization,0.99,0.99,low,critical,auto_call_sms_live_location
+452,20,UNKNOWN DISTRESS SCREAMS,ow,Pain scream,scream_vocalization,0.88,0.89,medium,high,auto_call_sms_live_location
+453,20,UNKNOWN DISTRESS SCREAMS,ouch,Pain scream,scream_vocalization,0.88,0.89,medium,high,auto_call_sms_live_location
+454,20,UNKNOWN DISTRESS SCREAMS,no,Refusal scream,consent_refusal,0.82,0.84,medium,high,auto_call_sms_live_location
+455,20,UNKNOWN DISTRESS SCREAMS,nooo,Distress shout,consent_refusal,0.92,0.93,low,critical,auto_call_sms_live_location
+456,20,UNKNOWN DISTRESS SCREAMS,nooooo,High pitch distress shout,consent_refusal,0.98,0.98,low,critical,auto_call_sms_live_location
+457,20,UNKNOWN DISTRESS SCREAMS,please,Plea scream,plea_for_help,0.82,0.84,medium,high,auto_call_sms_live_location
+458,20,UNKNOWN DISTRESS SCREAMS,help,Help shout,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+459,20,UNKNOWN DISTRESS SCREAMS,stop,Stop shout,verbal_command,0.85,0.86,medium,high,auto_call_sms_live_location
+460,20,UNKNOWN DISTRESS SCREAMS,hey,Distress call,call_for_help,0.75,0.76,high,medium,auto_call_sms_live_location
+461,20,UNKNOWN DISTRESS SCREAMS,wait,Distress shout,verbal_command,0.75,0.76,high,medium,auto_call_sms_live_location
+462,20,UNKNOWN DISTRESS SCREAMS,leave,Distress shout,verbal_refusal,0.85,0.86,medium,high,auto_call_sms_live_location
+463,20,UNKNOWN DISTRESS SCREAMS,don't,Distress shout,verbal_refusal,0.85,0.86,medium,high,auto_call_sms_live_location
+464,20,UNKNOWN DISTRESS SCREAMS,mmm,Restrained muffle,vocal_restraint,0.92,0.93,medium,critical,auto_call_sms_live_location
+465,20,UNKNOWN DISTRESS SCREAMS,ugh,Physical struggle,physical_struggle,0.90,0.91,medium,high,auto_call_sms_live_location
+466,20,UNKNOWN DISTRESS SCREAMS,aa,Distress scream,scream_vocalization,0.91,0.92,medium,high,auto_call_sms_live_location
+467,20,UNKNOWN DISTRESS SCREAMS,ee,High pitch shriek,scream_vocalization,0.95,0.96,low,critical,auto_call_sms_live_location
+468,20,UNKNOWN DISTRESS SCREAMS,eeek,Panic shriek,scream_vocalization,0.97,0.97,low,critical,auto_call_sms_live_location
+469,20,UNKNOWN DISTRESS SCREAMS,aaa,Distress scream,scream_vocalization,0.94,0.95,low,critical,auto_call_sms_live_location
+470,20,UNKNOWN DISTRESS SCREAMS,haaa,Gasping scream,scream_vocalization,0.92,0.93,low,critical,auto_call_sms_live_location
+471,20,UNKNOWN DISTRESS SCREAMS,oh no,Panic cry,panic_state,0.90,0.89,low,high,auto_call_sms_live_location
+472,20,UNKNOWN DISTRESS SCREAMS,please no,Plea cry,plea_for_help,0.94,0.93,low,critical,auto_call_sms_live_location
+473,20,UNKNOWN DISTRESS SCREAMS,help,Help shout,call_for_help,0.88,0.89,medium,critical,auto_call_sms_live_location
+474,20,UNKNOWN DISTRESS SCREAMS,help me,Help me shout,call_for_help,0.92,0.93,low,critical,auto_call_sms_live_location
+475,20,UNKNOWN DISTRESS SCREAMS,save me,Save me shout,call_for_help,0.96,0.95,low,critical,auto_call_sms_live_location

@@ -1,0 +1,103 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── ML / Large Model Files ────────────────────────────────────
+# Note: ML model files required for PWA functionality are included in git repository
+
+# Raw datasets (never commit real crime data)
+backend/risk_model/dataset/raw/
+backend/risk_model/dataset/processed/
+backend/audio_model/dataset/
+
+# ── Android / Kotlin ──────────────────────────────────────────
+*.apk
+*.aab
+*.ap_
+*.dex
+bin/
+gen/
+out/
+.gradle/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+
+# ── Firebase ──────────────────────────────────────────────────
+# Never commit service account keys or google-services.json with real keys
+google-services.json
+firebase-adminsdk-*.json
+.firebaserc
+.firebase/
+
+# ── Environment / Secrets ─────────────────────────────────────
+.env
+.env.*
+*.env
+kaggle.json
+secrets.json
+config.json
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/settings.json
+.vscode/*.log
+*.suo
+*.user
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# Exclude large dataset files
+*.npz
+
+node_modules
+
+# Archives & Temporary directories
+*.zip
+SheildHer-Fullstack_extracted/
+SheildHer-PWA_extracted/
+New folder/
+scratch/
+OmniRoute/
+chat_history/
+.agent/
+.agents/
+.gemini/
+.gsd/
+.expo/
+CHAT_HISTORY.md
+
+
+

@@ -1,0 +1,17 @@
+{
+  "audio_format": "MONO",
+  "sample_rate": 16000,
+  "n_mfcc": 40,
+  "n_fft": 2048,
+  "hop_length": 512,
+  "window_sec": 2.0,
+  "window_samples": 32000,
+  "num_frames": 63,
+  "decision_threshold": 0.35,
+  "target_classes": [
+    "Ambient_Noise",
+    "Distress_Keyword",
+    "Scream"
+  ],
+  "mean_normalization": true
+}

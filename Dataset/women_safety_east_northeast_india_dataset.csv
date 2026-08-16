@@ -1,0 +1,154 @@
+id,state,language,language_family,script_text,transliteration,english_meaning,category,subcategory,formality,urgency_level,speaker_perspective,sentence_type,word_count,char_count,common_hinglish_spelling,region_dialect_note,verified_by_native_speaker,source,audio_available,false_positive_risk,related_action,label_for_ml,notes
+1,West Bengal,Bengali,Indo-Aryan,বাঁচাও,Bachao,Save me,distress_call,call_for_help,casual,high,victim,single_word,1,6,bachao,standard Bengali,yes,dictionary,no,medium,call_100_alert_contact,1,
+2,West Bengal,Bengali,Indo-Aryan,আমাকে বাঁচাও,Amake bachao,Save me,distress_call,call_for_help,casual,high,victim,phrase,2,12,amake bachao,standard Bengali,yes,dictionary,no,low,call_100_alert_contact,1,
+3,West Bengal,Bengali,Indo-Aryan,সাহায্য করো,Shahajyo koro,Help me,distress_call,call_for_help,casual,high,victim,phrase,2,11,shahajjo koro,standard Bengali,yes,dictionary,no,medium,call_100_alert_contact,1,
+4,West Bengal,Bengali,Indo-Aryan,কেউ সাহায্য করো,Keu shahajyo koro,Someone help me,distress_call,call_for_help,casual,high,bystander,phrase,3,15,keu shahajjo koro,standard Bengali,yes,dictionary,no,low,call_100_alert_contact,1,
+5,West Bengal,Bengali,Indo-Aryan,ছেড়ে দাও,Chhere dao,Let go of me,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,9,chere dao,standard Bengali,yes,dictionary,no,high,record_audio_alert_contact,1,
+6,West Bengal,Bengali,Indo-Aryan,হাত সরাও,Hat sorao,Take your hand off,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,8,hat sorao,standard Bengali,yes,dictionary,no,medium,record_audio_alert_contact,1,
+7,West Bengal,Bengali,Indo-Aryan,দূরে যাও,Dure jao,Back off,resistance_phrase,verbal_resistance,casual,medium,victim,phrase,2,8,dure jao,standard Bengali,yes,dictionary,no,medium,record_audio,1,
+8,West Bengal,Bengali,Indo-Aryan,পুলিশ ডাকো,Pulish dako,Call the police,emergency_action,reporting_incident,formal,high,bystander,phrase,2,10,pulish dako,standard Bengali,yes,dictionary,no,low,call_100,1,
+9,West Bengal,Bengali,Indo-Aryan,পিছু নিও না,Pichu nio na,Stop following me,resistance_phrase,verbal_resistance,casual,medium,victim,phrase,3,11,pichu nio na,standard Bengali,yes,dictionary,no,low,alert_contact,1,
+10,West Bengal,English (WB),Indo-European,,,see standard English rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,official language also used in WB,yes,dictionary,no,,,1,use English rows from earlier batch
+11,West Bengal,Nepali (Darjeeling),Indo-Aryan,,,see standard Nepali rows below,distress_call,call_for_help,casual,high,victim,,,,,official in Darjeeling hills,yes,dictionary,no,,,1,use Nepali rows below
+12,West Bengal,Rarhi (Bengali dialect),Indo-Aryan,,,core Bengali vocabulary applies (see standard Bengali rows above),distress_call,call_for_help,casual,high,victim,,,,,South-West Bengal dialect,pending,,no,,,1,verify local accent/phrasing with native speaker
+13,West Bengal,Varendri (Bengali dialect),Indo-Aryan,,,core Bengali vocabulary applies,distress_call,call_for_help,casual,high,victim,,,,,North Bengal dialect,pending,,no,,,1,verify local accent/phrasing with native speaker
+14,West Bengal,Manbhumi (Bengali dialect),Indo-Aryan,,,core Bengali vocabulary applies,distress_call,call_for_help,casual,high,victim,,,,,West Bengal border dialect,pending,,no,,,1,verify local accent/phrasing with native speaker
+15,West Bengal,Santali,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community - written in Ol Chiki script,pending,,no,,,1,needs_native_speaker_input
+16,West Bengal,Kurmali,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal/regional community,pending,,no,,,1,needs_native_speaker_input
+17,West Bengal,Kudmali,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,tribal/regional community,pending,,no,,,1,needs_native_speaker_input
+18,West Bengal,Rajbanshi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,regional community - North Bengal,pending,,no,,,1,needs_native_speaker_input
+19,West Bengal,Lepcha (WB hills),Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,hill tribal community - Darjeeling,pending,,no,,,1,needs_native_speaker_input
+20,Odisha,Odia,Indo-Aryan,ବଞ୍ଚାଅ,Banchao,Save me,distress_call,call_for_help,casual,high,victim,single_word,1,7,banchao,standard Odia,yes,dictionary,no,medium,call_100_alert_contact,1,
+21,Odisha,Odia,Indo-Aryan,ମୋତେ ବଞ୍ଚାଅ,Mote banchao,Save me,distress_call,call_for_help,casual,high,victim,phrase,2,12,mote banchao,standard Odia,yes,dictionary,no,low,call_100_alert_contact,1,
+22,Odisha,Odia,Indo-Aryan,ସାହାଯ୍ୟ କର,Sahajya kara,Help me,distress_call,call_for_help,casual,high,victim,phrase,2,11,sahajya kara,standard Odia,yes,dictionary,no,medium,call_100_alert_contact,1,
+23,Odisha,Odia,Indo-Aryan,କେହି ସାହାଯ୍ୟ କର,Kehi sahajya kara,Someone help me,distress_call,call_for_help,casual,high,bystander,phrase,3,16,kehi sahajya kara,standard Odia,yes,dictionary,no,low,call_100_alert_contact,1,
+24,Odisha,Odia,Indo-Aryan,ଛାଡ଼ ମୋତେ,Chhada mote,Let go of me,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,10,chada mote,standard Odia,yes,dictionary,no,high,record_audio_alert_contact,1,
+25,Odisha,Odia,Indo-Aryan,ହାତ ହଟାଅ,Hata hataa,Take your hand off,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,9,hat hatao,standard Odia,yes,dictionary,no,medium,record_audio_alert_contact,1,
+26,Odisha,Odia,Indo-Aryan,ପୋଲିସ୍ ଡାକ,Police daka,Call the police,emergency_action,reporting_incident,formal,high,bystander,phrase,2,11,police daka,standard Odia,yes,dictionary,no,low,call_100,1,
+27,Odisha,Sambalpuri (Odia dialect),Indo-Aryan,,,core Odia vocabulary applies (see standard Odia rows above),distress_call,call_for_help,casual,high,victim,,,,,Western Odisha dialect,pending,,no,,,1,verify local accent/phrasing with native speaker
+28,Odisha,Ganjami (Odia dialect),Indo-Aryan,,,core Odia vocabulary applies,distress_call,call_for_help,casual,high,victim,,,,,Ganjam region dialect,pending,,no,,,1,verify local accent/phrasing with native speaker
+29,Odisha,Santali (Odisha),Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+30,Odisha,Kui,Dravidian,,,,distress_call,call_for_help,,high,victim,,,,,tribal community - Kandhamal region,pending,,no,,,1,needs_native_speaker_input
+31,Odisha,Kuvi,Dravidian,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+32,Odisha,Ho,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+33,Odisha,Munda,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+34,Odisha,Saora,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+35,Odisha,Kondh,Dravidian,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+36,Odisha,Gondi (Odisha),Dravidian,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+37,Odisha,Bonda,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community - highly endangered,pending,,no,,,1,needs_native_speaker_input
+38,Odisha,Juang,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+39,Bihar,Hindi (Bihar),Indo-Aryan,,,see standard Hindi rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,official language,yes,dictionary,no,,,1,use Hindi rows from earlier batch
+40,Bihar,Urdu (Bihar),Indo-Aryan,,,see standard Urdu rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,2nd official language,yes,dictionary,no,,,1,use Urdu rows from earlier batch
+41,Bihar,Bhojpuri (Bihar),Indo-Aryan,,,see Bhojpuri rows in earlier batch (community-sourced, flagged for verification),distress_call,call_for_help,casual,high,victim,,,,,,pending,community_sourced,no,,,1,use Bhojpuri rows from earlier batch - not fully verified
+42,Bihar,Maithili,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,8th Schedule language,pending,,no,,,1,needs_native_speaker_input
+43,Bihar,Magahi,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+44,Bihar,Angika,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+45,Bihar,Bajjika,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+46,Bihar,Surjapuri,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+47,Jharkhand,Hindi (Jharkhand),Indo-Aryan,,,see standard Hindi rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,,yes,dictionary,no,,,1,use Hindi rows from earlier batch
+48,Jharkhand,Urdu (Jharkhand),Indo-Aryan,,,see standard Urdu rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,,yes,dictionary,no,,,1,use Urdu rows from earlier batch
+49,Jharkhand,Bengali (Jharkhand),Indo-Aryan,,,see standard Bengali rows above,distress_call,call_for_help,casual,high,victim,,,,,,yes,dictionary,no,,,1,use Bengali rows above
+50,Jharkhand,Odia (Jharkhand),Indo-Aryan,,,see standard Odia rows above,distress_call,call_for_help,casual,high,victim,,,,,,yes,dictionary,no,,,1,use Odia rows above
+51,Jharkhand,Maithili (Jharkhand),Indo-Aryan,,,see Bihar Maithili row,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+52,Jharkhand,Bhojpuri (Jharkhand),Indo-Aryan,,,see Bhojpuri rows in earlier batch,distress_call,call_for_help,,high,victim,,,,,,pending,community_sourced,no,,,1,not fully verified
+53,Jharkhand,Magahi (Jharkhand),Indo-Aryan,,,see Bihar Magahi row,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+54,Jharkhand,Angika (Jharkhand),Indo-Aryan,,,see Bihar Angika row,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+55,Jharkhand,Nagpuri,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+56,Jharkhand,Kurukh (Jharkhand),Dravidian,,,,distress_call,call_for_help,,high,victim,,,,,tribal community (Oraon),pending,,no,,,1,needs_native_speaker_input
+57,Jharkhand,Khortha,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+58,Jharkhand,Panchpargania,Indo-Aryan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+59,Jharkhand,Ho (Jharkhand),Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+60,Jharkhand,Mundari,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+61,Jharkhand,Santali (Jharkhand),Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+62,Jharkhand,Kharia,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+63,Jharkhand,Bhumij,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+64,Jharkhand,Korwa,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+65,Assam,Assamese,Indo-Aryan,বচাওক,Bosaok,Save me,distress_call,call_for_help,casual,high,victim,single_word,1,6,bosaok,standard Assamese,yes,dictionary,no,medium,call_100_alert_contact,1,
+66,Assam,Assamese,Indo-Aryan,মোক বচাওক,Mok bosaok,Save me,distress_call,call_for_help,casual,high,victim,phrase,2,10,mok bosaok,standard Assamese,yes,dictionary,no,low,call_100_alert_contact,1,
+67,Assam,Assamese,Indo-Aryan,সহায় কৰক,Sohay korok,Help me,distress_call,call_for_help,casual,high,victim,phrase,2,10,sohay korok,standard Assamese,yes,dictionary,no,medium,call_100_alert_contact,1,
+68,Assam,Assamese,Indo-Aryan,কোনোবাই সহায় কৰক,Konobai sohay korok,Someone help me,distress_call,call_for_help,casual,high,bystander,phrase,3,18,konobai sohay korok,standard Assamese,yes,dictionary,no,low,call_100_alert_contact,1,
+69,Assam,Assamese,Indo-Aryan,এৰি দিয়ক,Eri diyok,Let go of me,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,9,eri diyok,standard Assamese,yes,dictionary,no,high,record_audio_alert_contact,1,
+70,Assam,Assamese,Indo-Aryan,হাত আঁতৰাওক,Hat aatoraok,Take your hand off,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,11,hat aatoraok,standard Assamese,yes,dictionary,no,medium,record_audio_alert_contact,1,
+71,Assam,Assamese,Indo-Aryan,আঁতৰি যাওক,Aatori jaok,Back off,resistance_phrase,verbal_resistance,casual,medium,victim,phrase,2,10,aatori jaok,standard Assamese,yes,dictionary,no,medium,record_audio,1,
+72,Assam,Assamese,Indo-Aryan,আৰক্ষী মাতক,Aarakhi matok,Call the police,emergency_action,reporting_incident,formal,high,bystander,phrase,2,12,arakhi matok,standard Assamese,yes,dictionary,no,low,call_100,1,
+73,Assam,Bengali (Barak Valley),Indo-Aryan,,,see standard Bengali rows above,distress_call,call_for_help,casual,high,victim,,,,,official in Barak Valley,yes,dictionary,no,,,1,use Bengali rows above
+74,Assam,Bodo,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,official in Bodoland region,pending,,no,,,1,needs_native_speaker_input
+75,Assam,Mising,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+76,Assam,Karbi,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+77,Assam,Dimasa,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+78,Assam,Rabha,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+79,Assam,Tiwa,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+80,Assam,Deori,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+81,Assam,Sonowal Kachari,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+82,Assam,Tai Ahom,Tai-Kadai,,,,distress_call,call_for_help,,high,victim,,,,,mostly ceremonial/heritage use now,pending,,no,,,1,needs_native_speaker_input
+83,Assam,Nagamese,Creole,,,,distress_call,call_for_help,,high,victim,,,,,Assamese-based pidgin/creole,pending,,no,,,1,needs_native_speaker_input
+84,Meghalaya,Khasi,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,widely used regional language,pending,,no,,,1,needs_native_speaker_input
+85,Meghalaya,Garo,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,widely used regional language,pending,,no,,,1,needs_native_speaker_input
+86,Meghalaya,Pnar (Jaintia),Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+87,Meghalaya,War,Austroasiatic,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+88,Meghalaya,English (Meghalaya),Indo-European,,,see standard English rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,official language,yes,dictionary,no,,,1,use English rows from earlier batch
+89,Manipur,Meitei/Manipuri,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,official language,pending,,no,,,1,needs_native_speaker_input
+90,Manipur,Thadou,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+91,Manipur,Tangkhul,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+92,Manipur,Kuki,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+93,Manipur,Poumai (Naga),Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+94,Manipur,Mao (Naga),Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+95,Manipur,Zeliangrong (Naga),Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+96,Manipur,Paite,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+97,Mizoram,Mizo,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,official language,pending,,no,,,1,needs_native_speaker_input
+98,Mizoram,English (Mizoram),Indo-European,,,see standard English rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,official language,yes,dictionary,no,,,1,use English rows from earlier batch
+99,Mizoram,Lushai (Mizo dialect),Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+100,Mizoram,Lai,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+101,Mizoram,Mara,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+102,Mizoram,Hmar,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+103,Mizoram,Paite (Mizoram),Sino-Tibetan,,,see Manipur Paite row,distress_call,call_for_help,,high,victim,,,,,,pending,,no,,,1,needs_native_speaker_input
+104,Nagaland,English (Nagaland),Indo-European,,,see standard English rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,official language,yes,dictionary,no,,,1,use English rows from earlier batch
+105,Nagaland,Nagamese (Nagaland),Creole,,,see Assam Nagamese row,distress_call,call_for_help,,high,victim,,,,,widely used link language,pending,,no,,,1,needs_native_speaker_input
+106,Nagaland,Ao,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+107,Nagaland,Angami,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+108,Nagaland,Sema/Sumi,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+109,Nagaland,Lotha,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+110,Nagaland,Konyak,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+111,Nagaland,Chakhesang,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+112,Nagaland,Chang,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+113,Nagaland,Phom,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+114,Nagaland,Zeliang,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+115,Nagaland,Rengma,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,Naga community,pending,,no,,,1,needs_native_speaker_input
+116,Tripura,Bengali (Tripura),Indo-Aryan,,,see standard Bengali rows above,distress_call,call_for_help,casual,high,victim,,,,,official language,yes,dictionary,no,,,1,use Bengali rows above
+117,Tripura,Kokborok (Tripuri),Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,official language,pending,,no,,,1,needs_native_speaker_input
+118,Tripura,English (Tripura),Indo-European,,,see standard English rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,official language,yes,dictionary,no,,,1,use English rows from earlier batch
+119,Tripura,Reang/Bru,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+120,Tripura,Jamatia,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+121,Tripura,Halam,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+122,Arunachal Pradesh,English (Arunachal Pradesh),Indo-European,,,see standard English rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,official language,yes,dictionary,no,,,1,use English rows from earlier batch
+123,Arunachal Pradesh,Hindi (Arunachal Pradesh),Indo-Aryan,,,see standard Hindi rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,widely used link language,yes,dictionary,no,,,1,use Hindi rows from earlier batch
+124,Arunachal Pradesh,Nyishi,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+125,Arunachal Pradesh,Adi,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+126,Arunachal Pradesh,Galo,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+127,Arunachal Pradesh,Apatani,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+128,Arunachal Pradesh,Monpa,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+129,Arunachal Pradesh,Tagin,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+130,Arunachal Pradesh,Wancho,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+131,Arunachal Pradesh,Nocte,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+132,Arunachal Pradesh,Mishmi,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+133,Arunachal Pradesh,Khamti,Tai-Kadai,,,,distress_call,call_for_help,,high,victim,,,,,tribal community,pending,,no,,,1,needs_native_speaker_input
+134,Sikkim,Nepali,Indo-Aryan,बचाऊ,Bachau,Save me,distress_call,call_for_help,casual,high,victim,single_word,1,6,bachau,standard Nepali,yes,dictionary,no,medium,call_100_alert_contact,1,
+135,Sikkim,Nepali,Indo-Aryan,मलाई बचाऊ,Malai bachau,Save me,distress_call,call_for_help,casual,high,victim,phrase,2,10,malai bachau,standard Nepali,yes,dictionary,no,low,call_100_alert_contact,1,
+136,Sikkim,Nepali,Indo-Aryan,मद्दत गर,Maddat gara,Help me,distress_call,call_for_help,casual,high,victim,phrase,2,11,maddat gara,standard Nepali,yes,dictionary,no,medium,call_100_alert_contact,1,
+137,Sikkim,Nepali,Indo-Aryan,कसैले मद्दत गर,Kasaile maddat gara,Someone help me,distress_call,call_for_help,casual,high,bystander,phrase,3,16,kasaile maddat gara,standard Nepali,yes,dictionary,no,low,call_100_alert_contact,1,
+138,Sikkim,Nepali,Indo-Aryan,छोड मलाई,Chhoda malai,Let go of me,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,10,chhoda malai,standard Nepali,yes,dictionary,no,high,record_audio_alert_contact,1,
+139,Sikkim,Nepali,Indo-Aryan,हात हटाऊ,Hat hatau,Take your hand off,resistance_phrase,verbal_resistance,casual,high,victim,phrase,2,9,hat hatau,standard Nepali,yes,dictionary,no,medium,record_audio_alert_contact,1,
+140,Sikkim,Nepali,Indo-Aryan,टाढा जाऊ,Tadha jau,Back off,resistance_phrase,verbal_resistance,casual,medium,victim,phrase,2,8,tadha jau,standard Nepali,yes,dictionary,no,medium,record_audio,1,
+141,Sikkim,Nepali,Indo-Aryan,प्रहरीलाई बोलाऊ,Prahrilai bolau,Call the police,emergency_action,reporting_incident,formal,high,bystander,phrase,2,15,prahrilai bolau,standard Nepali,yes,dictionary,no,low,call_100,1,
+142,Sikkim,English (Sikkim),Indo-European,,,see standard English rows in earlier batch,distress_call,call_for_help,casual,high,victim,,,,,official language,yes,dictionary,no,,,1,use English rows from earlier batch
+143,Sikkim,Bhutia (Sikkimese),Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,official language,pending,,no,,,1,needs_native_speaker_input
+144,Sikkim,Lepcha (Sikkim),Sino-Tibetan,,,see WB Lepcha row,distress_call,call_for_help,,high,victim,,,,,official language,pending,,no,,,1,needs_native_speaker_input
+145,Sikkim,Gurung,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,recognized regional language,pending,,no,,,1,needs_native_speaker_input
+146,Sikkim,Limbu,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,recognized regional language,pending,,no,,,1,needs_native_speaker_input
+147,Sikkim,Magar,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,recognized regional language,pending,,no,,,1,needs_native_speaker_input
+148,Sikkim,Mukhia,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,recognized regional language,pending,,no,,,1,needs_native_speaker_input
+149,Sikkim,Newari,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,recognized regional language,pending,,no,,,1,needs_native_speaker_input
+150,Sikkim,Rai,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,recognized regional language,pending,,no,,,1,needs_native_speaker_input
+151,Sikkim,Sherpa,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,recognized regional language,pending,,no,,,1,needs_native_speaker_input
+152,Sikkim,Tamang,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,recognized regional language,pending,,no,,,1,needs_native_speaker_input
+153,Sikkim,Sunwar,Sino-Tibetan,,,,distress_call,call_for_help,,high,victim,,,,,recognized regional language,pending,,no,,,1,needs_native_speaker_input

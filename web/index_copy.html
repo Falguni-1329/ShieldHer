@@ -1,0 +1,1747 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SheildHer — Your Safety, Always Within Reach</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Leaflet CSS for OpenStreetMap -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=3">
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#7A1F2B">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="SheildHer">
+    <meta name="description"
+        content="SheildHer — Women's safety app with SOS alerts, real-time location sharing, verified helpers, and emergency services. Your safety, always within reach.">
+
+    <!-- App Icons -->
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192x192.png">
+</head>
+
+<body>
+
+    <!-- iPhone / Android / Laptop Adaptive Device Container -->
+    <div class="device-frame">
+        <div class="device-notch"></div>
+
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span id="current-time">6:12</span>
+            <div class="status-bar-icons">
+                <span class="status-dot"></span>
+                <span>••••</span>
+            </div>
+        </div>
+
+        <!-- Dynamic Screen Viewport -->
+        <div class="screen-viewport">
+
+            <!-- SCREEN 1: Welcome Screen -->
+            <section class="app-screen active" id="screen-welcome">
+                <div class="welcome-top">
+                    <div class="logo-container">
+                        <div class="logo-icon-box" style="width: 72px; height: 72px;">
+                            <img src="assets/logo.jpeg" alt="SheildHer Logo" class="app-logo-img">
+                        </div>
+                        <div class="logo-text" style="color: white; margin-top: 10px;">
+                            Sheild<span class="logo-gold">Her</span>
+                        </div>
+                    </div>
+                    <p style="color: rgba(255,255,255,0.8); font-size: 13px; margin-top: 12px; text-align: center;">
+                        Your safety, always within reach
+                    </p>
+                </div>
+                <div class="welcome-bottom">
+                    <div>
+                        <h2 id="t-welcome-title"
+                            style="font-size: 18px; font-weight: 700; text-align: center; color: var(--ink);">
+                            Welcome to SheildHer
+                        </h2>
+                        <p id="t-welcome-sub"
+                            style="font-size: 13px; text-align: center; margin-top: 4px; color: var(--slate);">
+                            Smart detection. Instant help. One tap away.
+                        </p>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 24px;">
+                        <button class="btn btn-solid" onclick="switchScreen('screen-sos')">
+                            <i class="fa-solid fa-phone"></i> <span id="t-sos-btn">Emergency SOS</span>
+                        </button>
+                        <button class="btn btn-outline" onclick="handleLoginClick()">
+                            <i class="fa-solid fa-right-to-bracket"></i> <span id="t-login-btn">Login</span>
+                        </button>
+                        <p style="text-align: center; font-size: 13px; color: var(--slate); margin-top: 4px;">
+                            Don't have an account? <span
+                                style="color: var(--maroon); font-weight: 700; cursor: pointer;"
+                                onclick="handleCreateAccountClick()">Create Account</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- MANDATORY PERMISSION GATE MODAL -->
+                <div id="modal-mandatory-permissions"
+                    style="display: none; position: absolute; top: 0; bottom: 0; left: 0; right: 0; z-index: 9999; background: rgba(36, 19, 21, 0.92); backdrop-filter: blur(8px); align-items: center; justify-content: center; padding: 20px;">
+                    <div
+                        style="background: #FFFFFF; border-radius: 24px; padding: 24px 20px; width: 100%; max-width: 360px; box-shadow: 0 20px 40px rgba(0,0,0,0.4); text-align: center; border: 2px solid #F0E6E2;">
+
+                        <div
+                            style="width: 64px; height: 64px; border-radius: 50%; background: #F7E9EA; color: #7A1F2B; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto 14px; box-shadow: 0 4px 12px rgba(122,31,43,0.15);">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+
+                        <h3 style="font-size: 18px; font-weight: 800; color: #7A1F2B; margin-bottom: 6px;">Safety
+                            Permissions Required</h3>
+                        <p style="font-size: 12.5px; color: #7A6B6C; line-height: 1.4; margin-bottom: 18px;">
+                            To protect your safety and enable emergency SOS dispatches, SheildHer strictly requires
+                            turning on <strong>Location</strong> & <strong>Microphone</strong> access before logging in.
+                        </p>
+
+                        <!-- PERMISSION STATUS CARDS -->
+                        <div
+                            style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; text-align: left;">
+                            <div id="card-perm-loc"
+                                style="display: flex; align-items: center; justify-content: space-between; background: #FBF3F1; padding: 12px 14px; border-radius: 14px; border: 1.5px solid #EEDCDC;">
+                                <div style="display: flex; align-items: center; gap: 10px;">
+                                    <i class="fa-solid fa-location-crosshairs"
+                                        style="color: #7A1F2B; font-size: 18px;"></i>
+                                    <div>
+                                        <div style="font-size: 13px; font-weight: 700; color: #241315;">Live Location
+                                            (GPS)</div>
+                                        <div style="font-size: 11px; color: #7A6B6C;">Real-time safety tracking &
+                                            dispatches</div>
+                                    </div>
+                                </div>
+                                <span id="status-perm-loc"
+                                    style="font-size: 11px; font-weight: 700; color: #C99A3E; background: #FFF9E6; padding: 4px 8px; border-radius: 8px;">REQUIRED</span>
+                            </div>
+
+                            <div id="card-perm-mic"
+                                style="display: flex; align-items: center; justify-content: space-between; background: #FBF3F1; padding: 12px 14px; border-radius: 14px; border: 1.5px solid #EEDCDC;">
+                                <div style="display: flex; align-items: center; gap: 10px;">
+                                    <i class="fa-solid fa-microphone" style="color: #7A1F2B; font-size: 18px;"></i>
+                                    <div>
+                                        <div style="font-size: 13px; font-weight: 700; color: #241315;">Microphone
+                                            (Audio SOS)</div>
+                                        <div style="font-size: 11px; color: #7A6B6C;">Voice scream detection & audio
+                                            evidence</div>
+                                    </div>
+                                </div>
+                                <span id="status-perm-mic"
+                                    style="font-size: 11px; font-weight: 700; color: #C99A3E; background: #FFF9E6; padding: 4px 8px; border-radius: 8px;">REQUIRED</span>
+                            </div>
+                        </div>
+
+                        <!-- ERROR WARNING MSG -->
+                        <div id="perm-error-msg"
+                            style="display: none; font-size: 11.5px; color: #D32F2F; background: #FFEBEE; padding: 8px 10px; border-radius: 10px; margin-bottom: 14px; font-weight: 600;">
+                            ⚠️ Both Location and Microphone permissions must be granted to proceed to Login.
+                        </div>
+
+                        <!-- PRIMARY ACTION BUTTON -->
+                        <button id="btn-grant-mandatory-perms" onclick="requestMandatoryPermissionsAndProceed()"
+                            style="width: 100%; padding: 15px; background: linear-gradient(135deg, #7A1F2B, #5C1620); color: #FFFFFF; font-size: 15px; font-weight: 700; border: none; border-radius: 30px; cursor: pointer; box-shadow: 0 4px 16px rgba(122,31,43,0.35); display: flex; align-items: center; justify-content: center; gap: 8px;">
+                            <i class="fa-solid fa-power-off"></i> <span>Turn On Location & Microphone</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SCREEN 2: Mobile Number & OTP Verification Screen -->
+            <section class="app-screen" id="screen-otp">
+                <!-- INCOMING SMS NOTIFICATION TOAST (SIMULATED REAL-DEVICE SMS AUTO-FILL) -->
+                <div id="sms-otp-toast"
+                    style="display: none; position: absolute; top: 12px; left: 12px; right: 12px; z-index: 10000; background: #FFFFFF; border-radius: 16px; padding: 12px 14px; box-shadow: 0 8px 24px rgba(0,0,0,0.18); border: 1.5px solid #F0E6E2; animation: slideDown 0.3s ease;">
+                    <div
+                        style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px;">
+                        <div
+                            style="display: flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 700; color: #7A1F2B;">
+                            <i class="fa-solid fa-comment-sms"></i> <span>MESSAGES • Just Now</span>
+                        </div>
+                        <span style="font-size: 10px; color: #7A6B6C;">Swipe up to dismiss</span>
+                    </div>
+                    <div style="font-size: 12.5px; font-weight: 600; color: #241315; margin-bottom: 8px;"
+                        id="sms-toast-body">
+                        Your SheildHer OTP verification code is <strong>4892</strong>.
+                    </div>
+                    <button id="btn-autofill-otp" onclick="triggerAutoFillFromToast()"
+                        style="width: 100%; padding: 8px; background: #F7E9EA; color: #7A1F2B; font-size: 12px; font-weight: 700; border: 1px solid #EEDCDC; border-radius: 10px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> <span id="lbl-autofill-btn">Auto-Fill Code
+                            (4892)</span>
+                    </button>
+                </div>
+
+                <div class="top-bar-header">
+                    <button class="icon-btn" onclick="switchScreen('screen-welcome')"><i
+                            class="fa-solid fa-chevron-left"></i></button>
+                    <h1>Verification</h1>
+                    <div style="width: 24px;"></div>
+                </div>
+                <div
+                    style="background-color: var(--maroon); height: 100px; display: flex; align-items: center; justify-content: center;">
+                    <div class="logo-text" style="color: white; font-size: 22px;">
+                        Sheild<span class="logo-gold">Her</span>
+                    </div>
+                </div>
+                <div class="screen-body-white">
+
+                    <!-- STEP 1: MOBILE NUMBER INPUT FORM -->
+                    <div id="otp-step-phone">
+                        <h2 style="font-size: 18px; font-weight: 700; text-align: center; color: var(--ink);">Enter your
+                            Mobile Number</h2>
+                        <p style="font-size: 13px; text-align: center; margin-top: 4px; color: var(--slate);">
+                            We will send a 4-digit verification code to your mobile phone.
+                        </p>
+
+                        <div class="field-box" style="margin-top: 24px;">
+                            <div
+                                style="display: flex; align-items: center; background: white; border: 1.5px solid var(--line); border-radius: 16px; padding: 4px 12px 4px 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+                                <div
+                                    style="display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: 14px; color: var(--ink); padding-right: 10px; border-right: 1.5px solid var(--line); height: 28px; white-space: nowrap;">
+                                    <span>🇮🇳</span>
+                                    <span>+91</span>
+                                </div>
+                                <input type="tel" placeholder="Enter 10-Digit Mobile No." id="input-mobile-num"
+                                    style="flex: 1; border: none; outline: none; background: transparent; padding: 8px 12px; font-size: 14px; font-weight: 600; color: var(--ink); font-family: var(--font-body); letter-spacing: 0.5px; min-width: 0;"
+                                    maxlength="10" required>
+                                <div
+                                    style="width: 32px; height: 32px; border-radius: 50%; background-color: var(--maroon-soft); color: var(--maroon); display: flex; align-items: center; justify-content: center; font-size: 13px; flex-shrink: 0;">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 24px;">
+                            <button class="btn btn-solid" onclick="requestOtpCode()">
+                                <i class="fa-solid fa-paper-plane"></i> <span>Get OTP</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 2: HORIZONTAL OTP DIGITS VERIFICATION FORM -->
+                    <div id="otp-step-verify" style="display: none;">
+                        <h2 style="font-size: 18px; font-weight: 700; text-align: center; color: var(--ink);">Verify
+                            your number</h2>
+                        <p style="font-size: 13px; text-align: center; margin-top: 4px; color: var(--slate);">
+                            We've sent a 4-digit code to <strong id="disp-mobile-target" style="color: var(--ink);">+91
+                                9876543210</strong>
+                        </p>
+
+                        <div class="otp-inputs-row">
+                            <input type="text" maxlength="1" placeholder="•" class="otp-box" id="otp-digit-1"
+                                onkeyup="handleOtpAutoAdvance(this, 'otp-digit-2', '')" onpaste="handleOtpPaste(event)">
+                            <input type="text" maxlength="1" placeholder="•" class="otp-box" id="otp-digit-2"
+                                onkeyup="handleOtpAutoAdvance(this, 'otp-digit-3', 'otp-digit-1')"
+                                onpaste="handleOtpPaste(event)">
+                            <input type="text" maxlength="1" placeholder="•" class="otp-box" id="otp-digit-3"
+                                onkeyup="handleOtpAutoAdvance(this, 'otp-digit-4', 'otp-digit-2')"
+                                onpaste="handleOtpPaste(event)">
+                            <input type="text" maxlength="1" placeholder="•" class="otp-box" id="otp-digit-4"
+                                onkeyup="handleOtpAutoAdvance(this, '', 'otp-digit-3')" onpaste="handleOtpPaste(event)">
+                        </div>
+
+                        <p style="text-align: center; font-size: 12px; margin-top: 12px; color: var(--slate);">
+                            Didn't get a code? <span style="color: var(--maroon); font-weight: 700; cursor: pointer;"
+                                onclick="requestOtpCode()">Resend OTP</span>
+                        </p>
+
+                        <div style="margin-top: 24px;">
+                            <button class="btn btn-solid" onclick="verifyOtpAndProceed()">
+                                <i class="fa-solid fa-user-check"></i> <span>Verify</span>
+                            </button>
+                        </div>
+                        <button class="btn-text" onclick="resetMobileOtpStep()">Change number</button>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- SCREEN 3: COMPLETE COMPREHENSIVE REGISTRATION PAGE -->
+            <section class="app-screen" id="screen-register">
+                <div class="top-bar-header">
+                    <button class="icon-btn" onclick="switchScreen('screen-otp')"><i
+                            class="fa-solid fa-chevron-left"></i></button>
+                    <h1>Registration</h1>
+                    <div style="width: 24px;"></div>
+                </div>
+                <div class="screen-body-white overflow-y-auto" style="padding-bottom: 120px;">
+
+                    <div class="form-group-list" style="margin-top: 8px;">
+
+                        <!-- SECTION 1: IDENTITY & SECURITY -->
+                        <h4 class="form-section-title"><i class="fa-solid fa-user-shield"></i> Identity & Security</h4>
+
+                        <div class="field-box">
+                            <input type="text" placeholder="Full Name *" id="reg-name" class="field-input" required>
+                            <span class="field-icon"><i class="fa-solid fa-user"></i></span>
+                        </div>
+
+                        <div class="field-box">
+                            <input type="email" placeholder="Email Address *" id="reg-email" class="field-input"
+                                required>
+                            <span class="field-icon"><i class="fa-solid fa-envelope"></i></span>
+                        </div>
+
+                        <div class="field-box">
+                            <input type="tel" placeholder="Mobile Number *" id="reg-phone" class="field-input" required>
+                            <span class="field-icon"><i class="fa-solid fa-phone"></i></span>
+                        </div>
+
+                        <!-- Select State -->
+                        <div class="field-box">
+                            <select id="reg-state" class="field-input" required onchange="handleRegStateChange(this)">
+                                <option value="" disabled selected>Select State *</option>
+                                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                                <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                                <option value="Assam">Assam</option>
+                                <option value="Bihar">Bihar</option>
+                                <option value="Chhattisgarh">Chhattisgarh</option>
+                                <option value="Goa">Goa</option>
+                                <option value="Gujarat">Gujarat</option>
+                                <option value="Haryana">Haryana</option>
+                                <option value="Himachal Pradesh">Himachal Pradesh</option>
+                                <option value="Jharkhand">Jharkhand</option>
+                                <option value="Karnataka">Karnataka</option>
+                                <option value="Kerala">Kerala</option>
+                                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                                <option value="Maharashtra">Maharashtra</option>
+                                <option value="Manipur">Manipur</option>
+                                <option value="Meghalaya">Meghalaya</option>
+                                <option value="Mizoram">Mizoram</option>
+                                <option value="Nagaland">Nagaland</option>
+                                <option value="Odisha">Odisha</option>
+                                <option value="Punjab">Punjab</option>
+                                <option value="Rajasthan">Rajasthan</option>
+                                <option value="Sikkim">Sikkim</option>
+                                <option value="Tamil Nadu">Tamil Nadu</option>
+                                <option value="Telangana">Telangana</option>
+                                <option value="Tripura">Tripura</option>
+                                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                                <option value="Uttarakhand">Uttarakhand</option>
+                                <option value="West Bengal">West Bengal</option>
+                                <option value="Andaman and Nicobar Islands">Andaman &amp; Nicobar Islands</option>
+                                <option value="Chandigarh">Chandigarh</option>
+                                <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra &amp; Nagar Haveli and
+                                    Daman &amp; Diu</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Jammu and Kashmir">Jammu &amp; Kashmir</option>
+                                <option value="Ladakh">Ladakh</option>
+                                <option value="Lakshadweep">Lakshadweep</option>
+                                <option value="Puducherry">Puducherry</option>
+                            </select>
+                            <span class="field-icon"><i class="fa-solid fa-map-location-dot"></i></span>
+                        </div>
+
+                        <!-- Select District -->
+                        <div class="field-box">
+                            <select id="reg-district" class="field-input" required>
+                                <option value="" disabled selected>Select District *</option>
+                                <option value="Surat">Surat</option>
+                                <option value="Ahmedabad">Ahmedabad</option>
+                                <option value="Vadodara">Vadodara</option>
+                                <option value="Rajkot">Rajkot</option>
+                                <option value="Mumbai">Mumbai</option>
+                                <option value="Pune">Pune</option>
+                                <option value="Bengaluru Urban">Bengaluru Urban</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Hyderabad">Hyderabad</option>
+                                <option value="Chennai">Chennai</option>
+                                <option value="Kolkata">Kolkata</option>
+                                <option value="Jaipur">Jaipur</option>
+                                <option value="Lucknow">Lucknow</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <span class="field-icon"><i class="fa-solid fa-building-columns"></i></span>
+                        </div>
+
+                        <div class="field-box">
+                            <input type="text" placeholder="Residential Address *" id="reg-address" class="field-input"
+                                required>
+                            <span class="field-icon"><i class="fa-solid fa-house"></i></span>
+                        </div>
+
+                        <div class="field-box">
+                            <input type="date" id="reg-dob" class="field-input" required>
+                            <span class="field-icon"><i class="fa-solid fa-calendar"></i></span>
+                        </div>
+
+                        <div class="field-box">
+                            <select id="reg-gender" class="field-input" required>
+                                <option value="" disabled selected>Select Gender *</option>
+                                <option value="Female (Primary User)">Female (Primary User)</option>
+                                <option value="Male (Family Member)">Male (Family Member)</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <span class="field-icon"><i class="fa-solid fa-venus-mars"></i></span>
+                        </div>
+
+                        <div class="field-box">
+                            <input type="password" placeholder="Password *" id="reg-pass" class="field-input" required>
+                            <span class="field-icon"><i class="fa-solid fa-lock"></i></span>
+                        </div>
+
+                        <div class="field-box">
+                            <input type="password" placeholder="Confirm Password *" id="reg-cpass" class="field-input"
+                                required>
+                            <span class="field-icon"><i class="fa-solid fa-check-double"></i></span>
+                        </div>
+
+                        <!-- SECTION 2: EMERGENCY HEALTH & MEDICAL INFO -->
+                        <h4 class="form-section-title" style="margin-top: 14px;"><i class="fa-solid fa-heart-pulse"></i>
+                            Emergency Medical Information</h4>
+
+                        <div class="field-box">
+                            <select id="reg-blood" class="field-input">
+                                <option value="" selected>Select Blood Group</option>
+                                <option value="A+">A+</option>
+                                <option value="A-">A-</option>
+                                <option value="B+">B+</option>
+                                <option value="B-">B-</option>
+                                <option value="O+">O+</option>
+                                <option value="O-">O-</option>
+                                <option value="AB+">AB+</option>
+                                <option value="AB-">AB-</option>
+                            </select>
+                            <span class="field-icon"><i class="fa-solid fa-droplet"></i></span>
+                        </div>
+
+                        <!-- Medical Conditions Dropdown (Top 10 Indian Conditions + None + Other) -->
+                        <div class="field-box" style="margin-top: 10px;">
+                            <select id="reg-med" class="field-input" onchange="toggleMedicalOtherTextarea()">
+                                <option value="None" selected>Medical Conditions</option>
+                                <option value="None">None</option>
+                                <option value="Diabetes / High Blood Sugar">Diabetes / High Blood Sugar</option>
+                                <option value="Hypertension / High BP">Hypertension / High BP</option>
+                                <option value="Asthma / Respiratory Illness">Asthma / Respiratory Illness</option>
+                                <option value="Thyroid Disorder (Hypothyroidism)">Thyroid Disorder (Hypothyroidism)
+                                </option>
+                                <option value="Anaemia / Iron Deficiency">Anaemia / Iron Deficiency</option>
+                                <option value="PCOS / PCOD">PCOS / PCOD</option>
+                                <option value="Migraine / Chronic Headache">Migraine / Chronic Headache</option>
+                                <option value="Heart Disease / Cardiac Condition">Heart Disease / Cardiac Condition
+                                </option>
+                                <option value="Epilepsy / Seizure Disorder">Epilepsy / Seizure Disorder</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <span class="field-icon"><i class="fa-solid fa-notes-medical"></i></span>
+                        </div>
+                        <div class="field-box" id="med-other-container" style="display: none; margin-top: 6px;">
+                            <textarea placeholder="Specify medical condition details..." id="reg-med-other"
+                                class="field-input-area" rows="2"></textarea>
+                        </div>
+
+                        <!-- Allergies Dropdown (Top 5 Indian Allergies + None + Other) -->
+                        <div class="field-box" style="margin-top: 10px;">
+                            <select id="reg-allergies" class="field-input" onchange="toggleAllergyOtherTextarea()">
+                                <option value="None" selected>Allergies</option>
+                                <option value="None">None</option>
+                                <option value="Dust & Pollen Allergy">Dust & Pollen Allergy</option>
+                                <option value="Penicillin / Antibiotic Allergy">Penicillin / Antibiotic Allergy</option>
+                                <option value="Lactose / Milk & Dairy Allergy">Lactose / Milk & Dairy Allergy</option>
+                                <option value="Peanut / Nut Allergy">Peanut / Nut Allergy</option>
+                                <option value="Skin / Chemical Contact Allergy">Skin / Chemical Contact Allergy</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <span class="field-icon"><i class="fa-solid fa-hand-dots"></i></span>
+                        </div>
+                        <div class="field-box" id="allergies-other-container" style="display: none; margin-top: 6px;">
+                            <textarea placeholder="Specify allergy details..." id="reg-allergies-other"
+                                class="field-input-area" rows="2"></textarea>
+                        </div>
+
+                        <!-- SECTION 3: TRUSTED EMERGENCY CONTACTS -->
+                        <h4 class="form-section-title" style="margin-top: 14px;"><i class="fa-solid fa-users"></i>
+                            Emergency Contacts (Max 3 Contacts)</h4>
+                        <div id="reg-contacts-container">
+                            <!-- Contact 1 -->
+                            <div class="contact-form-card">
+                                <strong class="contact-num-tag">Emergency Contact 1</strong>
+                                <div class="field-box" style="margin-top: 6px;">
+                                    <input type="text" placeholder="Contact Name *" class="field-input c-name">
+                                </div>
+                                <div style="display: flex; gap: 8px; margin-top: 6px;">
+                                    <select class="field-input c-rel" style="flex: 1;">
+                                        <option value="Mother" selected>Mother</option>
+                                        <option value="Father">Father</option>
+                                        <option value="Sister">Sister</option>
+                                        <option value="Brother">Brother</option>
+                                        <option value="Friend">Friend</option>
+                                        <option value="Husband">Husband</option>
+                                        <option value="Guardian">Guardian</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                    <input type="tel" placeholder="Phone Number *" class="field-input c-phone"
+                                        style="flex: 1.5;">
+                                </div>
+                                <div class="field-box" style="margin-top: 6px;">
+                                    <input type="email" placeholder="Email (Optional)" class="field-input c-email">
+                                </div>
+                            </div>
+
+                            <!-- Contact 2 -->
+                            <div class="contact-form-card" style="margin-top: 8px;">
+                                <strong class="contact-num-tag">Emergency Contact 2</strong>
+                                <div class="field-box" style="margin-top: 6px;">
+                                    <input type="text" placeholder="Contact Name *" class="field-input c-name">
+                                </div>
+                                <div style="display: flex; gap: 8px; margin-top: 6px;">
+                                    <select class="field-input c-rel" style="flex: 1;">
+                                        <option value="Mother">Mother</option>
+                                        <option value="Father" selected>Father</option>
+                                        <option value="Sister">Sister</option>
+                                        <option value="Brother">Brother</option>
+                                        <option value="Friend">Friend</option>
+                                        <option value="Husband">Husband</option>
+                                        <option value="Guardian">Guardian</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                    <input type="tel" placeholder="Phone Number *" class="field-input c-phone"
+                                        style="flex: 1.5;">
+                                </div>
+                                <div class="field-box" style="margin-top: 6px;">
+                                    <input type="email" placeholder="Email (Optional)" class="field-input c-email">
+                                </div>
+                            </div>
+
+                            <!-- Contact 3 -->
+                            <div class="contact-form-card" style="margin-top: 8px;">
+                                <strong class="contact-num-tag">Emergency Contact 3</strong>
+                                <div class="field-box" style="margin-top: 6px;">
+                                    <input type="text" placeholder="Contact Name *" class="field-input c-name">
+                                </div>
+                                <div style="display: flex; gap: 8px; margin-top: 6px;">
+                                    <select class="field-input c-rel" style="flex: 1;">
+                                        <option value="Mother">Mother</option>
+                                        <option value="Father">Father</option>
+                                        <option value="Sister">Sister</option>
+                                        <option value="Brother">Brother</option>
+                                        <option value="Friend" selected>Friend</option>
+                                        <option value="Husband">Husband</option>
+                                        <option value="Guardian">Guardian</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                    <input type="tel" placeholder="Phone Number *" class="field-input c-phone"
+                                        style="flex: 1.5;">
+                                </div>
+                                <div class="field-box" style="margin-top: 6px;">
+                                    <input type="email" placeholder="Email (Optional)" class="field-input c-email">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SECTION 4: PERMISSIONS CONFIG & MANDATORY AUTO-ON TOGGLE SWITCHES -->
+                        <h4 class="form-section-title" style="margin-top: 14px;"><i class="fa-solid fa-sliders"></i>
+                            Permissions Configuration</h4>
+                        <div class="permissions-card">
+                            <div class="perm-row">
+                                <div class="perm-left-group">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>Location (live tracking)</span>
+                                </div>
+                                <div class="toggle-switch-wrapper">
+                                    <input type="checkbox" checked disabled id="perm-loc">
+                                    <span class="toggle-slider"></span>
+                                </div>
+                            </div>
+                            <div class="perm-row">
+                                <div class="perm-left-group">
+                                    <i class="fa-solid fa-microphone"></i>
+                                    <span>Microphone (scream detection)</span>
+                                </div>
+                                <div class="toggle-switch-wrapper">
+                                    <input type="checkbox" checked disabled id="perm-mic">
+                                    <span class="toggle-slider"></span>
+                                </div>
+                            </div>
+                            <div class="perm-row">
+                                <div class="perm-left-group">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <span>Phone Calls (emergency calling)</span>
+                                </div>
+                                <div class="toggle-switch-wrapper">
+                                    <input type="checkbox" checked disabled id="perm-calls">
+                                    <span class="toggle-slider"></span>
+                                </div>
+                            </div>
+                            <div class="perm-row">
+                                <div class="perm-left-group">
+                                    <i class="fa-solid fa-comment-sms"></i>
+                                    <span>SMS (send SOS messages)</span>
+                                </div>
+                                <div class="toggle-switch-wrapper">
+                                    <input type="checkbox" checked disabled id="perm-sms">
+                                    <span class="toggle-slider"></span>
+                                </div>
+                            </div>
+                            <div class="perm-row">
+                                <div class="perm-left-group">
+                                    <i class="fa-solid fa-camera"></i>
+                                    <span>Camera (evidence capture)</span>
+                                </div>
+                                <div class="toggle-switch-wrapper">
+                                    <input type="checkbox" checked disabled id="perm-cam">
+                                    <span class="toggle-slider"></span>
+                                </div>
+                            </div>
+                            <div class="perm-row">
+                                <div class="perm-left-group">
+                                    <i class="fa-solid fa-bell"></i>
+                                    <span>Notifications</span>
+                                </div>
+                                <div class="toggle-switch-wrapper">
+                                    <input type="checkbox" checked disabled id="perm-notif">
+                                    <span class="toggle-slider"></span>
+                                </div>
+                            </div>
+                            <div class="perm-row">
+                                <div class="perm-left-group">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                    <span>Background Location (SOS while closed)</span>
+                                </div>
+                                <div class="toggle-switch-wrapper">
+                                    <input type="checkbox" checked disabled id="perm-bg-loc">
+                                    <span class="toggle-slider"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SECTION 5: TERMS & PRIVACY CHECKBOXES -->
+                        <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 6px;">
+                            <label class="checkbox-row">
+                                <input type="checkbox" checked id="chk-terms" required>
+                                <span>I agree to the <strong style="color: var(--maroon);">Terms &
+                                        Conditions</strong></span>
+                            </label>
+                            <label class="checkbox-row">
+                                <input type="checkbox" checked id="chk-privacy" required>
+                                <span>I agree to the <strong style="color: var(--maroon);">Privacy
+                                        Policy</strong></span>
+                            </label>
+                        </div>
+
+                    </div>
+
+                    <div style="margin-top: 24px; margin-bottom: 20px;">
+                        <button class="btn btn-solid" id="btn-complete-registration"
+                            style="padding: 16px; font-size: 16px; background: linear-gradient(135deg, var(--maroon), var(--maroon-deep)); box-shadow: 0 4px 16px rgba(122,31,43,0.3);"
+                            onclick="submitFullRegistrationForm()">
+                            <i class="fa-solid fa-user-plus"></i> <span>Create Account</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SCREEN 4: MAIN HOME DASHBOARD -->
+            <section class="app-screen" id="screen-home">
+                <div class="top-bar-header">
+                    <button class="icon-btn" onclick="openDrawerMenu()"><i class="fa-solid fa-bars"></i></button>
+                    <div class="logo-text" style="font-size: 17px; color: var(--maroon);">
+                        Sheild<span class="logo-gold">Her</span>
+                    </div>
+                    <button class="icon-btn" onclick="switchScreen('screen-alerts')"><i
+                            class="fa-solid fa-bell"></i></button>
+                </div>
+
+                <div class="dashboard-scroll"
+                    style="flex: 1; overflow-y: auto !important; -webkit-overflow-scrolling: touch; padding: 14px 16px 140px 16px;">
+                    <!-- HERO CARD -->
+                    <div class="hero-card">
+                        <div class="hero-content">
+                            <p class="hero-tag">SHEILDHER PROTECTION</p>
+                            <ul class="hero-bullets">
+                                <li>• ML-based auto detection, always watching</li>
+                                <li>• Request volunteer help anytime</li>
+                                <li>• Live tracking shared with trusted contacts</li>
+                            </ul>
+                        </div>
+                        <i class="fa-solid fa-shield-halved hero-bg-icon"></i>
+                    </div>
+
+                    <!-- QUICK ACTIONS GRID (8 BUTTONS) -->
+                    <div class="quick-actions-grid">
+                        <button class="qa-btn" onclick="switchScreen('screen-profile')">
+                            <div class="qa-icon"><i class="fa-solid fa-user"></i></div>
+                            <span id="t-lbl-profile">Profile</span>
+                        </button>
+                        <button class="qa-btn" onclick="switchScreen('screen-history')">
+                            <div class="qa-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                            <span id="t-lbl-history">SOS History</span>
+                        </button>
+                        <button class="qa-btn" onclick="switchScreen('screen-alerts')">
+                            <div class="qa-icon"><i class="fa-solid fa-bell"></i></div>
+                            <span id="t-lbl-alerts">Alerts</span>
+                        </button>
+                        <button class="qa-btn" onclick="switchScreen('screen-faq')">
+                            <div class="qa-icon"><i class="fa-solid fa-circle-question"></i></div>
+                            <span id="t-lbl-faqs">FAQs</span>
+                        </button>
+                        <button class="qa-btn" onclick="switchScreen('screen-sos')">
+                            <div class="qa-icon"><i class="fa-solid fa-phone"></i></div>
+                            <span id="t-lbl-callhelp">Call Help</span>
+                        </button>
+                        <button class="qa-btn" onclick="switchScreen('screen-faq')">
+                            <div class="qa-icon"><i class="fa-solid fa-comments"></i></div>
+                            <span id="t-lbl-chat">Chat</span>
+                        </button>
+                        <button class="qa-btn" onclick="switchScreen('screen-track')">
+                            <div class="qa-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <span id="t-lbl-trackme">Track Me</span>
+                        </button>
+                        <button class="qa-btn" onclick="switchScreen('screen-contacts')">
+                            <div class="qa-icon"><i class="fa-solid fa-address-book"></i></div>
+                            <span id="t-lbl-contacts">Contacts</span>
+                        </button>
+                    </div>
+
+                    <!-- SMART PROTECTION ROW -->
+                    <h3 class="section-title" id="t-smart-prot">Smart Protection</h3>
+                    <div class="smart-prot-grid">
+                        <div class="smart-card active" onclick="simulateShakeJerk()">
+                            <i class="fa-solid fa-tower-broadcast"></i>
+                            <span id="t-shake-sos">Shake SOS</span>
+                            <div class="toggle-pill active">
+                                <div class="toggle-dot"></div>
+                            </div>
+                        </div>
+                        <div class="smart-card active" onclick="toggleMicrophoneListening()">
+                            <i class="fa-solid fa-volume-high"></i>
+                            <span id="t-scream-detect">Scream Detect</span>
+                            <div class="toggle-pill active">
+                                <div class="toggle-dot"></div>
+                            </div>
+                        </div>
+                        <div class="smart-card" onclick="simulateRouteDeviation()">
+                            <i class="fa-solid fa-route"></i>
+                            <span id="t-route-watch">Route Watch</span>
+                            <div class="toggle-pill">
+                                <div class="toggle-dot"></div>
+                            </div>
+                        </div>
+                        <div class="smart-card" onclick="alert('Check-in timer set for 30 mins')">
+                            <i class="fa-solid fa-stopwatch"></i>
+                            <span id="t-checkin-timer">Check-In Timer</span>
+                            <div class="toggle-pill">
+                                <div class="toggle-dot"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DISTRESS FUSION RISK ENGINE CARD -->
+                    <div class="fusion-risk-card"
+                        style="background: #ffffff; border: 1.5px solid rgba(122, 31, 43, 0.15); border-radius: 16px; padding: 14px 16px; margin-top: 14px; box-shadow: 0 4px 14px rgba(122, 31, 43, 0.06);">
+                        <div class="fusion-card-header"
+                            style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;">
+                            <div class="fusion-title-box" style="display: flex; align-items: center; gap: 8px;">
+                                <span class="live-pulse-dot"
+                                    style="width: 10px; height: 10px; border-radius: 50%; background-color: #2F7D5C; display: inline-block; flex-shrink: 0;"></span>
+                                <div>
+                                    <h4 class="fusion-card-title"
+                                        style="font-size: 13px; font-weight: 700; color: #241315; margin: 0; line-height: 1.2;">
+                                        Distress Fusion Risk Engine</h4>
+                                    <p class="fusion-card-subtitle"
+                                        style="font-size: 10.5px; color: #7A6B6C; margin: 2px 0 0 0;">Real-Time
+                                        Multi-Sensor Protection</p>
+                                </div>
+                            </div>
+                            <span class="fusion-status-badge safe" id="fusion-status-tag"
+                                style="font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 20px; background: #E8F5E9; color: #2E7D32; border: 1px solid rgba(46, 125, 50, 0.25); display: inline-flex; align-items: center; gap: 4px;">
+                                <i class="fa-solid fa-shield-check"></i> SAFE (0.03)
+                            </span>
+                        </div>
+
+                        <!-- Meter Bar & Scale -->
+                        <div class="fusion-meter-wrapper" style="margin: 10px 0;">
+                            <div class="fusion-meter-track"
+                                style="width: 100%; height: 8px; background: #F0E6E7; border-radius: 10px; position: relative; overflow: hidden;">
+                                <div class="fusion-meter-fill safe" id="fusion-meter-fill"
+                                    style="width: 3%; height: 100%; border-radius: 10px; background: linear-gradient(90deg, #2F7D5C, #4CAF50);">
+                                </div>
+                                <div class="fusion-threshold-line"
+                                    style="position: absolute; left: 60%; top: 0; bottom: 0; width: 2px; background: #7A1F2B; z-index: 2;"
+                                    title="0.60 SOS Trigger Threshold"></div>
+                            </div>
+                            <div class="fusion-meter-labels"
+                                style="display: flex; justify-content: space-between; font-size: 9.5px; color: #7A6B6C; margin-top: 4px; font-weight: 500;">
+                                <span>0.00 (Safe)</span>
+                                <span class="threshold-label" style="color: #7A1F2B; font-weight: 700;"><i
+                                        class="fa-solid fa-bell"></i> 0.60 SOS Trigger</span>
+                                <span>1.00 (Danger)</span>
+                            </div>
+                        </div>
+
+                        <!-- Active Sensor Badges -->
+                        <div class="fusion-sensors-row" style="display: flex; gap: 6px; margin-top: 10px;">
+                            <span class="sensor-pill"
+                                style="flex: 1; background: #FBF3F1; border: 1px solid rgba(122, 31, 43, 0.1); border-radius: 8px; padding: 6px 4px; font-size: 9.5px; font-weight: 600; color: #241315; display: flex; align-items: center; justify-content: center; gap: 4px;">
+                                <i class="fa-solid fa-microphone" style="color: #7A1F2B;"></i> Audio: Quiet
+                            </span>
+                            <span class="sensor-pill"
+                                style="flex: 1; background: #FBF3F1; border: 1px solid rgba(122, 31, 43, 0.1); border-radius: 8px; padding: 6px 4px; font-size: 9.5px; font-weight: 600; color: #241315; display: flex; align-items: center; justify-content: center; gap: 4px;">
+                                <i class="fa-solid fa-person-running" style="color: #7A1F2B;"></i> Motion: Normal
+                            </span>
+                            <span class="sensor-pill"
+                                style="flex: 1; background: #FBF3F1; border: 1px solid rgba(122, 31, 43, 0.1); border-radius: 8px; padding: 6px 4px; font-size: 9.5px; font-weight: 600; color: #241315; display: flex; align-items: center; justify-content: center; gap: 4px;">
+                                <i class="fa-solid fa-mobile-screen" style="color: #7A1F2B;"></i> Shake: Idle
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- EMERGENCY SERVICES CATEGORY GRID (8 CATEGORIES) -->
+                    <h3 class="section-title" id="t-contact-emergency">Contact Emergency Services</h3>
+                    <div class="emergency-categories-grid">
+                        <button class="cat-btn" onclick="alert('Calling Police 112 / 100')">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            <span id="t-police">Police</span>
+                        </button>
+                        <button class="cat-btn" onclick="alert('Calling Medical Ambulance 102 / 108')">
+                            <i class="fa-solid fa-hospital"></i>
+                            <span id="t-medical">Medical</span>
+                        </button>
+                        <button class="cat-btn" onclick="alert('Calling Women Helpline 1091')">
+                            <i class="fa-solid fa-shield-cat"></i>
+                            <span>Assault</span>
+                        </button>
+                        <button class="cat-btn" onclick="alert('Calling Railway / Transit Helpline 139')">
+                            <i class="fa-solid fa-train"></i>
+                            <span>Transit</span>
+                        </button>
+                    </div>
+
+                    <!-- AUDIO / TEXT DESCRIBE INPUT BOX WITH TRAINED RISK MODEL -->
+                    <div class="field-box" style="margin-top: 12px;">
+                        <input type="text" placeholder="Briefly describe the situation (e.g. someone is following me)"
+                            id="t-describe-input" class="field-input" oninput="analyzeSituationTextRisk(this.value)">
+                        <span class="field-icon" onclick="toggleMicrophoneListening()"><i
+                                class="fa-solid fa-microphone"></i></span>
+                    </div>
+
+                    <!-- SHEILDHER TRAINED RISK MODEL ANALYSIS BADGE -->
+                    <div id="nlp-risk-analysis-badge"
+                        style="display: none; margin-top: 8px; padding: 8px 12px; border-radius: 10px; font-size: 11px; font-weight: 600; transition: all 0.3s ease;">
+                    </div>
+
+                    <!-- SPATIAL MAP OVERLAY -->
+                    <div id="pwa-leaflet-map"
+                        style="height: 340px; width: 100%; border-radius: 16px; margin-top: 14px; border: 1.5px solid rgba(122, 31, 43, 0.15); box-shadow: 0 4px 14px rgba(0,0,0,0.08);">
+                    </div>
+
+                    <div style="height: 100px;"></div>
+                </div>
+
+                <!-- FLOATING SOS BUTTON -->
+                <button class="floating-sos-btn" onclick="switchScreen('screen-sos')">
+                    <span>SOS</span>
+                </button>
+            </section>
+
+            <!-- SCREEN 5: EMERGENCY SOS COUNTDOWN SCREEN -->
+            <section class="app-screen" id="screen-sos">
+                <div class="top-bar-header">
+                    <button class="icon-btn" onclick="handleSosBackNavigation()"><i
+                            class="fa-solid fa-chevron-left"></i></button>
+                    <h1>Emergency SOS</h1>
+                    <div style="width: 24px;"></div>
+                </div>
+                <div class="sos-body-container">
+                    <h2 style="font-size: 19px; font-weight: 700; color: var(--ink);">Sending Emergency Alert</h2>
+                    <p
+                        style="font-size: 13px; text-align: center; margin-top: 4px; margin-bottom: 24px; color: var(--slate);">
+                        Timer active: Calling <strong>112</strong> & sharing live location to Police Control Room
+                        automatically in:
+                    </p>
+                    <button class="sos-big-ring-btn" onclick="triggerEmergencySosDispatch('MANUAL_RING_TAP')">
+                        <span id="sos-countdown-num">5</span>
+                    </button>
+                    <p style="font-size: 12px; color: var(--slate); margin-top: 20px;">Tap timer to dispatch & call 112
+                        immediately</p>
+
+                    <div class="toggle-option-card">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <i class="fa-solid fa-eye-slash" style="color: var(--maroon);"></i>
+                            <span style="font-size: 13.5px; font-weight: 500;">Silent Communication</span>
+                        </div>
+                        <input type="checkbox" class="accent-checkbox">
+                    </div>
+                    <div class="toggle-option-card">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <i class="fa-solid fa-users" style="color: var(--maroon);"></i>
+                            <span style="font-size: 13.5px; font-weight: 500;">Require Volunteer Assistance</span>
+                        </div>
+                        <input type="checkbox" checked class="accent-checkbox">
+                    </div>
+
+                    <div style="width: 100%; margin-top: 20px;">
+                        <button class="btn btn-danger" onclick="cancelSosCountdown()">Cancel Alert</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SCREEN 9: UNREGISTERED GUEST STEALTH BLACK SCREEN EMERGENCY MODE -->
+            <section class="app-screen" id="screen-stealth"
+                style="background-color: #050505; color: #888; padding: 24px 20px 48px 20px; box-sizing: border-box;">
+                <div style="text-align: center; opacity: 0.35; margin-top: 10px;">
+                    <i class="fa-solid fa-microphone-lines" style="color: #ff3b30; font-size: 22px;"></i>
+                    <p style="font-size: 11px; color: #aaa; margin-top: 8px; font-weight: 600; letter-spacing: 1px;">112
+                        POLICE DISPATCHED • AUDIO RECORDING ACTIVE</p>
+                </div>
+
+                <div
+                    style="flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; margin: 30px 0;">
+                    <div
+                        style="width: 14px; height: 14px; border-radius: 50%; background: #ff3b30; box-shadow: 0 0 16px #ff3b30; animation: pulseRed 1.5s infinite;">
+                    </div>
+                    <p style="font-size: 12px; color: #555; margin-top: 16px;">Stealth Mode Active • App Screen Hidden
+                    </p>
+                </div>
+
+                <div style="width: 100%; text-align: center; margin-bottom: 24px; padding-bottom: 20px;">
+                    <button class="btn"
+                        style="background: rgba(255, 59, 48, 0.2); border: 1.5px solid rgba(255, 59, 48, 0.5); color: #ff6b6b; border-radius: 30px; padding: 14px 20px; font-size: 14px; font-weight: 700; width: 100%; cursor: pointer;"
+                        onclick="stopGuestStealthRecording()">
+                        <i class="fa-solid fa-square" style="margin-right: 8px;"></i> Stop Emergency Recording
+                    </button>
+                    <p style="font-size: 11px; color: #666; margin-top: 10px;">Live 112 GPS Coordinates Sent • Evidence
+                        Stored Securely</p>
+                </div>
+            </section>
+
+            <!-- SCREEN 6: EMERGENCY CONTACTS -->
+            <section class="app-screen" id="screen-contacts">
+                <div class="top-bar-header">
+                    <button class="icon-btn" onclick="switchScreen('screen-home')"><i
+                            class="fa-solid fa-chevron-left"></i></button>
+                    <h1>Emergency Contacts</h1>
+                    <div style="width: 24px;"></div>
+                </div>
+                <div class="screen-body-white overflow-y-auto">
+                    <div id="contacts-list-container">
+                        <div class="contact-card">
+                            <div class="avatar-circle">P</div>
+                            <div>
+                                <strong>Priya Patel (Mother)</strong>
+                                <p style="font-size: 12px; color: var(--slate);">+91 98765 43210</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-solid" style="margin-top: 20px;" onclick="addTrustedContactPrompt()">+ Add
+                        Trusted Contact</button>
+                </div>
+            </section>
+
+            <!-- SCREEN 7: SOS HISTORY -->
+            <section class="app-screen" id="screen-history">
+                <div class="top-bar-header">
+                    <button class="icon-btn" onclick="switchScreen('screen-home')"><i
+                            class="fa-solid fa-chevron-left"></i></button>
+                    <h1>SOS History</h1>
+                    <div style="width: 24px;"></div>
+                </div>
+                <div class="screen-body-white">
+                    <div class="field-box" style="margin-bottom: 16px;">
+                        <input type="text" placeholder="Search past alerts" class="field-input">
+                        <span class="field-icon"><i class="fa-solid fa-search"></i></span>
+                    </div>
+                    <div style="text-align: center; margin-top: 40px; color: var(--slate);">
+                        <i class="fa-solid fa-history" style="font-size: 36px; color: var(--maroon); opacity: 0.5;"></i>
+                        <p style="font-size: 13.5px; font-weight: 600; margin-top: 8px; color: var(--ink);">No SOS
+                            alerts yet</p>
+                        <p style="font-size: 12px; padding: 0 20px; margin-top: 4px;">Every alert you send will show up
+                            here with its status and response time.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SCREEN 12: TRACK ME & LIVE LOCATION SHARING (EXACT 1:1 REFERENCE MATCH) -->
+            <section class="app-screen" id="screen-track"
+                style="background-color: #FBF3F1 !important; padding: 0 !important; overflow: hidden !important;">
+
+                <!-- TOP HEADER BAR -->
+                <div
+                    style="padding: 14px 16px 8px 16px; display: flex; align-items: center; justify-content: space-between; background: transparent; z-index: 10;">
+                    <button type="button" onclick="switchScreen('screen-home')"
+                        style="width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid #7A1F2B; color: #7A1F2B; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; outline: none;">
+                        <i class="fa-solid fa-arrow-left" style="font-size: 15px; color: #7A1F2B;"></i>
+                    </button>
+                    <h1
+                        style="font-family: 'Poppins', sans-serif; font-size: 17px; font-weight: 700; color: #7A1F2B; margin: 0; text-align: center;">
+                        Track Me — Live Map</h1>
+                    <div style="width: 34px;"></div>
+                </div>
+
+                <!-- MAIN SCROLLABLE CONTAINER -->
+                <div
+                    style="flex: 1; overflow-y: auto; padding: 8px 14px 20px 14px; display: flex; flex-direction: column; gap: 12px;">
+
+                    <!-- INTEGRATED LEAFLET MAP CONTAINER (TAP TO EXPAND) -->
+                    <div id="tracking-map" onclick="switchScreen('screen-fullscreen-map')"
+                        style="width: 100% !important; height: 260px !important; min-height: 260px !important; border-radius: 18px !important; border: 2px solid rgba(122,31,43,0.15) !important; box-shadow: 0 4px 16px rgba(0,0,0,0.08) !important; overflow: hidden !important; background: #e5e9ec !important; position: relative !important; z-index: 1 !important; flex-shrink: 0 !important; cursor: pointer !important;">
+                        <!-- Tap to Expand Badge -->
+                        <div
+                            style="position: absolute; top: 10px; right: 10px; z-index: 1000; background: rgba(122,31,43,0.85); color: white; border-radius: 12px; padding: 4px 10px; font-size: 10px; font-weight: 700; backdrop-filter: blur(4px); box-shadow: 0 2px 8px rgba(0,0,0,0.2); pointer-events: none;">
+                            Tap to Expand Map 🔍
+                        </div>
+                        <!-- High-Res Connaught Place Vector Map Layer -->
+                        <div
+                            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0;">
+                            <svg width="100%" height="100%" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect width="400" height="260" fill="#eaf0f2" />
+                                <path d="M 330 0 Q 300 130 360 260" fill="none" stroke="#b2d4ec" stroke-width="28" />
+                                <circle cx="200" cy="130" r="105" fill="#d4edda" opacity="0.6" />
+                                <circle cx="200" cy="130" r="85" fill="none" stroke="#ffffff" stroke-width="12" />
+                                <circle cx="200" cy="130" r="85" fill="none" stroke="#e0e0e0" stroke-width="6" />
+                                <circle cx="200" cy="130" r="50" fill="none" stroke="#ffffff" stroke-width="10" />
+                                <circle cx="200" cy="130" r="50" fill="none" stroke="#d5d5d5" stroke-width="5" />
+                                <line x1="200" y1="0" x2="200" y2="260" stroke="#ffffff" stroke-width="10" />
+                                <line x1="200" y1="0" x2="200" y2="260" stroke="#f6ca65" stroke-width="5" />
+                                <line x1="0" y1="130" x2="400" y2="130" stroke="#ffffff" stroke-width="10" />
+                                <line x1="0" y1="130" x2="400" y2="130" stroke="#f6ca65" stroke-width="5" />
+                                <line x1="60" y1="20" x2="340" y2="240" stroke="#ffffff" stroke-width="7" />
+                                <line x1="60" y1="240" x2="340" y2="20" stroke="#ffffff" stroke-width="7" />
+                                <circle cx="200" cy="130" r="60" fill="#7A1F2B" fill-opacity="0.15" stroke="#7A1F2B"
+                                    stroke-opacity="0.5" stroke-width="1.5" />
+                                <circle cx="200" cy="130" r="35" fill="#7A1F2B" fill-opacity="0.25" stroke="#7A1F2B"
+                                    stroke-opacity="0.6" stroke-width="1.5" />
+                                <circle cx="200" cy="130" r="11" fill="#7A1F2B" stroke="#ffffff" stroke-width="2.5" />
+                                <circle cx="200" cy="130" r="4" fill="#ffffff" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- ADDRESS PILL CARD WITH PLACE NAME & COORDINATES -->
+                    <div
+                        style="background: #FFFFFF !important; border: 1.5px solid #F0E6E2 !important; border-radius: 16px !important; padding: 12px 16px !important; display: flex !important; align-items: center !important; justify-content: space-between !important; box-shadow: 0 4px 14px rgba(0,0,0,0.05) !important;">
+                        <div
+                            style="display: flex !important; flex-direction: column !important; gap: 3px !important; flex: 1 !important; margin-right: 10px !important;">
+                            <span
+                                style="font-size: 13.5px !important; font-weight: 700 !important; color: #241315 !important; line-height: 1.3 !important;"
+                                id="track-address-text">Acquiring live GPS position... 🛰️</span>
+                            <span
+                                style="font-size: 11px !important; font-weight: 600 !important; color: #7A6B6C !important; letter-spacing: 0.3px !important;"
+                                id="track-coords-text">Lat: -- • Lng: --</span>
+                        </div>
+                        <div
+                            style="width: 36px !important; height: 36px !important; border-radius: 50% !important; background: #F7E9EA !important; color: #7A1F2B !important; display: flex !important; align-items: center !important; justify-content: center !important; flex-shrink: 0 !important;">
+                            <i class="fa-solid fa-location-dot" style="font-size: 17px !important;"></i>
+                        </div>
+                    </div>
+
+                    <!-- CHECKBOX ROW -->
+                    <label
+                        style="display: flex !important; align-items: center !important; gap: 10px !important; font-size: 12.5px !important; font-weight: 600 !important; color: #241315 !important; cursor: pointer !important; padding: 0 2px !important; margin: 2px 0 !important;">
+                        <input type="checkbox" id="chk-share-volunteer" checked
+                            style="width: 18px !important; height: 18px !important; accent-color: #7A1F2B !important; cursor: pointer !important;"
+                            onchange="toggleVolunteerCheckboxState()">
+                        <span>Share Live Location to Nearby Verified Volunteers</span>
+                    </label>
+
+                    <!-- PRIMARY FLOATING MAROON BUTTON -->
+                    <button type="button" onclick="shareLiveLocationManual()"
+                        style="width: 100% !important; padding: 15px !important; border-radius: 30px !important; background: linear-gradient(135deg, #7A1F2B, #5C1620) !important; color: #FFFFFF !important; border: none !important; font-family: 'Poppins', sans-serif !important; font-size: 15px !important; font-weight: 700 !important; cursor: pointer !important; box-shadow: 0 8px 22px rgba(122, 31, 43, 0.4) !important; text-align: center !important; letter-spacing: 0.3px !important; outline: none !important;">
+                        Share Live Location Now
+                    </button>
+
+                    <!-- 3-CARD HORIZONTAL RECIPIENT GRID (EXACT 1:1 REFERENCE MATCH) -->
+                    <div
+                        style="display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 8px !important; width: 100% !important; margin-top: 2px !important;">
+
+                        <!-- CARD 1: 3 Family Members -->
+                        <div
+                            style="background: #FFFDF9 !important; border: 1.5px solid #F3E8E4 !important; border-radius: 14px !important; padding: 10px 8px !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; box-shadow: 0 2px 8px rgba(0,0,0,0.04) !important; min-height: 84px !important;">
+                            <div
+                                style="font-size: 11px !important; font-weight: 700 !important; color: #241315 !important; line-height: 1.25 !important;">
+                                3 Family<br>Members
+                            </div>
+                            <div
+                                style="display: flex !important; flex-direction: column !important; gap: 4px !important; margin-top: 6px !important;">
+                                <div style="display: flex !important; align-items: center !important;">
+                                    <div
+                                        style="width: 17px !important; height: 17px !important; border-radius: 50% !important; background: #7A1F2B !important; color: white !important; border: 1.5px solid #FFFFFF !important; font-size: 8px !important; font-weight: 700 !important; display: flex !important; align-items: center !important; justify-content: center !important;">
+                                        F</div>
+                                    <div
+                                        style="width: 17px !important; height: 17px !important; border-radius: 50% !important; background: #C99A3E !important; color: white !important; border: 1.5px solid #FFFFFF !important; font-size: 8px !important; font-weight: 700 !important; display: flex !important; align-items: center !important; justify-content: center !important; margin-left: -5px !important;">
+                                        M</div>
+                                    <div
+                                        style="width: 17px !important; height: 17px !important; border-radius: 50% !important; background: #5C1620 !important; color: white !important; border: 1.5px solid #FFFFFF !important; font-size: 8px !important; font-weight: 700 !important; display: flex !important; align-items: center !important; justify-content: center !important; margin-left: -5px !important;">
+                                        S</div>
+                                </div>
+                                <div id="badge-target-family"
+                                    style="display: inline-flex !important; align-items: center !important; gap: 3px !important; padding: 2px 6px !important; border-radius: 10px !important; background: #E8F5E9 !important; color: #2E7D32 !important; font-size: 9.5px !important; font-weight: 700 !important; width: fit-content !important;">
+                                    <span>•</span> Active
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CARD 2: 112 Police Control Room -->
+                        <div
+                            style="background: #FFFDF9 !important; border: 1.5px solid #F3E8E4 !important; border-radius: 14px !important; padding: 10px 8px !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; box-shadow: 0 2px 8px rgba(0,0,0,0.04) !important; min-height: 84px !important;">
+                            <div
+                                style="display: flex !important; justify-content: space-between !important; align-items: flex-start !important;">
+                                <div
+                                    style="font-size: 11px !important; font-weight: 700 !important; color: #241315 !important; line-height: 1.25 !important;">
+                                    112 Police<br>Control Room
+                                </div>
+                                <i class="fa-solid fa-shield-cat"
+                                    style="font-size: 14px !important; color: #7A1F2B !important;"></i>
+                            </div>
+                            <div id="badge-target-police"
+                                style="display: inline-flex !important; align-items: center !important; gap: 3px !important; padding: 2px 6px !important; border-radius: 10px !important; background: #E8F5E9 !important; color: #2E7D32 !important; font-size: 9.5px !important; font-weight: 700 !important; width: fit-content !important;">
+                                <span>•</span> Connected
+                            </div>
+                        </div>
+
+                        <!-- CARD 3: Nearby Volunteers -->
+                        <div
+                            style="background: #FFFDF9 !important; border: 1.5px solid #F3E8E4 !important; border-radius: 14px !important; padding: 10px 8px !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; box-shadow: 0 2px 8px rgba(0,0,0,0.04) !important; min-height: 84px !important;">
+                            <div
+                                style="display: flex !important; justify-content: space-between !important; align-items: flex-start !important;">
+                                <div
+                                    style="font-size: 11px !important; font-weight: 700 !important; color: #241315 !important; line-height: 1.25 !important;">
+                                    Nearby<br>Volunteers
+                                </div>
+                                <i class="fa-solid fa-user-shield"
+                                    style="font-size: 14px !important; color: #7A1F2B !important;"></i>
+                            </div>
+                            <div id="badge-target-volunteers"
+                                style="display: inline-flex !important; align-items: center !important; gap: 3px !important; padding: 2px 6px !important; border-radius: 10px !important; background: #E8F5E9 !important; color: #2E7D32 !important; font-size: 9.5px !important; font-weight: 700 !important; width: fit-content !important;">
+                                <span>•</span> Enabled
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- SCREEN 13: FULL-SCREEN INTERACTIVE LIVE GPS MAP -->
+            <section class="app-screen" id="screen-fullscreen-map"
+                style="background-color: #FBF3F1 !important; padding: 0 !important; overflow: hidden !important;">
+
+                <!-- FULL SCREEN HEADER BAR -->
+                <div
+                    style="padding: 14px 16px 8px 16px; display: flex; align-items: center; justify-content: space-between; background: rgba(251,243,241,0.95); z-index: 10; backdrop-filter: blur(8px);">
+                    <button type="button" onclick="switchScreen('screen-track')"
+                        style="width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid #7A1F2B; color: #7A1F2B; background: white; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; outline: none; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                        <i class="fa-solid fa-arrow-left" style="font-size: 15px; color: #7A1F2B;"></i>
+                    </button>
+                    <h1
+                        style="font-family: 'Poppins', sans-serif; font-size: 16px; font-weight: 700; color: #7A1F2B; margin: 0; text-align: center;">
+                        Live GPS Map</h1>
+                    <button type="button" onclick="recenterLiveMap()"
+                        style="width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid #7A1F2B; color: #7A1F2B; background: white; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; outline: none; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                        <i class="fa-solid fa-crosshairs" style="font-size: 15px; color: #7A1F2B;"></i>
+                    </button>
+                </div>
+
+                <!-- FULL SCREEN MAP CONTAINER WITH FLOATING SEARCH BAR -->
+                <div style="position: relative; flex: 1; width: 100%; height: calc(100% - 60px); min-height: 380px;">
+                    <!-- FLOATING FORWARD GEOCODING LOCATION SEARCH BAR -->
+                    <div
+                        style="position: absolute; top: 12px; left: 14px; right: 14px; z-index: 1000; display: flex; align-items: center; background: #FFFFFF; border: 1.5px solid #F0E6E2; border-radius: 24px; padding: 4px 6px 4px 14px; box-shadow: 0 4px 18px rgba(0,0,0,0.15);">
+                        <i class="fa-solid fa-magnifying-glass"
+                            style="color: #7A1F2B; font-size: 14px; margin-right: 8px;"></i>
+                        <input type="text" id="map-search-input" placeholder="Search any area, landmark or city..."
+                            style="flex: 1; border: none; outline: none; background: transparent; font-size: 13px; font-weight: 600; color: #241315; font-family: 'Poppins', sans-serif;"
+                            onkeypress="if(event.key==='Enter'){event.preventDefault();searchAndGeocodeLocation();}">
+                        <button type="button" onclick="searchAndGeocodeLocation()"
+                            style="background: #7A1F2B; color: white; border: none; border-radius: 20px; padding: 6px 14px; font-weight: 700; font-size: 12px; cursor: pointer; display: flex; align-items: center; gap: 4px;">
+                            <span>Search</span>
+                        </button>
+                    </div>
+                    <div id="fullscreen-map-container"
+                        style="position: absolute !important; top: 0 !important; bottom: 0 !important; left: 0 !important; right: 0 !important; width: 100% !important; height: 100% !important; background: #e5e9ec !important; z-index: 1 !important;">
+                        <!-- High-Res Connaught Place Vector Map Layer -->
+                        <div
+                            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0;">
+                            <svg width="100%" height="100%" viewBox="0 0 600 700" preserveAspectRatio="xMidYMid slice"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect width="600" height="700" fill="#eaf0f2" />
+                                <path d="M 500 0 Q 440 350 540 700" fill="none" stroke="#b2d4ec" stroke-width="40" />
+                                <circle cx="300" cy="320" r="220" fill="#d4edda" opacity="0.65" />
+                                <circle cx="300" cy="320" r="180" fill="none" stroke="#ffffff" stroke-width="20" />
+                                <circle cx="300" cy="320" r="180" fill="none" stroke="#e0e0e0" stroke-width="10" />
+                                <circle cx="300" cy="320" r="100" fill="none" stroke="#ffffff" stroke-width="16" />
+                                <circle cx="300" cy="320" r="100" fill="none" stroke="#d5d5d5" stroke-width="8" />
+                                <line x1="300" y1="0" x2="300" y2="700" stroke="#ffffff" stroke-width="16" />
+                                <line x1="300" y1="0" x2="300" y2="700" stroke="#f6ca65" stroke-width="8" />
+                                <line x1="0" y1="320" x2="600" y2="320" stroke="#ffffff" stroke-width="16" />
+                                <line x1="0" y1="320" x2="600" y2="320" stroke="#f6ca65" stroke-width="8" />
+                                <line x1="50" y1="50" x2="550" y2="590" stroke="#ffffff" stroke-width="10" />
+                                <line x1="50" y1="590" x2="550" y2="50" stroke="#ffffff" stroke-width="10" />
+                                <circle cx="300" cy="320" r="130" fill="#7A1F2B" fill-opacity="0.15" stroke="#7A1F2B"
+                                    stroke-opacity="0.5" stroke-width="2" />
+                                <circle cx="300" cy="320" r="75" fill="#7A1F2B" fill-opacity="0.25" stroke="#7A1F2B"
+                                    stroke-opacity="0.6" stroke-width="2" />
+                                <circle cx="300" cy="320" r="16" fill="#7A1F2B" stroke="#ffffff" stroke-width="3" />
+                                <circle cx="300" cy="320" r="6" fill="#ffffff" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- FLOATING BOTTOM OVERLAY CARD WITH GEOLOCATION NAME & COORDINATES -->
+                    <div
+                        style="position: absolute; bottom: 16px; left: 14px; right: 14px; z-index: 100; background: #FFFFFF; border-radius: 18px; padding: 14px 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.18); border: 1.5px solid #F0E6E2; display: flex; flex-direction: column; gap: 10px;">
+
+                        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;">
+                            <div style="flex: 1;">
+                                <div style="font-size: 14px; font-weight: 700; color: #241315; line-height: 1.3;"
+                                    id="fs-address-text">Acquiring live GPS position... 🛰️</div>
+                                <div style="font-size: 11px; color: #7A6B6C; margin-top: 3px; font-weight: 600;">
+                                    <span>Lat: <strong id="fs-lat" style="color: #241315;">21.1780</strong></span> •
+                                    <span>Lng: <strong id="fs-lng" style="color: #241315;">73.5141</strong></span> •
+                                    <span style="color: #2E7D32; font-weight: 700;">SAFE (0.03)</span>
+                                </div>
+                            </div>
+                            <div
+                                style="background: #E8F5E9; color: #2E7D32; font-size: 10.5px; font-weight: 700; padding: 4px 9px; border-radius: 12px; display: flex; align-items: center; gap: 4px; flex-shrink: 0;">
+                                <div style="width: 6px; height: 6px; border-radius: 50%; background: #2E7D32;"></div>
+                                <span>GPS LIVE</span>
+                            </div>
+                            <!-- NEAREST POINTS OF INTEREST DISTANCE ROWS -->
+                            <div
+                                style="font-size: 11.5px; color: #4A3E3F; background: #FDF8F7; border: 1px solid #F0E6E2; border-radius: 10px; padding: 8px 10px; display: flex; flex-direction: column; gap: 5px;">
+                                <div style="display: flex; align-items: center; justify-content: space-between;">
+                                    <span
+                                        style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 78%;">🏥
+                                        <strong>Nearest Hospital:</strong> <span id="fs-nearest-hospital"
+                                            style="color: #241315;">City Emergency General Hospital</span></span>
+                                    <span style="font-weight: 700; color: #1E88E5;" id="fs-hospital-dist">0.95 km</span>
+                                </div>
+                                <div style="display: flex; align-items: center; justify-content: space-between;">
+                                    <span
+                                        style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 78%;">🛡️
+                                        <strong>Nearest Volunteer:</strong> <span id="fs-nearest-volunteer"
+                                            style="color: #241315;">Priya Mehta (Verified Helper)</span></span>
+                                    <span style="font-weight: 700; color: #2E7D32;" id="fs-volunteer-dist">0.42
+                                        km</span>
+                                </div>
+                            </div>
+
+                            <button type="button" onclick="shareLiveLocationManual()"
+                                style="width: 100% !important; padding: 13px !important; border-radius: 25px !important; background: linear-gradient(135deg, #7A1F2B, #5C1620) !important; color: #FFFFFF !important; border: none !important; font-family: 'Poppins', sans-serif !important; font-size: 14px !important; font-weight: 700 !important; cursor: pointer !important; box-shadow: 0 6px 18px rgba(122, 31, 43, 0.35) !important; text-align: center !important; outline: none !important;">
+                                <i class="fa-solid fa-paper-plane" style="margin-right: 6px;"></i> Share Live Location
+                                Now
+                            </button>
+
+                        </div>
+                    </div>
+
+            </section>
+
+            <!-- SCREEN 11: VOLUNTEER REGISTRATION — TWO-STAGE KYC -->
+            <section class="app-screen" id="screen-volunteer">
+                <div class="top-bar-header">
+                    <button class="icon-btn" onclick="switchScreen('screen-profile')"><i
+                            class="fa-solid fa-chevron-left"></i></button>
+                    <h1>Become a Volunteer</h1>
+                    <div style="width: 24px;"></div>
+                </div>
+
+                <!-- Step Indicator -->
+                <div class="vol-step-indicator">
+                    <div class="vol-step-group active" id="vol-step-group-1">
+                        <div class="vol-step-circle active" id="vol-step-1">1</div>
+                        <span class="vol-step-label">Basic Info</span>
+                    </div>
+                    <div class="vol-step-line" id="vol-step-line">
+                        <div class="vol-step-line-fill"></div>
+                    </div>
+                    <div class="vol-step-group" id="vol-step-group-2">
+                        <div class="vol-step-circle" id="vol-step-2">2</div>
+                        <span class="vol-step-label">KYC Verify</span>
+                    </div>
+                </div>
+
+                <div class="screen-body-white overflow-y-auto" style="padding-top: 0;">
+
+                    <!-- ═══════ STAGE 1: QUICK REGISTRATION ═══════ -->
+                    <div class="vol-stage active" id="vol-stage-1">
+
+                        <div class="vol-section-title">
+                            <i class="fa-solid fa-user-shield"></i> Personal Information
+                        </div>
+
+                        <!-- Full Name (auto-filled) -->
+                        <div class="field-box" style="position: relative; margin-top: 6px;">
+                            <input type="text" placeholder="Full Name *" id="vol-name"
+                                class="field-input field-auto-filled" required>
+                            <span class="field-icon"><i class="fa-solid fa-user"></i></span>
+                            <span class="auto-fill-tag">AUTO-FILLED</span>
+                        </div>
+
+                        <!-- Mobile Number (auto-filled, OTP verify button) -->
+                        <div class="field-box" style="position: relative; margin-top: 10px;">
+                            <div style="display: flex; gap: 8px; width: 100%;">
+                                <div style="position: relative; flex: 1; min-width: 0;">
+                                    <input type="tel" placeholder="10-Digit Mobile Number *" id="vol-phone"
+                                        class="field-input" maxlength="15" required oninput="handleVolPhoneInput(this)">
+                                    <span class="field-icon"><i class="fa-solid fa-phone"></i></span>
+                                </div>
+                                <button type="button" id="vol-otp-btn"
+                                    style="width: auto; padding: 0 16px; height: 44px; border-radius: 14px; background: linear-gradient(135deg, var(--maroon), var(--maroon-deep)); color: white; border: none; font-size: 12.5px; font-weight: 700; cursor: pointer; white-space: nowrap; flex-shrink: 0; box-shadow: 0 2px 8px rgba(122,31,43,0.2);"
+                                    onclick="requestVolunteerOtp()">
+                                    Get OTP
+                                </button>
+                            </div>
+                            <span class="auto-fill-tag" id="vol-phone-badge"
+                                style="display:none; top: -8px; right: 120px;">OTP VERIFIED</span>
+                        </div>
+
+                        <!-- Inline 4-Digit OTP Verification Container -->
+                        <div id="vol-otp-box-container"
+                            style="display: none; background: #FFF5F5; border: 1.5px dashed rgba(122,31,43,0.3); border-radius: 16px; padding: 14px; margin-top: 10px; text-align: center;">
+                            <p style="font-size: 12px; font-weight: 600; color: var(--ink); margin-bottom: 8px;">
+                                <i class="fa-solid fa-paper-plane" style="color: var(--maroon);"></i> Enter 4-digit OTP
+                                code sent to <strong id="vol-otp-sent-number" style="color: var(--maroon);">+91
+                                    9876543210</strong>
+                            </p>
+                            <div class="otp-inputs-row" style="margin: 10px 0;">
+                                <input type="text" maxlength="1" placeholder="•" class="otp-box" id="vol-otp-digit-1"
+                                    onkeyup="handleVolOtpAutoAdvance(this, 'vol-otp-digit-2', '')">
+                                <input type="text" maxlength="1" placeholder="•" class="otp-box" id="vol-otp-digit-2"
+                                    onkeyup="handleVolOtpAutoAdvance(this, 'vol-otp-digit-3', 'vol-otp-digit-1')">
+                                <input type="text" maxlength="1" placeholder="•" class="otp-box" id="vol-otp-digit-3"
+                                    onkeyup="handleVolOtpAutoAdvance(this, 'vol-otp-digit-4', 'vol-otp-digit-2')">
+                                <input type="text" maxlength="1" placeholder="•" class="otp-box" id="vol-otp-digit-4"
+                                    onkeyup="handleVolOtpAutoAdvance(this, '', 'vol-otp-digit-3')">
+                            </div>
+                            <button type="button" class="btn btn-solid"
+                                style="padding: 10px; font-size: 13px; margin-top: 6px;"
+                                onclick="verifyVolunteerOtpCode()">
+                                <i class="fa-solid fa-circle-check"></i> Verify OTP
+                            </button>
+                        </div>
+
+                        <!-- Email (auto-filled) -->
+                        <div class="field-box" style="position: relative; margin-top: 10px;">
+                            <input type="email" placeholder="Email Address *" id="vol-email"
+                                class="field-input field-auto-filled" required>
+                            <span class="field-icon"><i class="fa-solid fa-envelope"></i></span>
+                            <span class="auto-fill-tag">AUTO-FILLED</span>
+                        </div>
+
+                        <!-- Date of Birth -->
+                        <div class="field-box" style="margin-top: 10px;">
+                            <input type="date" id="vol-dob" class="field-input" required>
+                            <span class="field-icon"><i class="fa-solid fa-calendar"></i></span>
+                        </div>
+                        <p style="font-size: 10px; color: var(--slate); margin-top: 2px; margin-left: 4px;"><i
+                                class="fa-solid fa-info-circle"></i> Must be 18+ to volunteer</p>
+
+                        <!-- Gender -->
+                        <div class="field-box" style="margin-top: 10px;">
+                            <select id="vol-gender" class="field-input" required>
+                                <option value="" disabled selected>Select Gender *</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <span class="field-icon"><i class="fa-solid fa-venus-mars"></i></span>
+                        </div>
+
+                        <div class="vol-section-title">
+                            <i class="fa-solid fa-location-dot"></i> Current Address
+                        </div>
+
+                        <!-- Street Address -->
+                        <div class="field-box" style="margin-top: 6px;">
+                            <input type="text" placeholder="Street / Area / Locality *" id="vol-street"
+                                class="field-input" required>
+                            <span class="field-icon"><i class="fa-solid fa-road"></i></span>
+                        </div>
+
+                        <!-- City + State row -->
+                        <div style="display: flex; gap: 8px; margin-top: 10px;">
+                            <div class="field-box" style="flex: 1;">
+                                <input type="text" placeholder="City *" id="vol-city" class="field-input" required>
+                            </div>
+                            <div class="field-box" style="flex: 1;">
+                                <input type="text" placeholder="State *" id="vol-state" class="field-input" required>
+                            </div>
+                        </div>
+
+                        <!-- Pincode -->
+                        <div class="field-box" style="margin-top: 10px;">
+                            <input type="text" placeholder="Pincode *" id="vol-pincode" class="field-input"
+                                maxlength="6" required>
+                            <span class="field-icon"><i class="fa-solid fa-map-pin"></i></span>
+                        </div>
+
+                        <!-- Location Permission -->
+                        <div class="vol-vehicle-row" style="margin-top: 14px;">
+                            <div style="display: flex; align-items: center; gap: 8px;">
+                                <i class="fa-solid fa-location-crosshairs"
+                                    style="color: var(--maroon); font-size: 16px;"></i>
+                                <span>Live Location Permission</span>
+                            </div>
+                            <div class="toggle-switch-wrapper">
+                                <input type="checkbox" checked disabled id="vol-loc-perm">
+                                <span class="toggle-slider"></span>
+                            </div>
+                        </div>
+                        <p style="font-size: 10px; color: var(--ok); margin-top: 4px; margin-left: 4px;"><i
+                                class="fa-solid fa-check-circle"></i> Required for SOS dispatch — always on</p>
+
+                        <!-- Continue to KYC Button -->
+                        <div style="margin-top: 24px;">
+                            <button class="btn-vol-continue" onclick="validateVolunteerStage1()">
+                                <span>Continue to KYC</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- ═══════ STAGE 2: KYC DOCUMENT VERIFICATION ═══════ -->
+                    <div class="vol-stage" id="vol-stage-2">
+
+                        <!-- Your Photo Upload (Circle at Top) -->
+                        <div
+                            style="display: flex; flex-direction: column; align-items: center; margin-top: 8px; margin-bottom: 18px;">
+                            <div class="vol-photo-circle" id="vol-photo-circle"
+                                onclick="document.getElementById('vol-photo-file').click()">
+                                <i class="fa-solid fa-user" id="vol-photo-placeholder-icon"></i>
+                                <img id="vol-photo-preview" src="" alt=""
+                                    style="display:none; width:100%; height:100%; object-fit:cover; border-radius:50%;">
+                                <div class="vol-photo-click-label" id="vol-photo-click-label">Click here</div>
+                            </div>
+                            <input type="file" id="vol-photo-file" accept="image/*" capture="user" style="display:none;"
+                                onchange="handleVolunteerPhotoUpload(this)">
+                            <p style="font-size: 13px; font-weight: 600; color: var(--ink); margin-top: 8px;">Your Photo
+                            </p>
+                        </div>
+
+                        <!-- Select District -->
+                        <div class="vol-section-title">
+                            <i class="fa-solid fa-map-location-dot"></i> Select District
+                        </div>
+                        <div class="field-box" style="margin-top: 6px;">
+                            <select id="vol-district" class="field-input" required>
+                                <option value="" disabled selected>Select District *</option>
+                                <option value="Ahmedabad">Ahmedabad</option>
+                                <option value="Bengaluru Urban">Bengaluru Urban</option>
+                                <option value="Bhopal">Bhopal</option>
+                                <option value="Bhubaneswar">Bhubaneswar</option>
+                                <option value="Chandigarh">Chandigarh</option>
+                                <option value="Chennai">Chennai</option>
+                                <option value="Coimbatore">Coimbatore</option>
+                                <option value="Dehradun">Dehradun</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Ernakulam">Ernakulam</option>
+                                <option value="Faridabad">Faridabad</option>
+                                <option value="Ghaziabad">Ghaziabad</option>
+                                <option value="Gurugram">Gurugram</option>
+                                <option value="Guwahati">Guwahati</option>
+                                <option value="Hyderabad">Hyderabad</option>
+                                <option value="Indore">Indore</option>
+                                <option value="Jaipur">Jaipur</option>
+                                <option value="Jammu">Jammu</option>
+                                <option value="Kanpur">Kanpur</option>
+                                <option value="Kochi">Kochi</option>
+                                <option value="Kolkata">Kolkata</option>
+                                <option value="Lucknow">Lucknow</option>
+                                <option value="Ludhiana">Ludhiana</option>
+                                <option value="Mumbai">Mumbai</option>
+                                <option value="Nagpur">Nagpur</option>
+                                <option value="Nashik">Nashik</option>
+                                <option value="Noida">Noida</option>
+                                <option value="Patna">Patna</option>
+                                <option value="Pune">Pune</option>
+                                <option value="Raipur">Raipur</option>
+                                <option value="Rajkot">Rajkot</option>
+                                <option value="Ranchi">Ranchi</option>
+                                <option value="Srinagar">Srinagar</option>
+                                <option value="Surat">Surat</option>
+                                <option value="Thane">Thane</option>
+                                <option value="Thiruvananthapuram">Thiruvananthapuram</option>
+                                <option value="Vadodara">Vadodara</option>
+                                <option value="Varanasi">Varanasi</option>
+                                <option value="Vijayawada">Vijayawada</option>
+                                <option value="Visakhapatnam">Visakhapatnam</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <span class="field-icon"><i class="fa-solid fa-building-columns"></i></span>
+                        </div>
+
+                        <!-- Select Volunteer Type -->
+                        <div class="vol-section-title">
+                            <i class="fa-solid fa-user-tag"></i> Select Volunteer Type
+                        </div>
+                        <div class="field-box" style="margin-top: 6px;">
+                            <select id="vol-type" class="field-input" required>
+                                <option value="" disabled selected>Select Volunteer Type *</option>
+                                <option value="General Public">General Public</option>
+                                <option value="Police Official">Police Official</option>
+                                <option value="Govt Official">Govt Official</option>
+                                <option value="Ex-military Officer">Ex-military Officer</option>
+                                <option value="Retired Government Official">Retired Government Official</option>
+                                <option value="Others">Others</option>
+                            </select>
+                            <span class="field-icon"><i class="fa-solid fa-users-gear"></i></span>
+                        </div>
+
+                        <div class="vol-section-title">
+                            <i class="fa-solid fa-id-card"></i> Government ID Verification
+                        </div>
+
+                        <!-- ID Type Dropdown -->
+                        <div class="field-box" style="margin-top: 6px;">
+                            <select id="vol-id-type" class="field-input" required>
+                                <option value="" disabled selected>Select Document *</option>
+                                <option value="Aadhaar">Aadhaar Card</option>
+                                <option value="PAN">PAN Card</option>
+                                <option value="Driving License">Driving License</option>
+                                <option value="Voter ID">Voter ID</option>
+                            </select>
+                            <span class="field-icon"><i class="fa-solid fa-id-badge"></i></span>
+                        </div>
+
+                        <!-- ID Number (masked) -->
+                        <div class="field-box vol-id-input-wrapper" style="margin-top: 10px;">
+                            <input type="text" placeholder="Document Number *" id="vol-id-number" class="field-input"
+                                required oninput="handleIdNumberMasking(this)">
+                            <span class="field-icon"><i class="fa-solid fa-hashtag"></i></span>
+                            <span class="mask-overlay" id="vol-id-mask-display"></span>
+                        </div>
+                        <p style="font-size: 10px; color: var(--slate); margin-top: 2px; margin-left: 4px;"><i
+                                class="fa-solid fa-shield-halved"></i> Only last 4 digits are stored visibly</p>
+
+                        <!-- Upload ID Proof -->
+                        <div class="vol-section-title" style="margin-top: 14px;">
+                            <i class="fa-solid fa-file-arrow-up"></i> Upload Your ID Proof
+                        </div>
+                        <div class="vol-upload-grid">
+                            <!-- ID Document Upload (Front Page) -->
+                            <div class="vol-upload-card" id="vol-id-upload-card"
+                                onclick="document.getElementById('vol-id-file').click()">
+                                <div class="upload-icon"><i class="fa-solid fa-image"></i></div>
+                                <span class="upload-label">Front Page</span>
+                                <span class="upload-hint">Tap to upload</span>
+                                <span class="upload-filename" id="vol-id-filename" style="display:none;"></span>
+                                <input type="file" id="vol-id-file" accept="image/*" style="display:none;"
+                                    onchange="handleVolunteerIdUpload(this)">
+                            </div>
+
+                            <!-- Selfie / Live Photo -->
+                            <div class="vol-upload-card" id="vol-selfie-upload-card"
+                                onclick="document.getElementById('vol-selfie-file').click()">
+                                <div class="upload-icon"><i class="fa-solid fa-camera"></i></div>
+                                <span class="upload-label">Live Selfie</span>
+                                <span class="upload-hint">Tap to capture</span>
+                                <span class="upload-filename" id="vol-selfie-filename" style="display:none;"></span>
+                                <input type="file" id="vol-selfie-file" accept="image/*" capture="user"
+                                    style="display:none;" onchange="handleVolunteerSelfie(this)">
+                            </div>
+                        </div>
+
+                        <!-- Volunteer's Own Emergency Contact -->
+                        <p
+                            style="font-size: 12px; font-weight: 600; color: var(--ink); margin-top: 14px; margin-bottom: 4px;">
+                            Your Emergency Contact <span class="vol-optional-tag">(for your safety)</span></p>
+                        <div class="field-box" style="margin-top: 4px;">
+                            <input type="text" placeholder="Contact Name" id="vol-emg-name" class="field-input">
+                            <span class="field-icon"><i class="fa-solid fa-user-shield"></i></span>
+                        </div>
+                        <div class="field-box" style="margin-top: 8px;">
+                            <input type="tel" placeholder="Contact Phone" id="vol-emg-phone" class="field-input">
+                            <span class="field-icon"><i class="fa-solid fa-phone-volume"></i></span>
+                        </div>
+
+                        <!-- Review & Submit Button -->
+                        <div style="margin-top: 24px;">
+                            <button class="btn-vol-submit" onclick="submitVolunteerKYC()">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Review & Submit</span>
+                            </button>
+                            <button class="vol-back-link" onclick="goToVolunteerStage(1)">
+                                <i class="fa-solid fa-arrow-left"></i> Back to Basic Info
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- SCREEN 8: PROFILE SCREEN -->
+            <section class="app-screen" id="screen-profile">
+                <div
+                    style="background-color: var(--maroon); padding: 16px; border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; color: white;">
+                    <div class="top-bar-header" style="background: transparent; color: white;">
+                        <button class="icon-btn" style="color: white;" onclick="switchScreen('screen-home')"><i
+                                class="fa-solid fa-chevron-left"></i></button>
+                        <h1 style="color: white;">Profile</h1>
+                        <div style="width: 24px;"></div>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 12px; margin-top: 8px;">
+                        <div class="avatar-circle-lg">A</div>
+                        <div>
+                            <h3 style="font-size: 16px; font-weight: 700;" id="prof-disp-name">Ananya Sharma</h3>
+                            <p style="font-size: 12.5px; opacity: 0.8;" id="prof-disp-phone">+91 98765 43210</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="screen-body-white overflow-y-auto">
+                    <div class="profile-details-card">
+                        <div class="p-row"><span>Address</span><strong id="prof-disp-address">Not specified</strong>
+                        </div>
+                        <div class="p-row"><span>Gender</span><strong id="prof-disp-gender">Female (Primary
+                                User)</strong></div>
+                        <div class="p-row"><span>Date of Birth</span><strong id="prof-disp-dob">Not specified</strong>
+                        </div>
+                        <div class="p-row"><span>Blood Group</span><strong id="prof-disp-blood">Not specified</strong>
+                        </div>
+                        <div class="p-row"><span>Medical Conditions</span><strong id="prof-disp-med">None</strong></div>
+                        <div class="p-row"><span>Allergies</span><strong id="prof-disp-allergies">None</strong></div>
+                    </div>
+                    <!-- Volunteer Status Badge -->
+                    <div id="vol-profile-badge-container" style="margin-top: 12px; display: none;">
+                        <div class="profile-details-card"
+                            style="padding: 14px; display: flex; align-items: center; justify-content: space-between;">
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <i class="fa-solid fa-hands-holding-circle"
+                                    style="color: var(--maroon); font-size: 18px;"></i>
+                                <div>
+                                    <strong style="font-size: 13px;">Volunteer Status</strong>
+                                    <p style="font-size: 11px; color: var(--slate); margin-top: 1px;"
+                                        id="vol-badge-sublabel">KYC submitted</p>
+                                </div>
+                            </div>
+                            <span class="vol-badge vol-badge-pending" id="vol-profile-badge">
+                                <i class="fa-solid fa-clock"></i> Pending
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="profile-details-card" style="margin-top: 12px;">
+                        <div class="p-row" style="cursor: pointer;" onclick="toggleVolunteerRegistrationFromRow(event)">
+                            <span>Register as a volunteer</span>
+                            <input type="checkbox" class="accent-checkbox" id="chk-register-volunteer"
+                                onclick="event.stopPropagation()" onchange="handleVolunteerCheckboxToggle(this)">
+                        </div>
+                        <div class="p-row"><span>Language</span><strong style="color: var(--maroon);"
+                                onclick="openLanguageModal()">English</strong></div>
+                        <label class="p-row"><span>Notifications</span><input type="checkbox" checked
+                                class="accent-checkbox"></label>
+                    </div>
+                    <div style="margin-top: 20px;">
+                        <button class="btn btn-danger" onclick="switchScreen('screen-welcome')">Logout</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SCREEN 9: FAQs SCREEN -->
+            <section class="app-screen" id="screen-faq">
+                <div class="top-bar-header">
+                    <button class="icon-btn" onclick="switchScreen('screen-home')"><i
+                            class="fa-solid fa-chevron-left"></i></button>
+                    <h1>Top Questions</h1>
+                    <div style="width: 24px;"></div>
+                </div>
+                <div class="screen-body-white overflow-y-auto">
+                    <div class="faq-item">
+                        <strong>How do I add a trusted contact?</strong>
+                        <p>Go to Home → Contacts → tap "+ Add Trusted Contact" and fill in their name & phone number.
+                        </p>
+                    </div>
+                    <div class="faq-item">
+                        <strong>How does Shake SOS detection work?</strong>
+                        <p>The app listens to accelerometer motion spikes (jerk > 24 m/s²). When detected, it triggers
+                            SOS after a 5s countdown.</p>
+                    </div>
+                    <div class="faq-item">
+                        <strong>How do I become a verified volunteer?</strong>
+                        <p>Go to Profile → toggle "Register as a volunteer". Once verified, you will receive nearby
+                            emergency alerts.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SCREEN 10: SIDE DRAWER MENU -->
+            <div id="drawer-menu" class="drawer-overlay" style="display: none;">
+                <div class="drawer-panel">
+                    <div class="drawer-header">
+                        <div class="avatar-circle-lg" style="background: var(--maroon); color: white;">A</div>
+                        <div>
+                            <strong style="font-size: 15px;" id="drawer-disp-name">Ananya Sharma</strong>
+                            <p style="font-size: 12px; color: var(--slate);" id="drawer-disp-phone">+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="drawer-links">
+                        <button onclick="closeDrawerMenu(); switchScreen('screen-home');" class="drawer-btn active"><i
+                                class="fa-solid fa-house"></i> Home</button>
+                        <button onclick="closeDrawerMenu(); switchScreen('screen-profile');" class="drawer-btn"><i
+                                class="fa-solid fa-user"></i> Profile</button>
+                        <button onclick="closeDrawerMenu(); switchScreen('screen-contacts');" class="drawer-btn"><i
+                                class="fa-solid fa-address-book"></i> Emergency Contacts</button>
+                        <button onclick="closeDrawerMenu(); switchScreen('screen-history');" class="drawer-btn"><i
+                                class="fa-solid fa-clock-rotate-left"></i> SOS History</button>
+                        <button onclick="closeDrawerMenu(); switchScreen('screen-faq');" class="drawer-btn"><i
+                                class="fa-solid fa-circle-question"></i> Top Questions</button>
+                        <button onclick="closeDrawerMenu(); switchScreen('screen-welcome');" class="drawer-btn"
+                            style="color: var(--danger-red);"><i class="fa-solid fa-right-from-bracket"></i>
+                            Logout</button>
+                    </div>
+                </div>
+                <div class="drawer-backdrop" onclick="closeDrawerMenu()"></div>
+            </div>
+
+        </div>
+
+        <!-- LANGUAGE PICKER MODAL -->
+        <div id="lang-modal" class="modal-overlay" style="display: none;">
+            <div class="modal-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                    <h3>Select Language</h3>
+                    <button class="icon-btn" onclick="closeLanguageModal()"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <div class="lang-grid">
+                    <button class="lang-pick-btn active" onclick="selectLanguage('en')">English</button>
+                    <button class="lang-pick-btn" onclick="selectLanguage('hi')">हिन्दी (Hindi)</button>
+                    <button class="lang-pick-btn" onclick="selectLanguage('mr')">मराठी (Marathi)</button>
+                    <button class="lang-pick-btn" onclick="selectLanguage('bn')">বাংলা (Bengali)</button>
+                    <button class="lang-pick-btn" onclick="selectLanguage('ta')">தமிழ் (Tamil)</button>
+                    <button class="lang-pick-btn" onclick="selectLanguage('te')">తెలుగు (Telugu)</button>
+                    <button class="lang-pick-btn" onclick="selectLanguage('gu')">ગુજરાતી (Gujarati)</button>
+                    <button class="lang-pick-btn" onclick="selectLanguage('kn')">ಕನ್ನಡ (Kannada)</button>
+                    <button class="lang-pick-btn" onclick="selectLanguage('ml')">മലയാളം (Malayalam)</button>
+                    <button class="lang-pick-btn" onclick="selectLanguage('pa')">ਪੰਜਾਬੀ (Punjabi)</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Main Application Script -->
+    <script src="app.js?v=20260722"></script>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(reg => console.log('SheildHer PWA SW Registered:', reg.scope))
+                    .catch(err => console.error('SW Registration Failed:', err));
+            });
+        }
+    </script>
+</body>
+
+</html>

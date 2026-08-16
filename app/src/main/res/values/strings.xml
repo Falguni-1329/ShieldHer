@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SheildHer</string>
+    <string name="accessibility_service_description">SheildHer silent emergency trigger listener (3x volume button press).</string>
+</resources>

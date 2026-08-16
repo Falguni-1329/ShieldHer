@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>SheildHer — Crime Risk Heatmap</title>
+  
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#8B0000">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: #120406;
+      color: #FFFFFF;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    header {
+      background: linear-gradient(135deg, #8B0000, #4A0E17);
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      z-index: 1000;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+    .nav-links {
+      display: flex;
+      gap: 12px;
+    }
+    .nav-btn {
+      background: rgba(255,255,255,0.15);
+      color: #FFF;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .nav-btn.active {
+      background: #FFF;
+      color: #8B0000;
+    }
+    #map-container {
+      flex: 1;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
+    .legend-panel {
+      position: absolute;
+      top: 80px;
+      right: 20px;
+      background: rgba(26, 5, 7, 0.92);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 12px;
+      padding: 14px 16px;
+      z-index: 1000;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+      font-size: 0.85rem;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .legend-item:last-child {
+      margin-bottom: 0;
+    }
+    .color-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+    }
+    .info-box {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      background: rgba(30, 8, 12, 0.95);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 14px;
+      padding: 16px 20px;
+      z-index: 1000;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+    }
+    .badge {
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.8rem;
+    }
+    .badge-high { background: #FF1744; color: #FFF; }
+    .badge-medium { background: #FF9100; color: #FFF; }
+    .badge-low { background: #00E676; color: #000; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <span>🛡️ SheildHer</span>
+      <span style="font-size: 0.8rem; opacity: 0.8; font-weight: 400;">Spatial Analytics</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-btn">Live SOS Tracking</a>
+      <a href="heatmap.html" class="nav-btn active">Crime Risk Heatmap</a>
+    </div>
+  </header>
+
+  <div id="map-container"></div>
+
+  <div class="legend-panel">
+    <strong style="display:block; margin-bottom:8px;">Risk Classification</strong>
+    <div class="legend-item"><span class="color-dot" style="background:#FF1744;"></span> High Risk Zone</div>
+    <div class="legend-item"><span class="color-dot" style="background:#FF9100;"></span> Medium Risk Zone</div>
+    <div class="legend-item"><span class="color-dot" style="background:#00E676;"></span> Low Risk Zone</div>
+  </div>
+
+  <div class="info-box">
+    <div class="info-row">
+      <span style="color:#B0BEC5;">Selected Coordinates:</span>
+      <span id="risk-coords" style="font-weight:600;">Click anywhere on map</span>
+    </div>
+    <div class="info-row">
+      <span style="color:#B0BEC5;">Predicted Risk Level:</span>
+      <span id="risk-level-badge" class="badge badge-low">—</span>
+    </div>
+    <div class="info-row">
+      <span style="color:#B0BEC5;">Risk Confidence Score:</span>
+      <span id="risk-score-val" style="font-weight:600;">—</span>
+    </div>
+    <div class="info-row">
+      <span style="color:#B0BEC5;">Prevalent Incident Types:</span>
+      <span id="risk-types-val" style="font-size:0.85rem;">—</span>
+    </div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script>
+    const API_BASE_URL = 'http://localhost:8000';
+
+    // Initialize Map Centered on India (Delhi default)
+    const map = L.map('map-container').setView([28.6139, 77.2090], 11);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18,
+      attribution: '&copy; OpenStreetMap contributors | SheildHer Risk Model'
+    }).addTo(map);
+
+    let activeCircle = null;
+
+    // Render Grid Points across India Metro Regions
+    async function loadBatchRiskHeatmap() {
+      const gridPoints = [
+        { lat: 28.6139, lng: 77.2090 }, // Delhi Central
+        { lat: 28.5355, lng: 77.3910 }, // Noida
+        { lat: 28.4595, lng: 77.0266 }, // Gurugram
+        { lat: 19.0760, lng: 72.8777 }, // Mumbai
+        { lat: 12.9716, lng: 77.5946 }, // Bengaluru
+        { lat: 22.5726, lng: 88.3639 }, // Kolkata
+        { lat: 13.0827, lng: 80.2707 }, // Chennai
+        { lat: 17.3850, lng: 78.4867 }  // Hyderabad
+      ];
+
+      try {
+        const response = await fetch(`${API_BASE_URL}/risk-score/batch`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ points: gridPoints })
+        });
+        const data = await response.json();
+        
+        data.results.forEach(pt => {
+          const color = pt.risk_level === 'High' ? '#FF1744' : (pt.risk_level === 'Medium' ? '#FF9100' : '#00E676');
+          L.circle([pt.lat, pt.lng], {
+            color: color,
+            fillColor: color,
+            fillOpacity: 0.35,
+            radius: 4000
+          }).addTo(map).bindPopup(`<b>${pt.risk_level} Risk Zone</b><br>Score: ${pt.score}<br>Confidence: ${pt.confidence}`);
+        });
+      } catch (err) {
+        console.warn('Batch risk map load fallback:', err);
+      }
+    }
+
+    async function evaluatePointRisk(lat, lng) {
+      document.getElementById('risk-coords').innerText = `${lat.toFixed(4)}, ${lng.toFixed(4)}`;
+      try {
+        const response = await fetch(`${API_BASE_URL}/risk-score`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ lat: lat, lng: lng })
+        });
+        const pt = await response.json();
+
+        const badge = document.getElementById('risk-level-badge');
+        badge.innerText = `${pt.risk_level} Risk`;
+        badge.className = `badge badge-${pt.risk_level.toLowerCase()}`;
+        
+        document.getElementById('risk-score-val').innerText = `${(pt.score * 100).toFixed(0)}% (${pt.confidence} confidence)`;
+        document.getElementById('risk-types-val').innerText = pt.nearby_incident_types.join(', ');
+
+        if (activeCircle) map.removeLayer(activeCircle);
+        const color = pt.risk_level === 'High' ? '#FF1744' : (pt.risk_level === 'Medium' ? '#FF9100' : '#00E676');
+        activeCircle = L.circle([lat, lng], {
+          color: color,
+          fillColor: color,
+          fillOpacity: 0.45,
+          radius: 2500
+        }).addTo(map);
+
+      } catch (err) {
+        console.error('Single point risk error:', err);
+      }
+    }
+
+    map.on('click', (e) => {
+      evaluatePointRisk(e.latlng.lat, e.latlng.lng);
+    });
+
+    loadBatchRiskHeatmap();
+  </script>
+</body>
+</html>

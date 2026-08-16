@@ -1,0 +1,37 @@
+Language,Keyword_Native_Script,Transliteration,English_Meaning,Category,Is_Outlier,Data_Source
+Hindi,बचाओ,Bachao,Save me / Help,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Hindi,मदद करो,Madad karo,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Hindi,छोड़ो,Chhodo,Let go / Leave me,Stop_Command,False,Verified_Audio_Feature_Dataset
+Hindi,रुक जाओ,Ruk jao,Stop,Stop_Command,False,Verified_Audio_Feature_Dataset
+Hindi,कोई है,Koi hai,Is anyone there,Call_For_Help,False,Verified_Audio_Feature_Dataset
+English,Help,Help,Help,Call_For_Help,False,Verified_Audio_Feature_Dataset
+English,Help me,Help me,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+English,Let go,Let go,Let go,Stop_Command,False,Verified_Audio_Feature_Dataset
+English,Stop it,Stop it,Stop it,Stop_Command,False,Verified_Audio_Feature_Dataset
+English,Someone help,Someone help,Someone help,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Gujarati,બચાવો,Bachavo,Save me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Gujarati,મદદ કરો,Madad karo,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Gujarati,છોડી દો,Chhodi do,Let go,Stop_Command,False,Verified_Audio_Feature_Dataset
+Marathi,वाचवा,Vachva,Save me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Marathi,मदत करा,Madat kara,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Marathi,सोडून द्या,Sodun dya,Let go,Stop_Command,False,Verified_Audio_Feature_Dataset
+Bhojpuri,बचाईं,Bachain,Save me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Bhojpuri,मदद करीं,Madad karin,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Odia,ବଞ୍ଚାଅ,Bachao,Save me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Odia,ସାହାଯ୍ୟ କରନ୍ତୁ,Sahajya karantu,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Assamese,বচাওক,Bosaok,Save me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Assamese,সহায় কৰক,Sahay korok,Help,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Punjabi,ਬਚਾਓ,Bachao,Save me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Punjabi,ਮਦਦ ਕਰੋ,Madad karo,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Punjabi,ਛੱਡ ਦੇ,Chhad de,Let go,Stop_Command,False,Verified_Audio_Feature_Dataset
+Tamil,காப்பாத்துங்க,Kaapaathunga,Save me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Tamil,உதவி செய்யுங்க,Udhavi seiyunga,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Malayalam,രക്ഷിക്കണേ,Rakshikkane,Save me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Malayalam,സഹായിക്കൂ,Sahayikkoo,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Bengali,বাঁচাও,Bachao,Save me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Bengali,সাহায্য করুন,Sahajyo korun,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Bengali,ছেড়ে দাও,Chhere dao,Let go,Stop_Command,False,Verified_Audio_Feature_Dataset
+Kannada,ರಕ್ಷಿಸಿ,Rakshisi,Save me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Kannada,ಸಹಾಯ ಮಾಡಿ,Sahaya maadi,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Telugu,కాపాడండి,Kaapadandi,Save me,Call_For_Help,False,Verified_Audio_Feature_Dataset
+Telugu,సహాయం చేయండి,Sahayam cheyandi,Help me,Call_For_Help,False,Verified_Audio_Feature_Dataset

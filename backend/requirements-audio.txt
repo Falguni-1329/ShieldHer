@@ -1,0 +1,11 @@
+# SheildHer Audio Model — Training Dependencies
+# ⚠ REQUIRES Python 3.10, 3.11, or 3.12 — TensorFlow does NOT support Python 3.14
+#
+# Usage (in a separate venv with Python 3.12):
+#   py -3.12 -m venv .venv-audio
+#   .venv-audio\Scripts\activate
+#   pip install -r backend/requirements-audio.txt
+
+tensorflow==2.16.1
+librosa==0.10.2
+soundfile==0.12.1

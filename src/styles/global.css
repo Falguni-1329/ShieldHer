@@ -1,0 +1,9 @@
+/* Global app shell styles. Keep the SOS button screen's contrast/size
+   accessible under stress (large tap target, high contrast, no reliance
+   on color alone). */
+:root {
+  --sheildher-danger: #e0225a;
+  --sheildher-bg: #0d0d12;
+  --sheildher-fg: #f5f5f7;
+}
+body { margin: 0; background: var(--sheildher-bg); color: var(--sheildher-fg); font-family: system-ui, sans-serif; }

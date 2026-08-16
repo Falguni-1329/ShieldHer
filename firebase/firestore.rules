@@ -1,0 +1,45 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ── SOS Events ─────────────────────────────────────────────
+    // Users can create and read their own SOS events.
+    // Police/family dashboard reads via Admin SDK (server-side) — not covered here.
+    match /sos_events/{eventId} {
+      allow create: if request.auth != null
+                    && request.resource.data.userId == request.auth.uid;
+      allow read:   if request.auth != null
+                    && resource.data.userId == request.auth.uid;
+      allow update, delete: if false; // SOS events are immutable evidence
+    }
+
+    // ── Live Locations ─────────────────────────────────────────
+    // Only the owner can write their live location.
+    // Family members with shared access can read (share link flow — future sprint).
+    match /live_locations/{userId} {
+      allow write: if request.auth != null && request.auth.uid == userId;
+      allow read:  if request.auth != null && request.auth.uid == userId;
+    }
+
+    // ── Users ──────────────────────────────────────────────────
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // ── Verified Helpers ───────────────────────────────────────
+    // Any authenticated user can read the helpers list (for geoquery).
+    // Only the helper themselves can write their own record.
+    match /verified_helpers/{helperId} {
+      allow read:  if request.auth != null;
+      allow write: if request.auth != null && request.auth.uid == helperId;
+    // ── Share Sessions (Live Location Sharing) ───────────────────
+    match /shareSessions/{sessionId} {
+      allow create: if request.auth != null && request.resource.data.ownerId == request.auth.uid;
+      allow update, delete: if request.auth != null && resource.data.ownerId == request.auth.uid;
+      allow read: if request.auth != null && (
+        resource.data.ownerId == request.auth.uid ||
+        request.auth.uid in resource.data.viewerIds
+      );
+    }
+  }
+}

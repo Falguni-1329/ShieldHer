@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SheildHer — Audio Detection Test</title>
+  <!-- TF.js must load before the module script below that calls tf.loadGraphModel -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0d0d12; color: #f5f5f7;
+      font-family: system-ui, sans-serif; font-size: 14px;
+      display: flex; flex-direction: column; align-items: center;
+      padding: 28px 16px 48px; gap: 18px; min-height: 100vh;
+    }
+    h1   { font-size: 20px; color: #e0225a; font-weight: 700; }
+    .sub { color: #666; font-size: 12px; }
+    .card {
+      width: 100%; max-width: 420px;
+      background: #14141c; border: 1px solid #2a2a3a;
+      border-radius: 12px; padding: 18px;
+    }
+    .card-title {
+      font-size: 11px; font-weight: 700; color: #666;
+      text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px;
+    }
+    button {
+      width: 100%; padding: 13px; border-radius: 9px; border: none;
+      font-size: 14px; font-weight: 700; cursor: pointer;
+    }
+    #btnStart { background: #e0225a; color: #fff; }
+    #btnStop  { background: transparent; color: #e0225a;
+                border: 1px solid #e0225a; display: none; }
+    #statusDot {
+      display: inline-block; width: 10px; height: 10px;
+      border-radius: 50%; background: #333; margin-right: 8px;
+    }
+    #statusDot.on { background: #22c55e; box-shadow: 0 0 8px #22c55e; }
+    #statusText   { font-weight: 600; color: #666; }
+    #statusText.on { color: #22c55e; }
+
+    .meter-wrap { background: #1e1e2e; border-radius: 6px; height: 10px; overflow: hidden; margin-top: 8px; }
+    #meterFill { height: 100%; width: 0%; background: #3b82f6;
+                 border-radius: 6px; transition: width .3s ease, background .2s; }
+    #probLabel { font-size: 12px; color: #666; margin-top: 4px;
+                 display: flex; justify-content: space-between; }
+
+    .badges { display: flex; gap: 8px; flex-wrap: wrap; }
+    .badge {
+      padding: 2px 10px; border-radius: 12px; font-size: 11px; font-weight: 700;
+      background: #1e1e2e; color: #555; border: 1px solid #2a2a3a;
+    }
+    .badge.on { background: #22c55e22; color: #22c55e; border-color: #22c55e55; }
+
+    #alertBox {
+      display: none; width: 100%; max-width: 420px;
+      padding: 14px; border-radius: 12px;
+      background: #e0225a22; border: 2px solid #e0225a;
+      text-align: center; font-size: 18px; font-weight: 700; color: #e0225a;
+    }
+    #logBox {
+      max-height: 200px; overflow-y: auto; background: #0d0d12;
+      border-radius: 8px; padding: 10px 12px; font-family: monospace;
+      font-size: 12px; line-height: 1.7; color: #aaa;
+    }
+    .log-info  { color: #3b82f6; }
+    .log-alert { color: #e0225a; }
+    .log-warn  { color: #f59e0b; }
+    ol { padding-left: 18px; color: #888; line-height: 1.9; }
+    ol strong { color: #e0225a; }
+  </style>
+</head>
+<body>
+
+<h1>🛡 SheildHer</h1>
+<span class="sub">Standalone Audio Detection Test (no build needed)</span>
+
+<div id="alertBox">⚠️ SCREAM DETECTED — <span id="alertCount">0</span> alerts</div>
+
+<!-- Status -->
+<div class="card">
+  <div class="card-title">Detection Status</div>
+  <div style="margin-bottom:14px">
+    <span id="statusDot"></span>
+    <span id="statusText">Stopped</span>
+  </div>
+  <button id="btnStart">▶ Start Detection</button>
+  <button id="btnStop">■ Stop Detection</button>
+</div>
+
+<!-- Meter -->
+<div class="card">
+  <div class="card-title">Live Scream Probability</div>
+  <div class="meter-wrap"><div id="meterFill"></div></div>
+  <div id="probLabel"><span id="probPct">0.0%</span><span>threshold 30%</span></div>
+</div>
+
+<!-- Capabilities -->
+<div class="card">
+  <div class="card-title">Browser Capabilities</div>
+  <div class="badges">
+    <span class="badge" id="badgeWL">Wake Lock</span>
+    <span class="badge" id="badgeNt">Notifications</span>
+    <span class="badge" id="badgeSW">Service Worker</span>
+    <span class="badge" id="badgeMic">Mic</span>
+    <span class="badge" id="badgeWA">AudioWorklet</span>
+  </div>
+</div>
+
+<!-- Log -->
+<div class="card">
+  <div class="card-title">Event Log</div>
+  <div id="logBox"><span style="color:#444">Press Start to begin…</span></div>
+</div>
+
+<!-- Steps -->
+<div class="card">
+  <div class="card-title">Background Test Steps</div>
+  <ol>
+    <li>Click <strong>Start Detection</strong> — allow mic + notification.</li>
+    <li>Switch to another app (keep browser open on Android).</li>
+    <li>Wait 3 seconds, then scream or play a scream audio clip.</li>
+    <li>Come back — alert count + log will show detection happened.</li>
+    <li>Lock screen (Android) — notification keeps the process alive.</li>
+  </ol>
+</div>
+
+<script type="module">
+// ─── Minimal inline feature-extract (no import maps needed) ──────────────────
+const SR = 16000, N_FFT = 512, WIN = 400, HOP = 160, N_MELS = 64;
+const HANN = Float32Array.from({length: WIN}, (_, i) =>
+  0.5 * (1 - Math.cos(2 * Math.PI * i / (WIN - 1))));
+
+function hzMel(hz) { return 2595 * Math.log10(1 + hz / 700); }
+function melHz(m)  { return 700 * (10 ** (m / 2595) - 1); }
+
+const melPts = (() => {
+  const lo = hzMel(0), hi = hzMel(SR / 2);
+  return Float32Array.from({length: N_MELS + 2},
+    (_, i) => melHz(lo + (i / (N_MELS + 1)) * (hi - lo)));
+})();
+
+const MEL_FB = (() => {
+  const bins = N_FFT / 2 + 1;
+  const freqs = Float32Array.from({length: bins}, (_, k) => k * SR / N_FFT);
+  return Array.from({length: N_MELS}, (_, m) => {
+    const row = new Float32Array(bins);
+    const [lo, cen, hi] = [melPts[m], melPts[m+1], melPts[m+2]];
+    for (let k = 0; k < bins; k++) {
+      const f = freqs[k];
+      if (f >= lo && f <= cen)     row[k] = (f - lo) / (cen - lo);
+      else if (f > cen && f <= hi) row[k] = (hi - f) / (hi - cen);
+    }
+    return row;
+  });
+})();
+
+function bitRev(n) {
+  const bits = Math.log2(n), o = new Uint32Array(n);
+  for (let i = 0; i < n; i++) {
+    let r = 0, x = i;
+    for (let b = 0; b < bits; b++) { r = (r << 1) | (x & 1); x >>= 1; }
+    o[i] = r;
+  }
+  return o;
+}
+const BRO = bitRev(N_FFT);
+
+function rfft(sig) {
+  const N = N_FFT, re = new Float64Array(N), im = new Float64Array(N);
+  for (let i = 0; i < N; i++) re[BRO[i]] = sig[i] ?? 0;
+  for (let s = 2; s <= N; s *= 2) {
+    const half = s >> 1;
+    const wRe = Math.cos(-2*Math.PI/s), wIm = Math.sin(-2*Math.PI/s);
+    for (let k = 0; k < N; k += s) {
+      let cRe = 1, cIm = 0;
+      for (let j = 0; j < half; j++) {
+        const tRe = cRe*re[k+j+half] - cIm*im[k+j+half];
+        const tIm = cRe*im[k+j+half] + cIm*re[k+j+half];
+        re[k+j+half] = re[k+j]-tRe; im[k+j+half] = im[k+j]-tIm;
+        re[k+j] += tRe;             im[k+j] += tIm;
+        [cRe, cIm] = [cRe*wRe-cIm*wIm, cRe*wIm+cIm*wRe];
+      }
+    }
+  }
+  return [re, im];
+}
+
+function melSpec(pcm) {
+  const T = Math.floor((pcm.length - WIN) / HOP) + 1;
+  const out = new Float32Array(T * N_MELS);
+  const fr = new Float32Array(N_FFT);
+  const bins = N_FFT/2+1;
+  for (let t = 0; t < T; t++) {
+    const s = t * HOP;
+    for (let i = 0; i < WIN; i++) fr[i] = (pcm[s+i] ?? 0) * HANN[i];
+    for (let i = WIN; i < N_FFT; i++) fr[i] = 0;
+    const [re, im] = rfft(fr);
+    const pow = Float32Array.from({length: bins}, (_, k) => re[k]*re[k]+im[k]*im[k]);
+    for (let m = 0; m < N_MELS; m++) {
+      let e = 0;
+      const row = MEL_FB[m];
+      for (let k = 0; k < bins; k++) e += row[k] * pow[k];
+      out[t*N_MELS+m] = Math.log(e + 1e-10);
+    }
+  }
+  return out;
+}
+
+// ─── TFJS model ───────────────────────────────────────────────────────────────
+let model = null;
+async function loadModel() {
+  if (model) return model;
+  if (!window.tf) throw new Error("TensorFlow.js not loaded — add <script src=tfjs>");
+  model = await tf.loadGraphModel("/model/model.json");
+  return model;
+}
+
+// ─── N-of-M voter ─────────────────────────────────────────────────────────────
+const votes = [];
+function castVote(pos) {
+  votes.push(pos); if (votes.length > 5) votes.shift();
+  return votes.filter(Boolean).length >= 3;
+}
+
+// ─── Persistence helpers ──────────────────────────────────────────────────────
+let wakeLock = null;
+async function grabWakeLock() {
+  if (!("wakeLock" in navigator)) return;
+  try { wakeLock = await navigator.wakeLock.request("screen"); } catch {}
+}
+async function showNotif(reg) {
+  if (Notification.permission !== "granted") return;
+  await reg.showNotification("SheildHer is active", {
+    body: "Listening for distress signals.", icon: "/icons/icon-192.png",
+    tag: "sheildher-guard", silent: true, requireInteraction: true,
+  });
+}
+
+// ─── Capture ──────────────────────────────────────────────────────────────────
+let stopFn = null;
+let alertCount = 0;
+
+async function start() {
+  log("Requesting mic…", "info");
+  const stream = await navigator.mediaDevices.getUserMedia({
+    audio: { sampleRate: SR, channelCount: 1,
+             echoCancellation: false, noiseSuppression: false, autoGainControl: false }
+  });
+  const ctx = new AudioContext({ sampleRate: SR });
+  if (ctx.state === "suspended") await ctx.resume();
+  await ctx.audioWorklet.addModule("/worklets/pcm-processor.js");
+
+  const src = ctx.createMediaStreamSource(stream);
+  const wk  = new AudioWorkletNode(ctx, "pcm-processor",
+    { numberOfInputs:1, numberOfOutputs:0, channelCount:1 });
+
+  wk.port.onmessage = async ({ data: pcm }) => {
+    let m;
+    try { m = await loadModel(); } catch { return; }
+    const spec = melSpec(pcm);
+    const T = spec.length / N_MELS;
+    const inp = tf.tensor3d(spec, [1, T, N_MELS]);
+    const out = m.predict(inp);
+    const [p] = await out.data();
+    tf.dispose([inp, out]);
+    setProb(p);
+    if (castVote(p >= 0.3)) { alertCount++; flashAlert(p); }
+  };
+
+  src.connect(wk);
+  badge("badgeMic", true);
+  log("Listening — speak normally then SCREAM to test.", "info");
+
+  await grabWakeLock();
+  if ("serviceWorker" in navigator) {
+    const reg = await navigator.serviceWorker.ready;
+    await showNotif(reg);
+  }
+
+  stopFn = () => {
+    src.disconnect(); wk.port.close(); ctx.close();
+    stream.getTracks().forEach(t => t.stop());
+    if (wakeLock) { wakeLock.release(); wakeLock = null; }
+    votes.length = 0;
+  };
+}
+
+// ─── UI helpers ──────────────────────────────────────────────────────────────
+function log(msg, type = "") {
+  const box = document.getElementById("logBox");
+  const ts  = new Date().toLocaleTimeString();
+  const p   = document.createElement("p");
+  p.className = type ? `log-${type}` : "";
+  p.textContent = `[${ts}] ${msg}`;
+  if (box.firstChild?.tagName !== "P") box.innerHTML = "";
+  box.appendChild(p);
+  box.scrollTop = box.scrollHeight;
+}
+
+function setProb(p) {
+  const pct = (p * 100).toFixed(1);
+  document.getElementById("meterFill").style.width = pct + "%";
+  document.getElementById("meterFill").style.background = p >= 0.3 ? "#e0225a" : "#3b82f6";
+  document.getElementById("probPct").textContent = pct + "%";
+}
+
+let alertTimer;
+function flashAlert(p) {
+  log(`🔴 SCREAM DETECTED  prob=${(p*100).toFixed(1)}%`, "alert");
+  const box = document.getElementById("alertBox");
+  document.getElementById("alertCount").textContent = alertCount;
+  box.style.display = "block";
+  clearTimeout(alertTimer);
+  alertTimer = setTimeout(() => { box.style.display = "none"; }, 3000);
+}
+
+function badge(id, on) {
+  document.getElementById(id).classList.toggle("on", on);
+  document.getElementById(id).textContent =
+    { badgeWL:"Wake Lock", badgeNt:"Notifications",
+      badgeSW:"Service Worker", badgeMic:"Mic", badgeWA:"AudioWorklet" }[id] +
+    (on ? " ✓" : "");
+}
+
+function setRunning(on) {
+  document.getElementById("statusDot").className   = on ? "on" : "";
+  document.getElementById("statusText").className  = on ? "on" : "";
+  document.getElementById("statusText").textContent = on ? "Listening" : "Stopped";
+  document.getElementById("btnStart").style.display = on ? "none"  : "";
+  document.getElementById("btnStop").style.display  = on ? ""      : "none";
+}
+
+// ─── Init capabilities ────────────────────────────────────────────────────────
+badge("badgeWL", "wakeLock" in navigator);
+badge("badgeNt", "Notification" in window);
+badge("badgeSW", "serviceWorker" in navigator);
+badge("badgeWA", typeof AudioWorkletNode !== "undefined");
+
+// ─── Button handlers ──────────────────────────────────────────────────────────
+document.getElementById("btnStart").onclick = async () => {
+  setRunning(true);
+  if ("Notification" in window && Notification.permission === "default")
+    await Notification.requestPermission();
+  try { await start(); }
+  catch(e) { log("Error: " + e.message, "warn"); setRunning(false); }
+};
+
+document.getElementById("btnStop").onclick = () => {
+  stopFn?.(); stopFn = null;
+  setRunning(false);
+  setProb(0);
+  badge("badgeMic", false);
+  log("Detection stopped.", "warn");
+};
+
+document.addEventListener("visibilitychange", () => {
+  log(`Visibility: ${document.visibilityState}`, "info");
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,5097 @@
+{
+  "help": {
+    "phrase": "help",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.88,
+    "false_positive_risk": "medium",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "help me": {
+    "phrase": "help me",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please help": {
+    "phrase": "please help",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.9,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "help me please": {
+    "phrase": "help me please",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "someone help": {
+    "phrase": "someone help",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "somebody help": {
+    "phrase": "somebody help",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "can anyone help": {
+    "phrase": "can anyone help",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.86,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "is anyone there": {
+    "phrase": "is anyone there",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.82,
+    "acoustic_distress_score": 0.84,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please save me": {
+    "phrase": "please save me",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "save me": {
+    "phrase": "save me",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "rescue me": {
+    "phrase": "rescue me",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i need help": {
+    "phrase": "i need help",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i need immediate help": {
+    "phrase": "i need immediate help",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i need assistance": {
+    "phrase": "i need assistance",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.8,
+    "acoustic_distress_score": 0.82,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please rescue me": {
+    "phrase": "please rescue me",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm in danger": {
+    "phrase": "i'm in danger",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "danger_alert"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "danger_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm not safe": {
+    "phrase": "i'm not safe",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "danger_alert"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "emergency": {
+    "phrase": "emergency",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "danger_alert"
+      },
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "danger_alert"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "danger_alert"
+      },
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "danger_alert"
+      },
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "danger_alert"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "sos": {
+    "phrase": "sos",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "danger_alert"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please come quickly": {
+    "phrase": "please come quickly",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.91,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "help me now": {
+    "phrase": "help me now",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please don't leave me": {
+    "phrase": "please don't leave me",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "plea_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.89,
+    "acoustic_distress_score": 0.88,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please somebody help": {
+    "phrase": "please somebody help",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i need emergency help": {
+    "phrase": "i need emergency help",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm trapped": {
+    "phrase": "i'm trapped",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "trapped_alert"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i can't get out": {
+    "phrase": "i can't get out",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "trapped_alert"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i need someone": {
+    "phrase": "i need someone",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.86,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please respond": {
+    "phrase": "please respond",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.8,
+    "acoustic_distress_score": 0.81,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "someone please": {
+    "phrase": "someone please",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.91,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please help me now": {
+    "phrase": "please help me now",
+    "categories": [
+      {
+        "category_id": 1,
+        "category_name": "EMERGENCY HELP REQUEST",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop following me": {
+    "phrase": "stop following me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "stalking_alert"
+      },
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "stalking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.9,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't follow me": {
+    "phrase": "don't follow me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "stalking_alert"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "stalking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.88,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "leave me alone": {
+    "phrase": "leave me alone",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "resistance"
+      },
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "harassment_warning"
+      },
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "resistance"
+      },
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "resistance"
+      },
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "resistance"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "resistance"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "resistance"
+      },
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "resistance"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "resistance"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "resistance"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "resistance"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.87,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "why are you following me": {
+    "phrase": "why are you following me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "stalking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.89,
+    "acoustic_distress_score": 0.88,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "someone is following me": {
+    "phrase": "someone is following me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "stalking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please stop following me": {
+    "phrase": "please stop following me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "stalking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.91,
+    "acoustic_distress_score": 0.9,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "go away": {
+    "phrase": "go away",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_command"
+      }
+    ],
+    "female_sentiment_level": 0.82,
+    "acoustic_distress_score": 0.8,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stay away": {
+    "phrase": "stay away",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.86,
+    "acoustic_distress_score": 0.84,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "keep away": {
+    "phrase": "keep away",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_boundary"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.83,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't come near me": {
+    "phrase": "don't come near me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.89,
+    "acoustic_distress_score": 0.88,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't walk behind me": {
+    "phrase": "don't walk behind me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "stalking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.87,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't chase me": {
+    "phrase": "don't chase me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "stalking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.91,
+    "acoustic_distress_score": 0.9,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop chasing me": {
+    "phrase": "stop chasing me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "stalking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "back off": {
+    "phrase": "back off",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_resistance"
+      },
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.86,
+    "acoustic_distress_score": 0.84,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "who are you": {
+    "phrase": "who are you",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "confrontation"
+      }
+    ],
+    "female_sentiment_level": 0.78,
+    "acoustic_distress_score": 0.76,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "what do you want": {
+    "phrase": "what do you want",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "confrontation"
+      }
+    ],
+    "female_sentiment_level": 0.8,
+    "acoustic_distress_score": 0.78,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please leave me alone": {
+    "phrase": "please leave me alone",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "resistance"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i don't know you": {
+    "phrase": "i don't know you",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "confrontation"
+      },
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "stranger_danger"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.8,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "you're making me uncomfortable": {
+    "phrase": "you're making me uncomfortable",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "harassment_warning"
+      }
+    ],
+    "female_sentiment_level": 0.86,
+    "acoustic_distress_score": 0.85,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't come closer": {
+    "phrase": "don't come closer",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.89,
+    "acoustic_distress_score": 0.88,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stay back": {
+    "phrase": "stay back",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.87,
+    "acoustic_distress_score": 0.86,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "leave now": {
+    "phrase": "leave now",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_command"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.83,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please go away": {
+    "phrase": "please go away",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.84,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't keep following me": {
+    "phrase": "don't keep following me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "stalking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop watching me": {
+    "phrase": "stop watching me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "surveillance_alert"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.87,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't wait for me": {
+    "phrase": "don't wait for me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "stalking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.84,
+    "acoustic_distress_score": 0.83,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "leave me alone please": {
+    "phrase": "leave me alone please",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "resistance"
+      },
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stay away from me": {
+    "phrase": "stay away from me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.89,
+    "acoustic_distress_score": 0.88,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "go somewhere else": {
+    "phrase": "go somewhere else",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_command"
+      }
+    ],
+    "female_sentiment_level": 0.8,
+    "acoustic_distress_score": 0.78,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't approach me": {
+    "phrase": "don't approach me",
+    "categories": [
+      {
+        "category_id": 2,
+        "category_name": "STALKING / FOLLOWING",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.87,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop bothering me": {
+    "phrase": "stop bothering me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "harassment_warning"
+      }
+    ],
+    "female_sentiment_level": 0.86,
+    "acoustic_distress_score": 0.85,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't talk to me": {
+    "phrase": "don't talk to me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.82,
+    "acoustic_distress_score": 0.8,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't tease me": {
+    "phrase": "don't tease me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "eve_teasing_alert"
+      }
+    ],
+    "female_sentiment_level": 0.89,
+    "acoustic_distress_score": 0.88,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop harassing me": {
+    "phrase": "stop harassing me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "harassment_warning"
+      },
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "harassment_alert"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please stop": {
+    "phrase": "please stop",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.86,
+    "acoustic_distress_score": 0.84,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't disturb me": {
+    "phrase": "don't disturb me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.8,
+    "acoustic_distress_score": 0.78,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "respect me": {
+    "phrase": "respect me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_boundary"
+      }
+    ],
+    "female_sentiment_level": 0.83,
+    "acoustic_distress_score": 0.81,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "mind your own business": {
+    "phrase": "mind your own business",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.78,
+    "acoustic_distress_score": 0.76,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "leave me": {
+    "phrase": "leave me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "sexual_assault_attempt"
+      },
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "verbal_refusal"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.84,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i said no": {
+    "phrase": "i said no",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "explicit_consent_refusal"
+      },
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "consent_refusal"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "consent_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop it": {
+    "phrase": "stop it",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_command"
+      }
+    ],
+    "female_sentiment_level": 0.84,
+    "acoustic_distress_score": 0.83,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't behave like that": {
+    "phrase": "don't behave like that",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_boundary"
+      }
+    ],
+    "female_sentiment_level": 0.82,
+    "acoustic_distress_score": 0.8,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't speak to me": {
+    "phrase": "don't speak to me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.81,
+    "acoustic_distress_score": 0.79,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't annoy me": {
+    "phrase": "don't annoy me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.79,
+    "acoustic_distress_score": 0.77,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't trouble me": {
+    "phrase": "don't trouble me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.82,
+    "acoustic_distress_score": 0.8,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't make comments": {
+    "phrase": "don't make comments",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "eve_teasing_alert"
+      }
+    ],
+    "female_sentiment_level": 0.86,
+    "acoustic_distress_score": 0.85,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't shout at me": {
+    "phrase": "don't shout at me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "conflict_alert"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "verbal_abuse"
+      }
+    ],
+    "female_sentiment_level": 0.83,
+    "acoustic_distress_score": 0.82,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't call me": {
+    "phrase": "don't call me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.8,
+    "acoustic_distress_score": 0.78,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please respect me": {
+    "phrase": "please respect me",
+    "categories": [
+      {
+        "category_id": 3,
+        "category_name": "HARASSMENT / EVE TEASING",
+        "subcategory": "verbal_boundary"
+      }
+    ],
+    "female_sentiment_level": 0.84,
+    "acoustic_distress_score": 0.82,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't touch me": {
+    "phrase": "don't touch me",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "physical_boundary"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "sexual_assault_attempt"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "molestation_alert"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "transit_harassment"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "physical_boundary"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "keep your hands off me": {
+    "phrase": "keep your hands off me",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "physical_boundary"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop touching me": {
+    "phrase": "stop touching me",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "physical_boundary"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "molestation_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "leave my hand": {
+    "phrase": "leave my hand",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "physical_restraint"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "physical_restraint"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "physical_restraint"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't grab me": {
+    "phrase": "don't grab me",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "physical_assault"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "molestation_alert"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "respect my space": {
+    "phrase": "respect my space",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "physical_boundary"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "physical_boundary"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "physical_boundary"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.84,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't force me": {
+    "phrase": "don't force me",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "forced_coercion"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "forced_coercion"
+      },
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "forced_coercion"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "forced_coercion"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "let me go": {
+    "phrase": "let me go",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "physical_restraint"
+      },
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "physical_restraint"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "physical_restraint"
+      },
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "physical_restraint"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "physical_restraint"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "physical_restraint"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "physical_restraint"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "physical_restraint"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "no means no": {
+    "phrase": "no means no",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "consent_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "leave immediately": {
+    "phrase": "leave immediately",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_command"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.87,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't touch my body": {
+    "phrase": "don't touch my body",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "physical_boundary"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "sexual_assault_attempt"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "molestation_alert"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't stand so close": {
+    "phrase": "don't stand so close",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "physical_boundary"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "physical_boundary"
+      }
+    ],
+    "female_sentiment_level": 0.87,
+    "acoustic_distress_score": 0.86,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "leave me now": {
+    "phrase": "leave me now",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "verbal_command"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.87,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please leave": {
+    "phrase": "please leave",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_command"
+      }
+    ],
+    "female_sentiment_level": 0.84,
+    "acoustic_distress_score": 0.83,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "respect my boundaries": {
+    "phrase": "respect my boundaries",
+    "categories": [
+      {
+        "category_id": 4,
+        "category_name": "SEXUAL HARASSMENT",
+        "subcategory": "physical_boundary"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.86,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't hit me": {
+    "phrase": "don't hit me",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "physical_violence"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop hitting me": {
+    "phrase": "stop hitting me",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "physical_violence"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "domestic_violence"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't hurt me": {
+    "phrase": "don't hurt me",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "physical_violence"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "physical_violence"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "domestic_violence"
+      },
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "physical_violence"
+      },
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "physical_violence"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop attacking me": {
+    "phrase": "stop attacking me",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "physical_violence"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "domestic_violence"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop": {
+    "phrase": "stop",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_command"
+      },
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "verbal_command"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.84,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't beat me": {
+    "phrase": "don't beat me",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "physical_violence"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "domestic_violence"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i am hurt": {
+    "phrase": "i am hurt",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "injury_alert"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't push me": {
+    "phrase": "don't push me",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "physical_violence"
+      },
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "physical_violence"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "domestic_violence"
+      },
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "physical_violence"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't kick me": {
+    "phrase": "don't kick me",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "physical_violence"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't slap me": {
+    "phrase": "don't slap me",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "physical_violence"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm injured": {
+    "phrase": "i'm injured",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "injury_alert"
+      },
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop hurting me": {
+    "phrase": "stop hurting me",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "physical_violence"
+      },
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "domestic_violence"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please don't hurt me": {
+    "phrase": "please don't hurt me",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "physical_violence"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i can't breathe": {
+    "phrase": "i can't breathe",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "life_threatening"
+      },
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call someone": {
+    "phrase": "call someone",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call for help": {
+    "phrase": "call for help",
+    "categories": [
+      {
+        "category_id": 5,
+        "category_name": "PHYSICAL ASSAULT",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "get off me": {
+    "phrase": "get off me",
+    "categories": [
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "sexual_assault_attempt"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "no": {
+    "phrase": "no",
+    "categories": [
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "consent_refusal"
+      },
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "consent_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.82,
+    "acoustic_distress_score": 0.8,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please leave me": {
+    "phrase": "please leave me",
+    "categories": [
+      {
+        "category_id": 6,
+        "category_name": "ATTEMPTED SEXUAL ASSAULT",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.89,
+    "acoustic_distress_score": 0.88,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't pull me": {
+    "phrase": "don't pull me",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "abduction_alert"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't drag me": {
+    "phrase": "don't drag me",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "abduction_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't take me": {
+    "phrase": "don't take me",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "abduction_alert"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "trafficking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "where are you taking me": {
+    "phrase": "where are you taking me",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "abduction_alert"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "trafficking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't make me get in": {
+    "phrase": "don't make me get in",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "vehicle_abduction"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't kidnap me": {
+    "phrase": "don't kidnap me",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "abduction_alert"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "let me out": {
+    "phrase": "let me out",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "confinement_alert"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "confinement_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop the car": {
+    "phrase": "stop the car",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "vehicle_abduction"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "open the door": {
+    "phrase": "open the door",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "confinement_alert"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "confinement_alert"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please let me go": {
+    "phrase": "please let me go",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "physical_restraint"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't lock me in": {
+    "phrase": "don't lock me in",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "confinement_alert"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "confinement_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i want to leave": {
+    "phrase": "i want to leave",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "confinement_alert"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "take me home": {
+    "phrase": "take me home",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "plea_for_safety"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.87,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't move me": {
+    "phrase": "don't move me",
+    "categories": [
+      {
+        "category_id": 7,
+        "category_name": "KIDNAPPING / FORCED ENTRY",
+        "subcategory": "physical_restraint"
+      }
+    ],
+    "female_sentiment_level": 0.91,
+    "acoustic_distress_score": 0.9,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i am scared": {
+    "phrase": "i am scared",
+    "categories": [
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "panic_state"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "panic_state"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't threaten me": {
+    "phrase": "don't threaten me",
+    "categories": [
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "threat_alert"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call the police": {
+    "phrase": "call the police",
+    "categories": [
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "police_alert"
+      },
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "police_alert"
+      },
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "police_alert"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "police_alert"
+      },
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "police_alert"
+      },
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "police_alert"
+      },
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop this": {
+    "phrase": "stop this",
+    "categories": [
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.84,
+    "acoustic_distress_score": 0.83,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't throw things": {
+    "phrase": "don't throw things",
+    "categories": [
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "violent_outburst"
+      }
+    ],
+    "female_sentiment_level": 0.91,
+    "acoustic_distress_score": 0.9,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please calm down": {
+    "phrase": "please calm down",
+    "categories": [
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "de-escalation"
+      }
+    ],
+    "female_sentiment_level": 0.8,
+    "acoustic_distress_score": 0.78,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop yelling": {
+    "phrase": "stop yelling",
+    "categories": [
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "verbal_abuse"
+      }
+    ],
+    "female_sentiment_level": 0.82,
+    "acoustic_distress_score": 0.8,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "leave me alone now": {
+    "phrase": "leave me alone now",
+    "categories": [
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "resistance"
+      }
+    ],
+    "female_sentiment_level": 0.89,
+    "acoustic_distress_score": 0.88,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i don't feel safe": {
+    "phrase": "i don't feel safe",
+    "categories": [
+      {
+        "category_id": 8,
+        "category_name": "DOMESTIC VIOLENCE",
+        "subcategory": "panic_state"
+      },
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "panic_state"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "take your hands off": {
+    "phrase": "take your hands off",
+    "categories": [
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "molestation_alert"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "move away": {
+    "phrase": "move away",
+    "categories": [
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "verbal_warning"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.84,
+    "acoustic_distress_score": 0.83,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't hold me": {
+    "phrase": "don't hold me",
+    "categories": [
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "physical_restraint"
+      },
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "physical_restraint"
+      },
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "physical_restraint"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't stand close": {
+    "phrase": "don't stand close",
+    "categories": [
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "physical_boundary"
+      }
+    ],
+    "female_sentiment_level": 0.86,
+    "acoustic_distress_score": 0.85,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop grabbing me": {
+    "phrase": "stop grabbing me",
+    "categories": [
+      {
+        "category_id": 9,
+        "category_name": "FORCED TOUCH / MOLESTATION",
+        "subcategory": "molestation_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "he has a knife": {
+    "phrase": "he has a knife",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "weapon_threat"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "she has a knife": {
+    "phrase": "she has a knife",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "weapon_threat"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "he has a gun": {
+    "phrase": "he has a gun",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "weapon_threat"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "she has a gun": {
+    "phrase": "she has a gun",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "weapon_threat"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "weapon": {
+    "phrase": "weapon",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "weapon_threat"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "knife": {
+    "phrase": "knife",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "weapon_threat"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "gun": {
+    "phrase": "gun",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "weapon_threat"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i am being threatened": {
+    "phrase": "i am being threatened",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "threat_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "he is attacking me": {
+    "phrase": "he is attacking me",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "attack_in_progress"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "she is attacking me": {
+    "phrase": "she is attacking me",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "attack_in_progress"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i am in danger": {
+    "phrase": "i am in danger",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "danger_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "they have a weapon": {
+    "phrase": "they have a weapon",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "weapon_threat"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "he is armed": {
+    "phrase": "he is armed",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "weapon_threat"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "she is armed": {
+    "phrase": "she is armed",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "weapon_threat"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please call police": {
+    "phrase": "please call police",
+    "categories": [
+      {
+        "category_id": 10,
+        "category_name": "THREAT WITH WEAPON",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "someone stole my bag": {
+    "phrase": "someone stole my bag",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "he stole my phone": {
+    "phrase": "he stole my phone",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "she stole my phone": {
+    "phrase": "she stole my phone",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "give it back": {
+    "phrase": "give it back",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.86,
+    "acoustic_distress_score": 0.85,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't attack me": {
+    "phrase": "don't attack me",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "physical_violence"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "thief": {
+    "phrase": "thief",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.91,
+    "acoustic_distress_score": 0.9,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "robbery": {
+    "phrase": "robbery",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "my wallet": {
+    "phrase": "my wallet",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.84,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "my purse": {
+    "phrase": "my purse",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.86,
+    "acoustic_distress_score": 0.85,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "someone robbed me": {
+    "phrase": "someone robbed me",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't take my bag": {
+    "phrase": "don't take my bag",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't steal from me": {
+    "phrase": "don't steal from me",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "my belongings": {
+    "phrase": "my belongings",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "robbery_alert"
+      }
+    ],
+    "female_sentiment_level": 0.82,
+    "acoustic_distress_score": 0.8,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "help please": {
+    "phrase": "help please",
+    "categories": [
+      {
+        "category_id": 11,
+        "category_name": "ROBBERY DURING ATTACK",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.91,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "give me space": {
+    "phrase": "give me space",
+    "categories": [
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "physical_boundary"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.84,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop pushing": {
+    "phrase": "stop pushing",
+    "categories": [
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "transit_harassment"
+      }
+    ],
+    "female_sentiment_level": 0.89,
+    "acoustic_distress_score": 0.88,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop touching": {
+    "phrase": "stop touching",
+    "categories": [
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "transit_harassment"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call security": {
+    "phrase": "call security",
+    "categories": [
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "transit_harassment"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "this is harassment": {
+    "phrase": "this is harassment",
+    "categories": [
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "harassment_alert"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't lean on me": {
+    "phrase": "don't lean on me",
+    "categories": [
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "transit_harassment"
+      }
+    ],
+    "female_sentiment_level": 0.87,
+    "acoustic_distress_score": 0.86,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "move back": {
+    "phrase": "move back",
+    "categories": [
+      {
+        "category_id": 12,
+        "category_name": "PUBLIC TRANSPORT HARASSMENT",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.84,
+    "acoustic_distress_score": 0.83,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i don't know these people": {
+    "phrase": "i don't know these people",
+    "categories": [
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "trafficking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i want to go home": {
+    "phrase": "i want to go home",
+    "categories": [
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "trafficking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i don't know where i am": {
+    "phrase": "i don't know where i am",
+    "categories": [
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "disorientation_alert"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please believe me": {
+    "phrase": "please believe me",
+    "categories": [
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "plea_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.87,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't separate me": {
+    "phrase": "don't separate me",
+    "categories": [
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "trafficking_alert"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i need to leave": {
+    "phrase": "i need to leave",
+    "categories": [
+      {
+        "category_id": 13,
+        "category_name": "HUMAN TRAFFICKING SUSPICION",
+        "subcategory": "confinement_alert"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "help my child": {
+    "phrase": "help my child",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_safety_alert"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "my child is missing": {
+    "phrase": "my child is missing",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_safety_alert"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "someone took my child": {
+    "phrase": "someone took my child",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_abduction"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "save my child": {
+    "phrase": "save my child",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_safety_alert"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "find my child": {
+    "phrase": "find my child",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_safety_alert"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "my child needs help": {
+    "phrase": "my child needs help",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_safety_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't touch my child": {
+    "phrase": "don't touch my child",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_protection"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "leave my child": {
+    "phrase": "leave my child",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_protection"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "help us": {
+    "phrase": "help us",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "where is my child": {
+    "phrase": "where is my child",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_safety_alert"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "my child is in danger": {
+    "phrase": "my child is in danger",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_safety_alert"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "my child is scared": {
+    "phrase": "my child is scared",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_safety_alert"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "bring my child back": {
+    "phrase": "bring my child back",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_abduction"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't take my child": {
+    "phrase": "don't take my child",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_abduction"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please find my child": {
+    "phrase": "please find my child",
+    "categories": [
+      {
+        "category_id": 14,
+        "category_name": "CHILD SAFETY",
+        "subcategory": "child_safety_alert"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call an ambulance": {
+    "phrase": "call an ambulance",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "medical emergency": {
+    "phrase": "medical emergency",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i need a doctor": {
+    "phrase": "i need a doctor",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm bleeding": {
+    "phrase": "i'm bleeding",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm unconscious": {
+    "phrase": "i'm unconscious",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call emergency services": {
+    "phrase": "call emergency services",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i need medical help": {
+    "phrase": "i need medical help",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please hurry": {
+    "phrase": "please hurry",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i feel dizzy": {
+    "phrase": "i feel dizzy",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.84,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i need medicine": {
+    "phrase": "i need medicine",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.82,
+    "acoustic_distress_score": 0.8,
+    "false_positive_risk": "medium",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm in pain": {
+    "phrase": "i'm in pain",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "help me quickly": {
+    "phrase": "help me quickly",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i collapsed": {
+    "phrase": "i collapsed",
+    "categories": [
+      {
+        "category_id": 15,
+        "category_name": "MEDICAL EMERGENCY",
+        "subcategory": "medical_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm scared": {
+    "phrase": "i'm scared",
+    "categories": [
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "panic_state"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm afraid": {
+    "phrase": "i'm afraid",
+    "categories": [
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "panic_state"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please": {
+    "phrase": "please",
+    "categories": [
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "plea_for_help"
+      },
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "plea_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.82,
+    "acoustic_distress_score": 0.8,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm terrified": {
+    "phrase": "i'm terrified",
+    "categories": [
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "panic_state"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm panicking": {
+    "phrase": "i'm panicking",
+    "categories": [
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "panic_state"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm frightened": {
+    "phrase": "i'm frightened",
+    "categories": [
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "panic_state"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please don't come closer": {
+    "phrase": "please don't come closer",
+    "categories": [
+      {
+        "category_id": 16,
+        "category_name": "PANIC / FEAR",
+        "subcategory": "verbal_warning"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "police": {
+    "phrase": "police",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "medium",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i'm calling the police": {
+    "phrase": "i'm calling the police",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please call the police": {
+    "phrase": "please call the police",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "dial emergency": {
+    "phrase": "dial emergency",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "contact the police": {
+    "phrase": "contact the police",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "officer help": {
+    "phrase": "officer help",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "police help": {
+    "phrase": "police help",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call 112": {
+    "phrase": "call 112",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "emergency services": {
+    "phrase": "emergency services",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call emergency": {
+    "phrase": "call emergency",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i need the police": {
+    "phrase": "i need the police",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please send police": {
+    "phrase": "please send police",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call law enforcement": {
+    "phrase": "call law enforcement",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "i need police now": {
+    "phrase": "i need police now",
+    "categories": [
+      {
+        "category_id": 17,
+        "category_name": "CALLING POLICE",
+        "subcategory": "police_alert"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call my family": {
+    "phrase": "call my family",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call my mother": {
+    "phrase": "call my mother",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call my father": {
+    "phrase": "call my father",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call my sister": {
+    "phrase": "call my sister",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call my brother": {
+    "phrase": "call my brother",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call my husband": {
+    "phrase": "call my husband",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call my wife": {
+    "phrase": "call my wife",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call my parents": {
+    "phrase": "call my parents",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please call home": {
+    "phrase": "please call home",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.91,
+    "acoustic_distress_score": 0.9,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "inform my family": {
+    "phrase": "inform my family",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call my daughter": {
+    "phrase": "call my daughter",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call my son": {
+    "phrase": "call my son",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.93,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "call my friend": {
+    "phrase": "call my friend",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please contact my family": {
+    "phrase": "please contact my family",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.94,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "tell my family": {
+    "phrase": "tell my family",
+    "categories": [
+      {
+        "category_id": 18,
+        "category_name": "CALLING FAMILY",
+        "subcategory": "family_contact"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "let me leave": {
+    "phrase": "let me leave",
+    "categories": [
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "confinement_alert"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "stop right there": {
+    "phrase": "stop right there",
+    "categories": [
+      {
+        "category_id": 19,
+        "category_name": "STOP / LEAVE ME",
+        "subcategory": "verbal_command"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.87,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "ah": {
+    "phrase": "ah",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "medium",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "ahh": {
+    "phrase": "ahh",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "medium",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "ahhh": {
+    "phrase": "ahhh",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "medium",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "aah": {
+    "phrase": "aah",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.96,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "medium",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "aaah": {
+    "phrase": "aaah",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "medium",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "aaaaah": {
+    "phrase": "aaaaah",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.99,
+    "acoustic_distress_score": 0.99,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "ow": {
+    "phrase": "ow",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "ouch": {
+    "phrase": "ouch",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.88,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "nooo": {
+    "phrase": "nooo",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "consent_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "nooooo": {
+    "phrase": "nooooo",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "consent_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.98,
+    "acoustic_distress_score": 0.98,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "hey": {
+    "phrase": "hey",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "call_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.75,
+    "acoustic_distress_score": 0.76,
+    "false_positive_risk": "high",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "wait": {
+    "phrase": "wait",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "verbal_command"
+      }
+    ],
+    "female_sentiment_level": 0.75,
+    "acoustic_distress_score": 0.76,
+    "false_positive_risk": "high",
+    "urgency_level": "medium",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "leave": {
+    "phrase": "leave",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.86,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "don't": {
+    "phrase": "don't",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "verbal_refusal"
+      }
+    ],
+    "female_sentiment_level": 0.85,
+    "acoustic_distress_score": 0.86,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "mmm": {
+    "phrase": "mmm",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "vocal_restraint"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "medium",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "ugh": {
+    "phrase": "ugh",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "physical_struggle"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.91,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "aa": {
+    "phrase": "aa",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.91,
+    "acoustic_distress_score": 0.92,
+    "false_positive_risk": "medium",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "ee": {
+    "phrase": "ee",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.95,
+    "acoustic_distress_score": 0.96,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "eeek": {
+    "phrase": "eeek",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.97,
+    "acoustic_distress_score": 0.97,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "aaa": {
+    "phrase": "aaa",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.95,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "haaa": {
+    "phrase": "haaa",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "scream_vocalization"
+      }
+    ],
+    "female_sentiment_level": 0.92,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "oh no": {
+    "phrase": "oh no",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "panic_state"
+      }
+    ],
+    "female_sentiment_level": 0.9,
+    "acoustic_distress_score": 0.89,
+    "false_positive_risk": "low",
+    "urgency_level": "high",
+    "target_action": "auto_call_sms_live_location"
+  },
+  "please no": {
+    "phrase": "please no",
+    "categories": [
+      {
+        "category_id": 20,
+        "category_name": "UNKNOWN DISTRESS SCREAMS",
+        "subcategory": "plea_for_help"
+      }
+    ],
+    "female_sentiment_level": 0.94,
+    "acoustic_distress_score": 0.93,
+    "false_positive_risk": "low",
+    "urgency_level": "critical",
+    "target_action": "auto_call_sms_live_location"
+  }
+}
